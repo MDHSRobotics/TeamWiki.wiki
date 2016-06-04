@@ -6,6 +6,7 @@
 +   [Get a GitHub Account](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&ved=0ahUKEwiE4dqatI_NAhVN2mMKHa90DvcQFgglMAI&url=https%3A%2F%2Fgithub.com%2Fjoin&usg=AFQjCNF6nezHQWX1hKwEFQVYRrUheS9_Ig)  
 +   [Signing up for a GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 +   [Get a Git client](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
++   [GitHub Guides](https://guides.github.com)
 
 ###Programming a RoboRio for FRC competitions
 +   [How to create a new Robot Project](Tutorial - How to create a new Robot Project)
