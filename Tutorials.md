@@ -16,5 +16,7 @@ One of the exciting developments of the 2015-2016 season was that we developed t
 +   [What is an Arduino](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwjDvNffuo_NAhVD52MKHX1IDOoQjBAIbTAD&url=https%3A%2F%2Fwww.arduino.cc%2Fen%2FGuide%2FIntroduction&usg=AFQjCNFAZekcIbvHYY93mkEZebjY2lmu4g)
 +   [Getting Started with Arduino](https://www.arduino.cc/en/Guide/HomePage)
 +   [Getting the Arduino IDE](https://www.arduino.cc/en/Main/Software)
-+   [What is I2C](Tutorial Arduino - What is I2C)
++   What is I2C?
+    +  [Wikipedia I2C](https://en.wikipedia.org/wiki/I%C2%B2C)
+    +  [I2C](https://learn.sparkfun.com/tutorials/i2c)
 +   [I2CArduino Project](https://github.com/MDHSRobotics/I2CArduino) - Typical use is to fork this project
