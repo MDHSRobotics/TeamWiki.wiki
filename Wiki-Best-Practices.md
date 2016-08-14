@@ -25,7 +25,8 @@ In order to make the Team Wiki easy to use and navigate, the following practices
 ### Navigation Links and Page Title
 
    + Put Navigation links at the top of the page.  Navigation links should start with a link to the home page of the wiki and have a link through all of the parents of the current page.  The last link in the sequence should be the immediate parent of the page being edited.
-      +  example, this page:  `[Home](Home) / [Tutorials](Tutorials) / [How to Wiki](How to Wiki)`
+      +  example, this page:  
+   `[Home](Home) / [Tutorials](Tutorials) / [How to Wiki](How to Wiki)`
    + Put the title after the navigation link and use the `#` symbol to emphasize it as the page title.
       +  example, this page:  `# Wiki Best Practices`
 
