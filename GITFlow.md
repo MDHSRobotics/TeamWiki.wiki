@@ -1,6 +1,6 @@
 [Home](Home) / [Tutorials](Tutorials)
 
-# Understanding the GIT Flow
+### Understanding the GIT Flow
 
 ![GIT Flow](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/GIT%20flow.png)
 
