@@ -7,7 +7,8 @@ After navigating to the local directory of the repository, the typical sequence 
 +   add changes to local repository `git add .`
 +   commit changes `git -c user.name="<USERNAME>" -c user.email="<EMAIL>" commit -m "<MESSAGE>"`
 
-replacing 
+    replacing 
+
      +   <USERNAME> with your git user name
      +   <EMAIL> with your email
      +   <MESSAGE>  with a message to associate with the changes you have made
