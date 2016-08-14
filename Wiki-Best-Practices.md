@@ -4,7 +4,7 @@
 
 In order to make the Team Wiki easy to use and navigate, the following practices shall be observed:
 
-+   ### Create a page by using the page link notation
+### + Create a page by using the page link notation
    +   `[<Page Title>](<Page File Name or URL>)`
 
 where 
