@@ -2,7 +2,9 @@
 
 #Tutorials
 
-   + ##### How to Wiki
+   + [How to Wiki](How to Wiki)
+   + [How to Program the RoboRio](How to Program the RoboRio)
+   + [How to Use Arduino to Extend RoboRio](How to Use Arduino to Extend RoboRio)
 
 ###Wiki
 ####Wiki's are a convenient an easy way to collaborate on and share documentation.
