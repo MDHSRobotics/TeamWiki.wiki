@@ -28,4 +28,4 @@ One of the exciting developments of the 2015-2016 season was that we developed t
 +   What is I2C?
     +  [Wikipedia I2C](https://en.wikipedia.org/wiki/I%C2%B2C)
     +  [I2C](https://learn.sparkfun.com/tutorials/i2c)
-+   [I2CArduino Project](https://github.com/MDHSRobotics/I2CArduino) - Typical use is to fork this project
++   [I2CArduino Project](https://github.com/MDHSRobotics/I2CArduino) - fork this project
