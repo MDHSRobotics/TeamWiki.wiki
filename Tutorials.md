@@ -8,6 +8,7 @@ The default GitHub wiki editing mode is Markdown.  The editor window includes sy
 +   To edit a wiki page, click on the Edit button on the page you want to edit
     ![click on edit button](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/WikiPageEdit.PNG)
 +   [Wiki Best Practices](Wiki Best Practices)
++   [Adding an Image to a page](AddingImage)
 
 ###How to Git...
 +   [Understanding the GIT flow](GITFlow)
