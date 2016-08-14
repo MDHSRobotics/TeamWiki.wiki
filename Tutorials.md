@@ -23,6 +23,7 @@ The default GitHub wiki editing mode is Markdown.  The editor window includes sy
 
 ###Programming an Arduino to augment robot capabilities
 One of the exciting developments of the 2015-2016 season was that we developed the ability to add Arduino's to our robot.  This opens up a whole new range of sensors and devices that from the Arduino and consumer/maker markets that we can now use in our robots.  
+![Extending Roborio](https://www.gliffy.com/go/publish/image/11007583/L.png)
 +   [What is an Arduino](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwjDvNffuo_NAhVD52MKHX1IDOoQjBAIbTAD&url=https%3A%2F%2Fwww.arduino.cc%2Fen%2FGuide%2FIntroduction&usg=AFQjCNFAZekcIbvHYY93mkEZebjY2lmu4g)
 +   [Getting Started with Arduino](https://www.arduino.cc/en/Guide/HomePage)
 +   [Getting the Arduino IDE](https://www.arduino.cc/en/Main/Software)
