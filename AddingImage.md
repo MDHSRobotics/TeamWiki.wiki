@@ -1,4 +1,4 @@
-[Home](Home) / [Tutorials](Tutorials)
+[Home](Home) / [Tutorials](Tutorials) / [How to Wiki](How to Wiki)
 
 # Adding an Image to a Page
 
