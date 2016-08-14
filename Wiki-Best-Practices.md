@@ -28,3 +28,7 @@ In order to make the Team Wiki easy to use and navigate, the following practices
       +  example, this page:  `[Home](Home) / [Tutorials](Tutorials)`
    + Put the title after the navigation link and use the `#` symbol to emphasize it as the page title.
       +  example, this page:  `# Wiki Best Practices`
+
+### Use Markdown
+   Although GIT supports several wiki syntax, to make it easier to collaborate, we will standardize on the default which is markdown.
+   + [Markdown](https://daringfireball.net/projects/markdown/basics)
