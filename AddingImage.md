@@ -2,4 +2,4 @@
 
 # Adding an Image to a Page
 
-1. ### Add image to the repository
+### 1. Add image to the repository
