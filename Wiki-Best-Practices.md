@@ -14,9 +14,11 @@ In order to make the Team Wiki easy to use and navigate, the following practices
         +   <Page File Name or URL> is replaced by the file name of the page.  When creating a page on the wiki, it is OK to use the same value as the title.  When linking to a page on the internet, use the full URL
 
         +    example, this page:   
+
             `[Wiki Best Practices](Wiki Best Practices)`
 
         +    example, 2016 FRC Control System:  
+
             `[2016 FRC Control System](https://wpilib.screenstepslive.com/s/4485)`
 
 
