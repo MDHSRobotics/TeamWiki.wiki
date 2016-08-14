@@ -2,7 +2,7 @@
 
 #Tutorials
 
-    + ##### How to Wiki
+   + ##### How to Wiki
 
 ###Wiki
 ####Wiki's are a convenient an easy way to collaborate on and share documentation.
