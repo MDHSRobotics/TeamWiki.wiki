@@ -22,4 +22,9 @@ In order to make the Team Wiki easy to use and navigate, the following practices
       `[2016 FRC Control System](https://wpilib.screenstepslive.com/s/4485)`
 
 
-Whfacilitate the use of the WIKI and  make easy to use WIKI, the following practices shall be 
+### Navigation Links and Page Title
+
+   + Put Navigation links at the top of the page.  Navigation links should start with a link to the home page of the wiki and have a link through all of the parents of the current page.  The last link in the sequence should be the immediate parent of the page being edited.
+      +  example, this page:  `[Home](Home) / [Tutorials](Tutorials)`
+   + Put the title after the navigation link and use the `#` symbol to emphasize it as the page title.
+      +  example, this page:  `# Wiki Best Practices`
