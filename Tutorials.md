@@ -6,13 +6,7 @@
    + [How to Program the RoboRio](How to Program the RoboRio)
    + [How to Use Arduino to Extend RoboRio](How to Use Arduino to Extend RoboRio)
 
-###Wiki
-####Wiki's are a convenient an easy way to collaborate on and share documentation.
-The default GitHub wiki editing mode is Markdown.  The editor window includes syntax instructions.  A more detailed reference of syntax rules can be found at [daringfireball.net](https://daringfireball.net/projects/markdown/syntax).
-+   To edit a wiki page, click on the Edit button on the page you want to edit
-    ![click on edit button](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/WikiPageEdit.PNG)
-+   [Wiki Best Practices](Wiki Best Practices)
-+   [Adding an Image to a page](AddingImage)
+
 
 ###How to Git...
 +   [Understanding the GIT flow](GITFlow)
