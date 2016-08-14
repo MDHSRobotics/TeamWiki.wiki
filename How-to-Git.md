@@ -11,14 +11,16 @@ After navigating to the local directory of the repository, the typical sequence 
 +   check out the local repository `git checkout`
 +   do some work, e.g. add, edit or remove files as needed
 +   add changes to local repository `git add .`
-+   commit changes `git -c user.name="<USERNAME>" -c user.email="<EMAIL>" commit -m "<MESSAGE>"`
++   commit changes 
+   `git -c user.name="<USERNAME>" -c user.email="<EMAIL>" commit -m "<MESSAGE>"`
 
     replacing 
 
      +   <USERNAME> with your git user name
      +   <EMAIL> with your email
      +   <MESSAGE>  with a message to associate with the changes you have made
-     +   example: `git -c user.name='CAMPSMITH' -c user.email='msmith92663@gmail.com' commit -m "adding images"`
+     +   example: 
+   `git -c user.name="CAMPSMITH" -c user.email="msmith92663@gmail.com" commit -m "adding images"`
 +   pushing changed to the remote repository `git push`
 
 
