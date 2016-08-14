@@ -5,19 +5,19 @@
 In order to make the Team Wiki easy to use and navigate, the following practices shall be observed:
 
 +   ###Create a page by using the page link notation
-    +   `[<Page Title>](<Page File Name or URL>)`
+   +   `[<Page Title>](<Page File Name or URL>)`
 
 where 
 
-    +   <Page Title> is replaced by the title you want to give your page in the link
+   +   <Page Title> is replaced by the title you want to give your page in the link
 
-        +   <Page File Name or URL> is replaced by the file name of the page.  When creating a page on the wiki, it is OK to use the same value as the title.  When linking to a page on the internet, use the full URL
+   +   <Page File Name or URL> is replaced by the file name of the page.  When creating a page on the wiki, it is OK to use the same value as the title.  When linking to a page on the internet, use the full URL
 
-        +    example, this page:   
+   +    example, this page:   
 
             `[Wiki Best Practices](Wiki Best Practices)`
 
-        +    example, 2016 FRC Control System:  
+   +    example, 2016 FRC Control System:  
 
             `[2016 FRC Control System](https://wpilib.screenstepslive.com/s/4485)`
 
