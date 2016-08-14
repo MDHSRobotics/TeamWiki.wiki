@@ -6,8 +6,8 @@ In order to make the Team Wiki easy to use and navigate, the following practices
 
 +   ###Create a page by using the page link notation
     +   `[<Page Title>](<Page File Name or URL>)`
-    
-    where 
+
+where 
 
         +   <Page Title> is replaced by the title you want to give your page in the link
 
