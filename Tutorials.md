@@ -2,6 +2,8 @@
 
 #Tutorials
 
+##### +   How to Wiki
+
 ###Wiki
 ####Wiki's are a convenient an easy way to collaborate on and share documentation.
 The default GitHub wiki editing mode is Markdown.  The editor window includes syntax instructions.  A more detailed reference of syntax rules can be found at [daringfireball.net](https://daringfireball.net/projects/markdown/syntax).
