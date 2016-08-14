@@ -12,6 +12,7 @@
 
 ### Adding an image to a page
 +   navigate to the images folder of the Team Wiki repository 
+
     `https://github.com/MDHSRobotics/TeamWiki/tree/master/images`
 +   right click on the image to add to bring up the menu
 +   select the option to copy the link url of the file into the clipboard
