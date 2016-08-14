@@ -12,3 +12,4 @@ After navigating to the local directory of the repository, the typical sequence 
      +   <USERNAME> with your git user name
      +   <EMAIL> with your email
      +   <MESSAGE>  with a message to associate with the changes you have made
+     +   example: git -c user.name='CAMPSMITH' -c user.email='msmith92663@gmail.com' commit -m "adding images"
