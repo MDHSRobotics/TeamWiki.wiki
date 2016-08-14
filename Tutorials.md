@@ -13,6 +13,7 @@ The default GitHub wiki editing mode is Markdown.  The editor window includes sy
 +   [Get a Git client](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
 +   [GitHub Guides](https://guides.github.com)
 +   [How to clone a GitHub project](https://help.github.com/articles/cloning-a-repository/)
++   [Extensive GIT tutorial](https://www.learnenough.com/git-tutorial)
 
 ###Programming a RoboRio for FRC competitions
 +   [How to create a new Robot Project](Tutorial - How to create a new Robot Project)
