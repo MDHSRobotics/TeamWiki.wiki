@@ -2,3 +2,11 @@
 
 After navigating to the local directory of the repository, the typical sequence of commands:
 +   get latest from the remote reposiory `git fetch`
++   check out the local repository `git checkout`
++   do some work, e.g. add, edit or remove files as needed
++   add changes to local repository `git add .`
++   commit changes `git -c user.name='<USERNAME>' -c user.email='<EMAIL>' commit -m "<MESSAGE>"`
+        replacing 
+     +   <USERNAME> with your git user name
+     +   <EMAIL> with your email
+     +   <MESSAGE>  with a message to associate with the changes you have made
