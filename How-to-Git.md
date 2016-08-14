@@ -27,5 +27,5 @@ After navigating to the local directory of the repository, the typical sequence 
 +   [Get a Git client](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
 +   [GitHub Guides](https://guides.github.com)
 +   [How to clone an existing GitHub project](https://help.github.com/articles/cloning-a-repository/)
-+   [How to add a local project to GitHub]()
++   [How to add a local project to GitHub](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
 +   [Extensive GIT tutorial](https://www.learnenough.com/git-tutorial)
