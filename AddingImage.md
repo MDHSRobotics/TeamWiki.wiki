@@ -4,6 +4,7 @@
 
 ### Add image to the repository
 +   Go to the images folder of the Team Wiki repository 
+
     `https://github.com/MDHSRobotics/TeamWiki/tree/master/images`
 +   Click on the Upload Files button
 +   Drag and drop image files to add to the wiki
