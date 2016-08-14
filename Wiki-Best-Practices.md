@@ -32,3 +32,8 @@ In order to make the Team Wiki easy to use and navigate, the following practices
 ### Use Markdown
    Although GIT supports several wiki syntax, to make it easier to collaborate, we will standardize on the default which is markdown.
    + [Markdown](https://daringfireball.net/projects/markdown/basics)
+
+### Test your page
+   + No broken links
+   + Navigation works as expected
+   + Markdown works as expected
