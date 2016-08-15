@@ -11,4 +11,6 @@
 
 * How to plan and manage teams using Trello
 * How to set up a developer workstation
+* How to post questions on Chief Delphi
+
 
