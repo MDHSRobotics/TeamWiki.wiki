@@ -10,11 +10,11 @@ The communication between the master and the slave is __initiated by the master_
 The master sends a message to the slave.  The message can either be a request to read a specific register or to write to a specific register.
 
 #####Reading Data from the Slave
-When the master wants to read data from the slave, it sends a message that is 1 byte long and indicates the address within the register to read from.
+When the master wants to read data from the slave, it sends a message to the specified slave with 1 byte indicating the the address within the register to read from.
 ![Read Message Format](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/I2C%20Read%20Message%20Format.jpg)
 
 #####Sending Data to the Slave
-When the master wants to send data to the slave, it sends a command that includes the address in the register that it wants to write to and the data that it wants to write to that location.  Using this scheme, a master can send a command to the slave to do something, like move and actuator, collect a reading, or change the configuration of the slave.
+When the master wants to send data to the slave, it sends a message to the specified slave that includes the address in the register that it wants to write to and the data that it wants to write to that location.  Using this scheme, a master can send a command to the slave to do something, like move and actuator, collect a reading, or change the configuration of the slave.
 ![Write Message Format](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/I2C%20Write%20Message%20Format.jpg)
 
 #####Register Design
