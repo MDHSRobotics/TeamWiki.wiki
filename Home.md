@@ -2,6 +2,7 @@
 
 
 ###[Repositories](https://github.com/MDHSRobotics)
+###[References](References)
 ###[Tools](Tools)
 ###[Tutorials](Tutorials)
 
