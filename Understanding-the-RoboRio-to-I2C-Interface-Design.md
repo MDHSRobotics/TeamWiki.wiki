@@ -18,14 +18,14 @@ When the master wants to send data to the slave, it sends a command that include
 #####Register Design
 As mentioned above, the key to interfacing with I2C devices is to read and/or write to the interface register.  The specific interface design varies from application to application.  In the base [I2CArduino](https://github.com/MDHSRobotics/I2CArduino) project, the design of the interface is as follows:
 
-![I2C Register Design](https://www.gliffy.com/go/publish/image/11010899/L.png)\
+![I2C Register Design](https://www.gliffy.com/go/publish/image/11010899/L.png)
 
 The structure is typical and is considered best practice:
 * __Device Status__ - The first register location is 2 byte register that enables the I2C device to communicate to the master it's current state, e.g. reading available, disabled, etc.
 * __Data__ - the next register locations are the data registers that hold values that the master should read from the slave, for example, readings from a sensor.  There can be as many data registers as needed for the application at hand.  The I2CArduino project starts with 2 data registers of 2 bytes each.
 * __Mode__ - the next register location is the mode register.  This register location can be used by the master to influence the behavior of the slave device.  The I2CArduino project starts with a 6 byte mode register.
 * __Config__ - the next register location is the config register.  This register location can be used by the master to configure the slave device.  The I2CArduino project starts with a 6 byte config register.
-* __ID__ - the last register location is the identify register.  This register location holds an agreed upon ID that identifies the slave device to the master.  This is important as the master needs to know who it is talking to.  Devices on a bus need to be configured with different addresses.
+* __ID__ - the last register location is the identify register.  This is typically a 1 byte register.  This register location holds an agreed upon ID that identifies the slave device to the master.  This is important as the master needs to know who it is talking to.  Devices on a bus need to be configured with different addresses.
 
  
 
