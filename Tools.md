@@ -16,5 +16,5 @@
 * [Eclipse IDE](http://eclipse.org/)
 * [FRC WPILib Java Eclipse Plug In](http://first.wpi.edu/FRC/roborio/release/eclipse/)
    ####Browser / UI
-* [Sublime Text]()
+* [Sublime Text](https://www.sublimetext.com/)
 
