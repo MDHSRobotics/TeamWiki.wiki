@@ -4,6 +4,7 @@
 
 One of the exciting developments of the 2015-2016 season was that the team added the ability to use an Arduino's to extend the capabilities of the robot.  Specifically, two HC-SR04 distance sensors were used to assess distance to field objects and perimeters.  This opens up a whole new range of sensors and devices from the Arduino and consumer/maker markets that can now be used to extend the robot.  
 ![Extending Roborio](https://www.gliffy.com/go/publish/image/11007583/L.png)
++   [Understanding the RoboRio to I2C Interface Design](Understanding the RoboRio to I2C Interface Design)
 +   [What is an Arduino](https://www.arduino.cc/en/Guide/Introduction)
 +   [Getting Started with Arduino](https://www.arduino.cc/en/Guide/HomePage)
 +   [Getting the Arduino IDE](https://www.arduino.cc/en/Main/Software)
