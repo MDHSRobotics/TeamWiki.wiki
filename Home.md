@@ -1,4 +1,5 @@
-![MD Logo](http://ocsidelines.com/wp-content/uploads/2014/08/Mater_Dei_logo.jpg)#Welcome to the MDHS Robotics Team Wiki!
+![MD Logo](http://ocsidelines.com/wp-content/uploads/2014/08/Mater_Dei_logo.jpg)
+#Welcome to the MDHS Robotics Team Wiki!
 
     mission statement
 
