@@ -41,13 +41,12 @@ A few global robot settings can be configured.  They are:
 
    * To enable WebSockets 
 
-   `robot.enableWebSockets(true);`
+   `robot.enableWebSockets();`
 
    * To disable WebSockets 
 
-   `robot.enableWebSockets(false);`
+   `robot.disableWebSockets();`
     
-
 
 ####Drive Subsystem
 The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To configure a drive system, add and configure an instance of MDDriveSystem to Robot class.  Note the structure below.  The MDDriveSystem constructor is used to specify a name to the subsystem and indicate the type of drive system is desired. Motors and sensors are added by calling the appropriate add method from the MDDriveSystem class.  __Important__ The configuration is finalized by calling the configure() method of the MDDriveSystem class.  Below is an example of a configuration for a drive system:
