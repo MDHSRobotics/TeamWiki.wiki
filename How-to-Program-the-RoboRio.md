@@ -51,11 +51,29 @@ A few global robot settings can be configured.  They are:
 ####Drive Subsystem
 The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To configure a drive system, add and configure an instance of MDDriveSystem to Robot class.  Note the structure below.  The MDDriveSystem constructor is used to specify a name to the subsystem and indicate the type of drive system is desired. Motors and sensors are added by calling the appropriate add method from the MDDriveSystem class.  __Important__ The configuration is finalized by calling the configure() method of the MDDriveSystem class.  Below is an example of a configuration for a drive system:
 
-    //  my line of code
     robot.add(
         new MDDriveSystem("driveSystem",Type.TankDrive)
             .add(MotorPosition.left,new Victor(0))
             .add(MotorPosition.right,new Victor(1))
             .add(new MDAnalogInput)
+            .configure()
+    );
+
+####Subsystem
+Configuring a subsystem is a 2 step process.
+1. Create a class that extends MDSubsystem
+Below is an example of a creating a subsystem class.  In our example, a canon subsystem will be added to a robot.   
+    public CanonSubsystem extends MDSubSystem{
+        ...
+    }
+2. Configure robot to include the subsystem
+Below is an example of a configuration for a subsystem.  In our example, a canon subsystem has a tile motor, an encoder to detect the angular position of the canon, a shooting motor, and a contact switch to see if the canon is loaded
+
+    robot.add(
+        new CanonSubsystem("canon")
+            .add("tiltMotor", new Victor(3))
+            .add("shootMotor", new Victor(4))
+            .add(new MDAnalogInput("tiltEncoder",2))
+            .add(new MDDigitalInput("isLoadedSwitch",2))
             .configure()
     );
