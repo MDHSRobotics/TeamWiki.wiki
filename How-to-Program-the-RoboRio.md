@@ -41,11 +41,11 @@ A few global robot settings can be configured.  They are:
 
    * To enable WebSockets 
 
-`robot.enableWebSockets(true);`
+   `robot.enableWebSockets(true);`
 
    * To disable WebSockets 
 
-`robot.enableWebSockets(false);`
+   `robot.enableWebSockets(false);`
     
 ####Drive Subsystem
 The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To c
