@@ -21,4 +21,7 @@ The drive subsystem is a special subsystem.  There is special code in the framew
 * _Tank Drive_: A tank drive, as the name implies, is a drive system where the robot is powered by two drive trains, a left drive train and a right drive train.  Each drive train could be powered by one or more motors, however, when more than one motor is used, the motors are linked together in a geared assembly and must synchronized.  There could be tank threads connecting wheels on one side or a belt can also be used to link wheels on one side.  
 * _Four Wheel Drive_: A four wheel drive is a drive system where each of the four wheels are independently powered by a separate motor.  
 * _Mecanum_: A mecanum drive system is a variant of the four wheel drive system where mecanum wheels are used.  This type of drive system allows lateral movement of a robot without having to turn the robot.
+
 Other drive systems are possible but will require custom development.
+
+Determine the type of drive system your robot will require.
