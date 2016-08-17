@@ -6,6 +6,10 @@
 In order to be able to program a RoboRio, you need a development workstation with appropriate tools.  We are currently using Java as the programming language for the robot.  Tools you will need are listed in the FRC documentation.
 * [FRC Java Programming](https://wpilib.screenstepslive.com/s/4485/m/13809)
 
+## Java basics
+Check out the information on the FRC Java Programming page.  They provide good information on Java Basics, understanding the Robot base class and how to get started.
+* [FRC Java Programming](https://wpilib.screenstepslive.com/s/4485/m/13809)
+
 ## Create Season Specific Project
 Each season will require a unique fit to purpose robot.  A project must be created for each season.  Instead of starting from scratch, a base project, [MaterBot](https://github.com/MDHSRobotics/MaterBot), was created that encapsulate common tasks, adds additional features and improves configuration and logging.  
 *  fork [MaterBot](https://github.com/MDHSRobotics/MaterBot), see the [How to Fork MaterBot](How to Fork MaterBot) tutorial for instructions.
