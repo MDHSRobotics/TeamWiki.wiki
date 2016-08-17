@@ -10,11 +10,13 @@ In order to be able to program a RoboRio, you need a development workstation wit
 Each season will require a unique fit to purpose robot.  A project must be created for each season.  Instead of starting from scratch, a base project, [MaterBot](https://github.com/MDHSRobotics/MaterBot), was created that encapsulate common tasks, adds additional features and improves configuration and logging.  
 *  fork [MaterBot](https://github.com/MDHSRobotics/MaterBot), see the [How to Fork MaterBot](How to Fork MaterBot) tutorial for instructions.
 
-## Design Robot
+## Design Robot Subsystems
 A robot will have a number of actuators, motors and sensors needed to achieve the objectives of the mission.  These are organized in subsystems.  A robot typically has 1 drive subsystem.  A robot can have additional subsystems based on robot needs.  For example, a robot could have an arm subsystem and lift subsystem.  For each subsystem, determine the following:
 * motors needed by the subsystem
 * actuators, e.g. pneumatic linear actuator, needed by the subsystem
 * sensors, e.g. contact switches, distance sensors, etc., used by the subsystem
+
+Create a document in the project created for the robot detailing the subsystems needed for the robot.
 
 ####Drive Subsystem
 The drive subsystem is a special subsystem.  There is special code in the framework specific to the drive subsystem.  The framework supports 3 types of drive systems:
@@ -24,4 +26,4 @@ The drive subsystem is a special subsystem.  There is special code in the framew
 
 Other drive systems are possible but will require custom development.
 
-Determine the type of drive system your robot will require.
+Determine the type of drive system your robot will require, include that in the subsystem design document.
