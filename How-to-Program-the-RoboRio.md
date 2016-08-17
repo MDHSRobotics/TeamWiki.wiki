@@ -33,15 +33,16 @@ Other drive systems are possible but will require custom development.
 Determine the type of drive system your robot will require, include that in the subsystem design document.
 
 ## Configure Robot
-The robot is configured by the code.  One of the improvements over the out of the box framework has been the simplification of configuring the robot.  All robot configuration is done in the Robot class within the configureRobot() method. 
+The robot is configured by the code.  One of the improvements over the out of the box framework has been the simplification of the steps needed to configure the robot.  All robot configuration is done in the Robot class within the configureRobot() method. You can configure global settings as well as subsystems.
 
-Example:
-
-    java code block ...
-    java code block ...
-    java code block ...
-    java code block ...
-    java code block ...
+####Global Settings
+A few global robot settings can be configured.  They are:
+* __WebSocket__: You can choose to turn WebSockets `on` or `off`.  WebSockets streaming is one of improvements added to the base robot.  This is the infrastructure that enables both the MD Console and the ability to record telemetry information to the NoSQL database for review and analysis.
+   * To enable WebSockets `robot.enableWebSockets(true);`
+   * To disable WebSockets `robot.enableWebSockets(false);`
+    
+####Drive Subsystem
+The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To c
 
 ####Drive Subsystem
 The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To configure a drive system, add and configure an instance of MDDriveSystem to Robot class.  Note the structure below.  The MDDriveSystem constructor is used to specify a name to the subsystem and indicate the type of drive system is desired. Motors and sensors are added by calling the appropriate add method from the MDDriveSystem class.  __Important__ The configuration is finalized by calling the configure() method of the MDDriveSystem class.  Below is an example of a configuration for a drive system:
