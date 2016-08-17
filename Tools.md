@@ -5,10 +5,10 @@
 ##Team Collaboration
 * [GitHub](https://github.com/MDHSRobotics/TeamWiki/wiki) - Team Wiki / Documentation
 * file sharing
-* [Gliffy](https://www.gliffy.com/products/online/) - Online Diagram tool
+* [Gliffy](https://www.gliffy.com/products/online/) - Online diagram tool
 
 ##Planning & Team Management
-* [Trello](https://trello.com/)
+* [Trello](https://trello.com/) - Project management tool
 
 ##Design
 * TBD
