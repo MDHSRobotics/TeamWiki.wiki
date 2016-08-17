@@ -47,5 +47,6 @@ The Drive subsystem is a special subsystem in that there is code in the framewor
         new MDDriveSystem("driveSystem",Type.TankDrive)
             .add(MotorPosition.left,new Victor(0))
             .add(MotorPosition.right,new Victor(1))
+            .add(new MDAnalogInput)
             .configure()
     );
