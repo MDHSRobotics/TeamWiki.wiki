@@ -3,12 +3,15 @@
 #Tools
 
 ##Team Collaboration
-* [GitHub](https://github.com/MDHSRobotics/TeamWiki/wiki) - Team Wiki
+* [GitHub](https://github.com/MDHSRobotics/TeamWiki/wiki) - Team Wiki / Documentation
+* file sharing
+* [Gliffy](https://www.gliffy.com/products/online/) - Online Diagram tool
 
 ##Planning & Team Management
 * [Trello](https://trello.com/)
 
 ##Design
+* TBD
 
 ##Software Development
 ####Java
