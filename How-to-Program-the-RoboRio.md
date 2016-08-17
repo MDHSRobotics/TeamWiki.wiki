@@ -38,8 +38,12 @@ The robot is configured by the code.  One of the improvements over the out of th
 ####Global Settings
 A few global robot settings can be configured.  They are:
 * __WebSocket__: You can choose to turn WebSockets `on` or `off`.  WebSockets streaming is one of improvements added to the base robot.  This is the infrastructure that enables both the MD Console and the ability to record telemetry information to the NoSQL database for review and analysis.
-   * To enable WebSockets `robot.enableWebSockets(true);`
-   * To disable WebSockets `robot.enableWebSockets(false);`
+
+   * To enable WebSockets 
+`robot.enableWebSockets(true);`
+
+   * To disable WebSockets 
+`robot.enableWebSockets(false);`
     
 ####Drive Subsystem
 The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To c
