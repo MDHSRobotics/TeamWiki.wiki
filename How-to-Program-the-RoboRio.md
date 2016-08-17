@@ -2,6 +2,23 @@
 
 # How to Program the RoboRio
 
-##1. Set up Development Environment
+## Set up Development Environment
 In order to be able to program a RoboRio, you need a development workstation with appropriate tools.  We are currently using Java as the programming language for the robot.  Tools you will need are listed in the FRC documentation.
 * [FRC Java Programming](https://wpilib.screenstepslive.com/s/4485/m/13809)
+
+## Create Season Specific Project
+Each season will require a unique fit to purpose robot.  A project must be created for each season.  Instead of starting from scratch, a base project, [MaterBot](https://github.com/MDHSRobotics/MaterBot), was created that encapsulate common tasks, adds additional features and improves configuration and logging.  
+*  fork [MaterBot](https://github.com/MDHSRobotics/MaterBot), see the [How to Fork MaterBot](How to Fork MaterBot) tutorial for instructions.
+
+## Design Robot
+A robot will have a number of actuators, motors and sensors needed to achieve the objectives of the mission.  These are organized in subsystems.  A robot typically has 1 drive subsystem.  A robot can have additional subsystems based on robot needs.  For example, a robot could have an arm subsystem and lift subsystem.  For each subsystem, determine the following:
+* motors needed by the subsystem
+* actuators, e.g. pneumatic linear actuator, needed by the subsystem
+* sensors, e.g. contact switches, distance sensors, etc., used by the subsystem
+
+####Drive Subsystem
+The drive subsystem is a special subsystem.  There is special code in the framework specific to the drive subsystem.  The framework supports 3 types of drive systems:
+* _Tank Drive_: A tank drive, as the name implies, is a drive system where the robot is powered by two drive trains, a left drive train and a right drive train.  Each drive train could be powered by one or more motors, however, when more than one motor is used, the motors are linked together in a geared assembly and must synchronized.  There could be tank threads connecting wheels on one side or a belt can also be used to link wheels on one side.  
+* _Four Wheel Drive_: A four wheel drive is a drive system where each of the four wheels are independently powered by a separate motor.  
+* _Mecanum_: A mecanum drive system is a variant of the four wheel drive system where mecanum wheels are used.  This type of drive system allows lateral movement of a robot without having to turn the robot.
+Other drive systems are possible but will require custom development.
