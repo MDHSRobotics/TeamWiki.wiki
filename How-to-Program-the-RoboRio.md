@@ -27,3 +27,6 @@ The drive subsystem is a special subsystem.  There is special code in the framew
 Other drive systems are possible but will require custom development.
 
 Determine the type of drive system your robot will require, include that in the subsystem design document.
+
+## Configure Robot
+The robot is configured by the code.
