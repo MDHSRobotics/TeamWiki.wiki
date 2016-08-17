@@ -42,15 +42,6 @@ Example:
 ####Drive Subsystem
 The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To configure a drive system, add and configure an instance of MDDriveSystem to Robot class.  Note the structure below.  The MDDriveSystem constructor is used to specify a name to the subsystem and indicate the type of drive system is desired. Motors and sensors are added by calling the appropriate add method from the MDDriveSystem class.  __Important__ The configuration is finalized by calling the configure() method of the MDDriveSystem class.  Below is an example of a configuration for a drive system:
 
-
-` //  my line of code
-  robot.add(
-    new MDDriveSystem("driveSystem",Type.TankDrive)
-         .add(MotorPosition.left,new Victor(0))
-         .add(MotorPosition.right,new Victor(1))
-         .configure()
-  );`
-
     //  my line of code
     robot.add(
         new MDDriveSystem("driveSystem",Type.TankDrive)
@@ -58,11 +49,3 @@ The Drive subsystem is a special subsystem in that there is code in the framewor
             .add(MotorPosition.right,new Victor(1))
             .configure()
     );
-
-    // multiline java code block
-    // multiline java code block
-    // multiline java code block
-    // multiline java code block
-    // multiline java code block
-
-
