@@ -10,5 +10,6 @@ The basic concept is that each device announces to the network that it is provid
 ###How can w use this with our Robot?
 FRC already uses service discover.  This is what enables the [driver station](https://wpilib.screenstepslive.com/s/4485/m/24192) to automatically connect with the robot.  As the complexity of the robot increases, it may require additional components augment the robot control system.  Common uses in FRC competition include 
 * using a co-processor board to handle robot vision
-* using the driver station computer to augment the robot with code that the RoboRio is unable to handle effeciently
+* using the driver station computer to augment the robot with code that the RoboRio is unable to handle efficiently
+
 In both of these cases, one of the challenges is determining the communication settings of the robot in order to connect to it due to DHCP.  Service Discovery can address this challenge by letting the various additions to the robot discover each other and automatically configure themselves to connect to one another. 
