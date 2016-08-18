@@ -11,8 +11,11 @@ __Robot__ - Robot is the highest level entity in the control system.  A robot ca
    * __Solenoids__ - A solenoid is an actuator controlled by the PCM.  It is typically a pneumatic device.
    * __Motors__ - Motors can either be servo motors or motors controlled by a speed controller.  PWM signals are used to control motors.
    * __Sensors__ - Sensors provide inputs to the robot.  These can be digital, like contact switches, or analog, like gyroscopes, distance sensors, etc.  Camera's are also sensors.
-   * __Configuration Items__ - It is often useful to be able to adjust the configuration settings of a subsystem, like the gain on a signal, and on or off switch for  afeature, or the threshold setting for a distance measurement.  
+   * __Configuration Settings__ - It is often useful to be able to adjust the configuration settings of a subsystem, like the gain on a signal, and on or off switch for  afeature, or the threshold setting for a distance measurement.  
 * __Commands__ - Commands are prescribed actions for the robot to do, like `open bomb bay doors`.  Commands can require one or more subsystems.
 * __Operator Interfaces__ - An operator interface is a device that enables a human to interact with a robot.  Typical OI's include joysticks and a console.  Operator Interface typically include:
    * __Buttons__ - Buttons on a joystick or in a console can be used to trigger a command, cancel a command or toggle a command.
    * __Axis__ - Axis are typically analog outputs from a joystick, like a left/right axis or a up/down axis.
+
+This is the recommended structure to use when designing and implementing the robot.  Although other options are possible, leveraging this structure will simplify the code and organize the code in a more manageable manner.  Deviations from this structure or permissible in individual cases, but efforts to fit this model should be first exhausted.
+
