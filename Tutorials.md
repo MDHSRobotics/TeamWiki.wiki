@@ -13,5 +13,6 @@
 * How to post questions on Chief Delphi
 * How to tailor the MDConsole to your robot
 * How to analyze telemetry information
+* How to use a PIC Controller to have better control over actuators and motors
 
 
