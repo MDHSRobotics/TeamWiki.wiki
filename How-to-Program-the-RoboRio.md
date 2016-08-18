@@ -89,13 +89,14 @@ Below is an example of a configuration for a subsystem.  In our example, a canon
             enableWebSockets();
 
             //add the drive subsystem
-            add(
-                new MDDriveSystem("driveSystem",Type.TankDrive)
-                    .add(MotorPosition.left,new Victor(0))
-                    .add(MotorPosition.right,new Victor(1))
-                    .add(new MDAnalogInput)
-                    .configure()
-            );
+	    add(new MDDriveSystem(this, "driveSystem", Type.TankDrive)
+			.add(MotorPosition.left, new Victor(0))
+			.add(MotorPosition.right, new Victor(1))
+			.add(new MDAnalogInput("distanceSensor",0))
+			.add(new MD_BuiltInAccelerometer("accelerometer"))
+			.configure()
+	    );
+
     
             //add subsystem
             add(
