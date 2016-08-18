@@ -18,4 +18,4 @@ In both of these cases, one of the challenges is determining the communication s
 ![Service Discovery Overview Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Service%20Discovery.png)
 
 ###Sequence Diagram
-![Service Discovery Sequence Diagram]()
+![Service Discovery Sequence Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/4e9ba750562e40318451caddc89acfee33fdef7c/images/Service%20Discovery%20Sequence%20Diagram.png)
