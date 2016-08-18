@@ -3,7 +3,7 @@
 #References
 
 ###Team Documentation
-* [What is the control system?](What is the control system)
+* [What is Service Discovery?](What is Service Discovery)
 
 ###External References
 * [FRC Website](http://www.firstinspires.org/robotics/frc)
