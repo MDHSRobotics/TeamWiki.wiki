@@ -19,3 +19,8 @@ __Robot__ - Robot is the highest level entity in the control system.  A robot ca
 
 This is the recommended structure to use when designing and implementing the robot.  Although other options are possible, leveraging this structure will simplify the code and organize the code in a more manageable manner.  Deviations from this structure or permissible in individual cases, but efforts to fit this model should be first exhausted.
 
+###Control System Component View
+![Control System Component View](https://www.gliffy.com/go/publish/image/11026179/L.png)
+
+###Control System Relationship Diagram
+![Control System Relationship Diagram](https://www.gliffy.com/go/publish/image/11026215/L.png)
