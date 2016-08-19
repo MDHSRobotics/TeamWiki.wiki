@@ -34,7 +34,13 @@ Other drive systems are possible but will require custom development.
 Determine the type of drive system your robot will require, include that in the subsystem design document.
 
 ## Configure Robot
-The robot is configured by the code.  One of the improvements over the out of the box framework has been the simplification of the steps needed to configure the robot.  All robot configuration is done in the Robot class within the configureRobot() method. You can configure global settings as well as subsystems.
+The robot is configured by the code.  One of the improvements over the out of the box framework has been the simplification of the steps needed to configure the robot.  All robot configuration is done 2 places:
+* __Robot.java__ 
+* __OI.java__
+
+The Robot.java file is where one configures the commands, subsystems, actuators and sensors of the robot. The configuration code is put in the _configureRobot()_ method.  There are a few global settings that are also configured in this method.
+
+The OI.java file is where one configures operator interface related items, like what command is triggered when a button is pressed an in what direction a robot moves when one of the joysticks is moved in a particular manner.  The configuration code is put in the _configureOI()_ method.  
 
 ####Global Settings
 A few global robot settings can be configured.  They are:
