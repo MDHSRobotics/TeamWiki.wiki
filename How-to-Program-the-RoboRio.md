@@ -15,6 +15,7 @@ Each season will require a unique fit to purpose robot.  A project must be creat
 *  fork [MaterBot](https://github.com/MDHSRobotics/MaterBot), see the [How to Fork MaterBot](How to Fork MaterBot) tutorial for instructions.
 
 ## Design Robot Subsystems
+First, review [Control System Contepts](Control System Contepts).
 A robot will have a number of actuators, motors and sensors needed to achieve the objectives of the mission.  These are organized in subsystems.  A robot typically has 1 drive subsystem.  A robot can have additional subsystems based on robot needs.  For example, a robot could have an arm subsystem and lift subsystem.  For each subsystem, determine the following:
 * motors needed by the subsystem
 * actuators, e.g. pneumatic linear actuator, needed by the subsystem
