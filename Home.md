@@ -15,3 +15,4 @@
 ###[Tutorials](Tutorials)
 ###_Design Workbooks_
 
+_note_: italicized items are still outstanding
