@@ -1,4 +1,4 @@
-[Home](Home) / [References](Refrences)
+[Home](Home) / [References](References)
 
 #Control System Concepts
 
