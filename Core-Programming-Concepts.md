@@ -4,23 +4,52 @@
 
 * A program is a set of instructions that tell a computer or machine what to do
 
+* All programming languages have keywords and syntax.  These are special words that are specific to the language and are the basis of the programming language you use. Java examples:
+   * primitive types: int, byte, boolean, double
+   * control flow: for, while, return
+   * conditional:  if, else
+   * OO:  new, extends, implements
 * Data is stored in variables
    * Java and may other programming languages have primitive types and also Object types
       * primitive type examples: int, byte, boolean, double
-      * `int x;`
+      * `int grade;`
    * Similar data can be grouped in collections
       * arrays, Java Collections
+      * `int[] grades;`
+* Most languages define operators which define language specific operations to be applied to variables 
+      * mathematical operators: __+__, __-__, __*__, __/__
+      * logical operators:  __&&__, __||__, __!__
+      * conditional operators:  __>__, __<__, __==__, __<=__, __>=__, __!=__
 * A statement is a line of code, a specific instruction for the computer to execute.  Examples:
    * declare variable
+      * `int grade;`
+      * `int grade=90;`
    * assign a value to a variable
+      * `grade=85;`
+      * `grade=grade+grade*0.1;`
    * run a function
-* All programming languages have keywords and syntax.  These are special words that are specific to the language and are the basis of the programming language you use. Java examples:
-   * primitive types: int, byte, boolean, double
-   * control flow: for, while
-   * conditional:  if, else
-   * OO:  new, extends, implements
+      * calculateGrade(testAnswers);
 * Most programming languages support conditional logic
    * if something is true, then do something, otherwise, do something else
+   *  
+
+` if(grade>=90){
+    return "A";
+  }
+  else if(grade>=80){
+    return "B";
+  }
+  else if(grade>=70){
+    return "C";
+  }
+  else if(grade>=60){
+    return "D";
+  }
+  else{
+    return "F";
+  }
+`
+   
 * Most programming language support control flow:
    * examples: for loops, while loops
    * 3 parts: initialization, condition, update 
