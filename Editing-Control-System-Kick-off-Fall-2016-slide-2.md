@@ -2,7 +2,7 @@
 
 # Control System Kick off   Fall 2016
 
-[previous](Editing Control System Kick off Fall 2016)
+[previous](Control System Kick-off - Fall 2016)
 
 ![Control System Kick Off Fall 2016](https://github.com/MDHSRobotics/TeamWiki/blob/master/documents/Control%20System%20KickOff%20Fall%202016%20-%20Slide2.PNG)
 
