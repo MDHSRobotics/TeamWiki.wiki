@@ -1,4 +1,6 @@
-### 3. [Lab 1 - Hello World](Lab 1 - Hello World)
+[Home](Home) / [References](References) / [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
+
+# Lab 1 - Hello World
    1. Use the [tutorialspoint online editor](http://www.tutorialspoint.com/compile_java_online.php)
       It will load with the famous Hello World example already filled in
    2. Click on compile
