@@ -35,7 +35,8 @@
       grade=85;
       grade=grade+grade*0.1;
 ```
-   * run a function
+   * run a function, sometimes called methods, which is a code block that can be called by a statement, can often take one or more parameters and can often return a result
+
 ```java
       calculateGrade(testAnswers);
 ```
@@ -85,10 +86,7 @@
        done = amIDone();
     }
 ```
-* code block or statement block
-   * a sequential set of statements 
-* Most programming languages have functions, sometimes called methods
-   * a code block that can be called by a statement, can often take one or more parameters and can often return a result
+ 
 * Java and other OO programming languages define objects
    * an encapsulation of variables (properties) and functions (methods or behaviours)
    * model real world concepts
