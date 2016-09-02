@@ -12,3 +12,6 @@ The objective of this document is to help orient those who are new to programmin
    * [Programming Intro](https://www.khanacademy.org/computing/computer-programming/programming/intro-to-programming/v/programming-intro)
    * [Java Basics](http://www.tutorialspoint.com/java/java_basic_syntax.htm)
    * [OO Concepts](http://beginnersbook.com/2013/04/oops-concepts/)
+
+
+[next](Introduction to Programming - Part 2)
