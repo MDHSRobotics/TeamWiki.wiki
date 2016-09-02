@@ -16,7 +16,9 @@ The objective of this document is to help orient those who are new to programmin
 ### 3. [Lab 1 - Hello World](Lab 1 - Hello World)
 ### 4. [Lab 2 - Hello (personalized)](Lab 2 - Hello Personalized)
 ### 5. [FRC Control System Contepts](Control System Contepts)
-### 6. []()
-### 6. [Base Robot Project](https://github.com/MDHSRobotics/MaterBot)
+### 6. [Understanding the robot lifecycle](Understanding the robot lifecycle)
+### 7. []()
+### 8. [Base Robot Project](https://github.com/MDHSRobotics/MaterBot)
+
 
 [next](Introduction to Programming - Part 2)
