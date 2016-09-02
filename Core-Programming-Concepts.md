@@ -33,23 +33,23 @@
    * if something is true, then do something, otherwise, do something else
    *  
 
-`
- if(grade>=90){
-    return "A";
-  }
-  else if(grade>=80){
-    return "B";
-  }
-  else if(grade>=70){
-    return "C";
-  }
-  else if(grade>=60){
-    return "D";
-  }
-  else{
-    return "F";
-  }
-`
+
+    if(grade>=90){
+       return "A";
+    }
+    else if(grade>=80){
+       return "B";
+    }
+    else if(grade>=70){
+       return "C";
+    }
+    else if(grade>=60){
+       return "D";
+    }
+    else{
+       return "F";
+    }
+
    
 * Most programming language support control flow:
    * examples: for loops, while loops
