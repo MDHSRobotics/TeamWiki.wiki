@@ -12,23 +12,29 @@
 * Data is stored in variables
    * Java and may other programming languages have primitive types and also Object types
       * primitive type examples: int, byte, boolean, double
-      * `int grade;`
+      * ```java int grade;```
    * Similar data can be grouped in collections
       * arrays, Java Collections
-      * `int[] grades;`
+      * ```java int[] grades;```
 * Most languages define operators which define language specific operations to be applied to variables 
       * mathematical operators: __+__, __-__, __*__, __/__
       * logical operators:  __&&__, __||__, __!__
       * conditional operators:  __>__, __<__, __==__, __<=__, __>=__, __!=__
 * A statement is a line of code, a specific instruction for the computer to execute.  Examples:
    * declare variable
-      * `int grade;`
-      * `int grade=90;`
+```java
+      int grade;
+      int grade=90;
+```
    * assign a value to a variable
-      * `grade=85;`
-      * `grade=grade+grade*0.1;`
+```java
+      grade=85;
+      grade=grade+grade*0.1;
+```
    * run a function
-      * calculateGrade(testAnswers);
+```java
+      calculateGrade(testAnswers);
+```
 * Most programming languages support conditional logic
    * if something is true, then do something, otherwise, do something else
 
