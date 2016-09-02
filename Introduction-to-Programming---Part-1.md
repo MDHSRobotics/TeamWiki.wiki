@@ -14,6 +14,6 @@ The objective of this document is to help orient those who are new to programmin
    * [Java Basics](http://www.tutorialspoint.com/java/java_basic_syntax.htm)
 
 ### 3. Lab - Hello World
-
+   1. Use the [tutorialspoint online editor](http://www.tutorialspoint.com/compile_java_online.php)
 
 [next](Introduction to Programming - Part 2)
