@@ -9,6 +9,7 @@
         String name = "Monarch";
         System.out.println("Hello "+name);
      }
-```   Feel free to change the content of the name string to be your own name
+```   
+Feel free to change the content of the name string to be your own name
    2. Click on compile and then click on execute
    2. A personalized Hello message will be printed and will reflect the value that you initialized the name variable to.
