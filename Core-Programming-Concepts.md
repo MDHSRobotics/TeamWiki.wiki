@@ -63,6 +63,19 @@
 * Most programming language support control flow:
    * examples: for loops, while loops
    * 3 parts: initialization, condition, update 
+```java
+    for(int i=0;i<limit;i++){
+       grades[i] = calculateGrade(testAnswers[i]);
+    }
+```
+```java
+    boolean done = false;
+     ...
+    while (!done){
+       doSomething();
+       done = amIDone();
+    }
+```
 * code block or statement block
    * a sequential set of statements 
 * Most programming languages have functions, sometimes called methods
