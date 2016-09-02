@@ -12,7 +12,9 @@
 * Data is stored in variables
    * Java and may other programming languages have primitive types and also Object types
       * primitive type examples: int, byte, boolean, double
-      * ```java int grade;```
+      * ```java 
+int grade;
+```
    * Similar data can be grouped in collections
       * arrays, Java Collections
       * ```java int[] grades;```
