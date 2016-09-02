@@ -12,12 +12,14 @@
 * Data is stored in variables
    * Java and may other programming languages have primitive types and also Object types
       * primitive type examples: int, byte, boolean, double
-      * ```java 
+```java 
 int grade;
 ```
    * Similar data can be grouped in collections
       * arrays, Java Collections
-      * ```java int[] grades;```
+```java 
+      java int[] grades;
+```
 * Most languages define operators which define language specific operations to be applied to variables 
       * mathematical operators: __+__, __-__, __*__, __/__
       * logical operators:  __&&__, __||__, __!__
