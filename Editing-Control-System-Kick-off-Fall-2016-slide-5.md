@@ -2,8 +2,8 @@
 
 # Control System Kick off   Fall 2016
 
-[previous](Editing Control System Kick off Fall 2016-slide 3)
+[previous](Editing Control System Kick off Fall 2016-slide 4)
 
-![Control System Kick Off Fall 2016](https://github.com/MDHSRobotics/TeamWiki/blob/master/documents/Control%20System%20KickOff%20Fall%202016%20-%20Slide4.PNG)
+![Control System Kick Off Fall 2016](https://github.com/MDHSRobotics/TeamWiki/blob/master/documents/Control%20System%20KickOff%20Fall%202016%20-%20Slide5.PNG)
 
-[next](Editing Control System Kick off Fall 2016-slide 5)
+[next](Editing Control System Kick off Fall 2016-slide 6)
