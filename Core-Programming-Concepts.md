@@ -35,8 +35,7 @@
       grade=85;
       grade=grade+grade*0.1;
 ```
-   * run a function, sometimes called methods, which is a code block that can be called by a statement, can often take one or more parameters and can often return a result
-
+   * run a function, sometimes called a method
 ```java
       calculateGrade(testAnswers);
 ```
@@ -47,6 +46,12 @@
       grade=grade+grade*0.1;
       calculateGrade(testAnswers);
 }
+```
+
+* Most languages a have functions, sometimes called methods, which define a code block to be executed when it is called in a statement.  Functions often take one or more parameters and often return a result
+
+```java
+      grade = calculateGrade(testAnswers);
 ```
 
 * Most programming languages support conditional logic
