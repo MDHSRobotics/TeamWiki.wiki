@@ -32,6 +32,7 @@
 * Most programming languages support conditional logic
    * if something is true, then do something, otherwise, do something else
 
+```java
     if(grade>=90){
        return "A";
     }
@@ -47,6 +48,7 @@
     else{
        return "F";
     }
+```
    
 * Most programming language support control flow:
    * examples: for loops, while loops
