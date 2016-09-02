@@ -13,7 +13,7 @@ The objective of this document is to help orient those who are new to programmin
    * [Core Programming Concepts](Core Programming Concepts)
    * [Java Basics](http://www.tutorialspoint.com/java/java_basic_syntax.htm)
 
-### 3. Lab - Hello World
+### 3. [Lab 1 - Hello World](Lab 1 - Hello World)
    1. Use the [tutorialspoint online editor](http://www.tutorialspoint.com/compile_java_online.php)
       It will load with the famous Hello World example already filled in
    2. Click on compile
