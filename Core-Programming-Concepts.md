@@ -39,6 +39,15 @@
 ```java
       calculateGrade(testAnswers);
 ```
+   * Statements can be grouped together into a code block
+```java
+{
+      int grade=90;
+      grade=grade+grade*0.1;
+      calculateGrade(testAnswers);
+}
+```
+
 * Most programming languages support conditional logic
    * if something is true, then do something, otherwise, do something else
 
