@@ -11,7 +11,7 @@ The objective of this document is to help orient those who are new to programmin
    * [What is Computer Programming?](https://www.brainpop.com/technology/computerscience/computerprogramming/)
    * [Programming Intro](https://www.khanacademy.org/computing/computer-programming/programming/intro-to-programming/v/programming-intro)
    * [Core Programming Concepts](Core Programming Concepts)
-   * [Java Basics](http://www.tutorialspoint.com/java/index.htm)
+   * [Java Basics](http://www.tutorialspoint.com/java/java_basic_syntax.htm)
 
 ### 3. Lab - Hello World
 
