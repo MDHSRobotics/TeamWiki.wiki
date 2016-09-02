@@ -9,5 +9,6 @@ The objective of this document is to help orient those who are new to programmin
 ### 2. What is programming?
    * [Why Learn To Code?](https://youtu.be/nKIu9yen5nc)
    * [What is Computer Programming?](https://www.brainpop.com/technology/computerscience/computerprogramming/)
-   * [Programming Intro](https://www.khanacademy.org/computing/computer-programming/programming/intro-to-programming/v/programming-intro)
+   * [Java Basics](http://www.tutorialspoint.com/java/java_basic_syntax.htm)
    * [OO Concepts](http://beginnersbook.com/2013/04/oops-concepts/)
+   * [Programming Intro](https://www.khanacademy.org/computing/computer-programming/programming/intro-to-programming/v/programming-intro)
