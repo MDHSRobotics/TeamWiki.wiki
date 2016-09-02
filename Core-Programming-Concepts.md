@@ -95,6 +95,8 @@
 * Java and other OO programming languages define objects
    * an encapsulation of variables (properties) and functions (methods or behaviours)
    * model real world concepts
+   * why?  do to cool things
+      * polymorhism, encapsulation, encapsulation, inheritance, etc.
 ```java
     public class Radio{
         private Song[] musicLibrary;
@@ -113,5 +115,4 @@
     }
 ```
 
-   * why?  do to cool things
-      * polymorhism, encapsulation, encapsulation, inheritance, etc.
+   
