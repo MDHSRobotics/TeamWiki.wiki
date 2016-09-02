@@ -98,7 +98,7 @@
    * why?  do to cool things
       * polymorhism, encapsulation, encapsulation, inheritance, etc.
 ```java
-    public class Radio{
+    public class MusicPlayer{
         private Song[] musicLibrary;
         private ing currentSong;
         public Radio(Hashtable<String,Song> musicLibrary){
