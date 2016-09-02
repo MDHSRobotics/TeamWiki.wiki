@@ -15,5 +15,10 @@ The objective of this document is to help orient those who are new to programmin
 
 ### 3. Lab - Hello World
    1. Use the [tutorialspoint online editor](http://www.tutorialspoint.com/compile_java_online.php)
+      It will load with the famous Hello World example already filled in
+   2. Click on compile
+   2. Click on execute
+   2. Hello World will be printed on the output console
+
 
 [next](Introduction to Programming - Part 2)
