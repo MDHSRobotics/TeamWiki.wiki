@@ -205,6 +205,7 @@ public class Joshua extends RobotBase{
 
 2. Finish the Game class
    * update the main method to the following:
+
    ```java
 public class Game{
 
@@ -234,8 +235,10 @@ public class Game{
             players[i].speak();
         }
     } 
+    
 }
    ```
+
    * implement the selectPlayers method
    ```java
 public class Game{
@@ -275,13 +278,12 @@ public class Game{
             player2 = (int)(Math.random()*count);
         }
         
-        RobotBase players = new RobotBase[2];
+        RobotBase[] players = new RobotBase[2];
         players[0] = options[player1];
         players[1] = options[player2];
         return players;
     }
 }
-
    ```
  
 2. Run the simulation
