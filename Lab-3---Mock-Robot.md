@@ -119,3 +119,23 @@ public class WallE inherits RobotBase{
 }
    ```
 
+2. Create the Chappie class
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `Chappie.java`
+   * make the content of the Chappie.java file the following:
+ 
+   ```java
+public class Chappie inherits RobotBase{
+    public Chappie(){
+        super("Chappie")
+    }
+    
+    public initialize(){
+        setThought("I've got blings!");
+    }
+
+    public speak(){
+        System.out.println(getThought());
+    }
+    
+}
+   ```
