@@ -19,8 +19,12 @@ In this lab, you will create a system that simulates the FRC system and models t
 
    1. Use the [tutorialspoint online editor](http://www.tutorialspoint.com/compile_java_online.php)
       It will load with the famous Hello World example already filled in
-   2. In the file menu on the left, right click on the HelloWorld.java file and rename it Game.java
-   3. Change the class name from HelloWorld to Game.  Change the string to `"Game starting ..."`Your file content should look like the following:
+   2. Change HelloWorld.java to Game.java
+      * select HelloWorld.java in the left file panel and use the file menu at the top to rename the file to `Game.java`
+      * change the class name from `HelloWorld` to `Game`
+      * change the string to `"Game starting ..."`
+      * Your file content should look like the following:
+
 ```java
 public class Game{
 
@@ -29,3 +33,5 @@ public class Game{
      }
 }
 ```
+   2. In the file menu on the left, select the right click on the HelloWorld.java file and rename it Game.java
+   3. Change the class name from HelloWorld to Game.  Change the string to `"Game starting ..."`
