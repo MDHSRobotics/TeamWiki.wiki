@@ -202,3 +202,10 @@ public class Joshua inherits RobotBase{
     
 }
    ```
+
+2. Finish the Game class
+   * update the main method to the following:
+   ```java
+   ```
+   * 
+ 
