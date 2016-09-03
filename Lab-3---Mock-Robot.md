@@ -225,12 +225,12 @@ public class Game{
         
         for(int i=0;i<players.length;i++){
             players[i].init();
-            players[i].setState("initialized")
+            players[i].setState("initialized");
         }
 
         System.out.println("Parlay ...");
         for(int i=0;i<players.length;i++){
-            players[i].setState("speaking")
+            players[i].setState("speaking");
             players[i].speak();
         }
     } 
@@ -257,12 +257,12 @@ public class Game{
         
         for(int i=0;i<players.length;i++){
             players[i].init();
-            players[i].setState("initialized")
+            players[i].setState("initialized");
         }
 
         System.out.println("Parlay ...");
         for(int i=0;i<players.length;i++){
-            players[i].setState("speaking")
+            players[i].setState("speaking");
             players[i].speak();
         }
     } 
