@@ -44,7 +44,7 @@ public class Game{
  
    ```java
 public abstract class RobotBase{
-    public abstract initialize();
+    public abstract init();
     public abstract void speak();
     
     private String name;
