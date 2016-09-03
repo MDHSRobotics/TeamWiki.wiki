@@ -76,3 +76,10 @@ public abstract class RobotBase{
     
 }
    ```
+
+2. Create the C3PO class
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `C3PO.java`
+   * make the content of the C3PO.java file the following:
+ 
+   ```java
+   ```
