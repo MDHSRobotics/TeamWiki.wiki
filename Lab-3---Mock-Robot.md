@@ -139,3 +139,24 @@ public class Chappie inherits RobotBase{
     
 }
    ```
+
+2. Create the Terminator class
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `Terminator.java`
+   * make the content of the Terminator.java file the following:
+ 
+   ```java
+public class Terminator inherits RobotBase{
+    public Terminator(){
+        super("Terminator")
+    }
+    
+    public initialize(){
+        setThought("I'll be back!");
+    }
+
+    public speak(){
+        System.out.println(getThought());
+    }
+    
+}
+   ```
