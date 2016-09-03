@@ -20,7 +20,7 @@ In this lab, you will create a system that simulates the FRC system and models t
 1. Use the [tutorialspoint online editor](http://www.tutorialspoint.com/compile_java_online.php)
       It will load with the famous Hello World example already filled in
 2. Create initial Game.java file
-   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to Game.java
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `Game.java`
    * select the HelloWord.java file and use the file menu to delete it
    * make the content of the Game.java file the following:
  
@@ -51,3 +51,12 @@ public class Game{
    ![compiler options](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/java%20lab3%20-%20compiler%20options.jpg)
    * click on the compile button and correct any errors you may have made
    * click on the execute button.  The program will execute and result in `Game state: starting` being printed in the console
+
+2. Create the RobotBase class
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `RobotBase.java`
+   * make the content of the Robot.java file the following:
+ 
+   ```java
+public class RobotBase{
+}
+   ```
