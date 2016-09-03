@@ -46,5 +46,7 @@ public class Game{
 
    ```
 
-2. In the file menu on the left, select the right click on the HelloWorld.java file and rename it Game.java
+2. Change the project settings to compile and run your new java file
+   * using the project / compile options menu, change the settings to the following:
+   ![compiler options](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/java%20lab3%20-%20compiler%20options.jpg)
 3. Change the class name from HelloWorld to Game.  Change the string to `"Game starting ..."`
