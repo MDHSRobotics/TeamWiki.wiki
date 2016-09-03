@@ -40,7 +40,7 @@ public class Game{
 
 2. Create the RobotBase class
    * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `RobotBase.java`
-   * make the content of the Robot.java file the following:
+   * make the content of the RobotBase.java file the following:
  
    ```java
 public abstract class RobotBase{
