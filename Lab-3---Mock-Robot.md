@@ -238,6 +238,54 @@ public class Game{
    ```
    * implement the selectPlayers method
    ```java
+public class Game{
+
+    public static void main(String[] args){
+        System.out.println("Game starting ... ");
+        
+        RobotBase[] robotOptions = new RobotBase[6];
+        robotOptions[0] = new C3PO();
+        robotOptions[1] = new WallE();
+        robotOptions[2] = new Chappie();
+        robotOptions[3] = new Terminator();
+        robotOptions[4] = new B9();
+        robotOptions[5] = new Joshua();
+        
+        RobotBase[] players = selectPlayers(robotOptions);
+        
+        System.out.println("Initializing robots");
+        
+        for(int i=0;i<players.length;i++){
+            players[i].init();
+            players[i].setState("initialized")
+        }
+
+        System.out.println("Parlay ...");
+        for(int i=0;i<players.length;i++){
+            players[i].setState("speaking")
+            players[i].speak();
+        }
+    } 
+    
+    public static RobotBase[] selectPlayers(RobotBase[] options){
+        int count = options.length;
+        int player1 = (int)(Math.random()*count);
+        int player2 = player1;
+        while(player2 == player1){
+            player2 = (int)(Math.random()*count);
+        }
+        
+        RobotBase players = new RobotBase[2];
+        players[0] = options[player1];
+        players[1] = options[player2];
+        return players;
+    }
+}
 
    ```
  
+2. Run the simulation
+   * click on the compile button and correct any errors you may have made
+   * click on the execute button.  The program will execute and result in the following output:
+   ```
+   ```
