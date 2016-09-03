@@ -87,7 +87,7 @@ public class C3PO inherits RobotBase{
         super("C3PO")
     }
     
-    public initialize(){
+    public init(){
         setThought("It's time like this that I really feel like shutting down.");
     }
 
@@ -108,7 +108,7 @@ public class WallE inherits RobotBase{
         super("Wall-E")
     }
     
-    public initialize(){
+    public init(){
         setThought("Wall-E!");
     }
 
@@ -129,7 +129,7 @@ public class Chappie inherits RobotBase{
         super("Chappie")
     }
     
-    public initialize(){
+    public init(){
         setThought("I've got blings!");
     }
 
@@ -150,7 +150,7 @@ public class Terminator inherits RobotBase{
         super("Terminator")
     }
     
-    public initialize(){
+    public init(){
         setThought("I'll be back!");
     }
 
@@ -171,7 +171,7 @@ public class B9 inherits RobotBase{
         super("B9")
     }
     
-    public initialize(){
+    public init(){
         setThought("Danger, Will Robinson!");
     }
 
@@ -192,7 +192,7 @@ public class Joshua inherits RobotBase{
         super("Joshua")
     }
     
-    public initialize(){
+    public init(){
         setThought("How about a nice game of chess?");
     }
 
@@ -206,6 +206,35 @@ public class Joshua inherits RobotBase{
 2. Finish the Game class
    * update the main method to the following:
    ```java
+public class Game{
+
+    public static void main(String[] args){
+        System.out.println("Game starting ... ");
+        
+        RobotBase[] robotOptions = new RobotBase[6];
+        robotOptions[0] = new C3PO();
+        robotOptions[1] = new WallE();
+        robotOptions[2] = new Chappie();
+        robotOptions[3] = new Terminator();
+        robotOptions[4] = new B9();
+        robotOptions[5] = new Joshua();
+        
+        RobotBase[] players = selectPlayers(robotOptions);
+        
+        System.out.println("Initializing robots");
+        
+        for(int i=0;i<players.length;i++){
+            players[i].init();
+            players[i].setState("initialized")
+        }
+
+        System.out.println("Parlay ...");
+        for(int i=0;i<players.length;i++){
+            players[i].setState("speaking")
+            players[i].speak();
+        }
+    } 
+}
    ```
    * 
  
