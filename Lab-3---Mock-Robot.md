@@ -181,3 +181,24 @@ public class B9 inherits RobotBase{
     
 }
    ```
+
+2. Create the Joshua class
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `Joshua.java`
+   * make the content of the Joshua.java file the following:
+ 
+   ```java
+public class Joshua inherits RobotBase{
+    public Joshua(){
+        super("Joshua")
+    }
+    
+    public initialize(){
+        setThought("How about a nice game of chess?");
+    }
+
+    public speak(){
+        System.out.println(getThought());
+    }
+    
+}
+   ```
