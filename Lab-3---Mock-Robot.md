@@ -24,14 +24,14 @@ In this lab, you will create a system that simulates the FRC system and models t
    * select the HelloWord.java file and use the file menu to delete it
    * make the content of the Game.java file the following:
  
-```java
+   ```java
 public class Game{
 
      public static void main(String []args){
         System.out.println("Game starting ...");
      }
 }
-```
+   ```
 
 2. In the file menu on the left, select the right click on the HelloWorld.java file and rename it Game.java
 3. Change the class name from HelloWorld to Game.  Change the string to `"Game starting ..."`
