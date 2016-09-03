@@ -289,6 +289,21 @@ public class Game{
  
 2. Run the simulation
    * click on the compile button and correct any errors you may have made
-   * click on the execute button.  The program will execute and result in the following output:
+   * click on the execute button.  The program will execute and result in an output similar to the following, though the speaking robots will be random:
    ```
+Game starting ...                                                                                                                                                                                      
+robot C3PO state: created                                                                                                                                                                              
+robot Wall-E state: created                                                                                                                                                                            
+robot Chappie state: created                                                                                                                                                                           
+robot Terminator state: created                                                                                                                                                                        
+robot B9 state: created                                                                                                                                                                                
+robot Joshua state: created                                                                                                                                                                            
+Initializing robots                                                                                                                                                                                    
+robot C3PO state: initialized                                                                                                                                                                          
+robot Terminator state: initialized                                                                                                                                                                    
+Parlay ...                                                                                                                                                                                             
+robot C3PO state: speaking                                                                                                                                                                             
+It's time like this that I really feel like shutting down.                                                                                                                                             
+robot Terminator state: speaking                                                                                                                                                                       
+I'll be back!  
    ```
