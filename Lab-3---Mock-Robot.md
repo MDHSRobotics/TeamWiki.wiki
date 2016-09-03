@@ -84,7 +84,7 @@ public abstract class RobotBase{
    ```java
 public class C3PO inherits RobotBase{
     public C3PO(){
-        super("C3PO")
+        super("C3PO");
     }
     
     public init(){
@@ -105,7 +105,7 @@ public class C3PO inherits RobotBase{
    ```java
 public class WallE inherits RobotBase{
     public WallE(){
-        super("Wall-E")
+        super("Wall-E");
     }
     
     public init(){
@@ -126,7 +126,7 @@ public class WallE inherits RobotBase{
    ```java
 public class Chappie inherits RobotBase{
     public Chappie(){
-        super("Chappie")
+        super("Chappie");
     }
     
     public init(){
@@ -147,7 +147,7 @@ public class Chappie inherits RobotBase{
    ```java
 public class Terminator inherits RobotBase{
     public Terminator(){
-        super("Terminator")
+        super("Terminator");
     }
     
     public init(){
@@ -168,7 +168,7 @@ public class Terminator inherits RobotBase{
    ```java
 public class B9 inherits RobotBase{
     public B9(){
-        super("B9")
+        super("B9");
     }
     
     public init(){
@@ -189,7 +189,7 @@ public class B9 inherits RobotBase{
    ```java
 public class Joshua inherits RobotBase{
     public Joshua(){
-        super("Joshua")
+        super("Joshua");
     }
     
     public init(){
