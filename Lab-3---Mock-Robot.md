@@ -26,24 +26,10 @@ In this lab, you will create a system that simulates the FRC system and models t
  
    ```java
 public class Game{
-    private String state;
-    public String getState(){
-        return state;
-    }
-    public void setState(String state){
-        this.state = state;
-    }
-
-    public Game(){
-        setState("starting");
-    }
-
     public static void main(String[] args){
-        Game game = new Game();
-        System.out.println("Game state: "+game.getState());
+        System.out.println("Game starting ... ");
     } 
 }
-
    ```
 
 2. Change the project settings to compile and run your new java file
