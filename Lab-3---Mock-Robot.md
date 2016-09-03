@@ -97,3 +97,25 @@ public class C3PO inherits RobotBase{
     
 }
    ```
+
+2. Create the WallE class
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `WallE.java`
+   * make the content of the WallE.java file the following:
+ 
+   ```java
+public class WallE inherits RobotBase{
+    public WallE(){
+        super("Wall-E")
+    }
+    
+    public initialize(){
+        setThought("Wall-E!");
+    }
+
+    public speak(){
+        System.out.println(getThought());
+    }
+    
+}
+   ```
+
