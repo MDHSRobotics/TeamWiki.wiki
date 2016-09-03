@@ -82,7 +82,7 @@ public abstract class RobotBase{
    * make the content of the C3PO.java file the following:
  
    ```java
-public class C3PO inherits RobotBase{
+public class C3PO extends RobotBase{
     public C3PO(){
         super("C3PO");
     }
@@ -103,7 +103,7 @@ public class C3PO inherits RobotBase{
    * make the content of the WallE.java file the following:
  
    ```java
-public class WallE inherits RobotBase{
+public class WallE extends RobotBase{
     public WallE(){
         super("Wall-E");
     }
@@ -124,7 +124,7 @@ public class WallE inherits RobotBase{
    * make the content of the Chappie.java file the following:
  
    ```java
-public class Chappie inherits RobotBase{
+public class Chappie extends RobotBase{
     public Chappie(){
         super("Chappie");
     }
@@ -145,7 +145,7 @@ public class Chappie inherits RobotBase{
    * make the content of the Terminator.java file the following:
  
    ```java
-public class Terminator inherits RobotBase{
+public class Terminator extends RobotBase{
     public Terminator(){
         super("Terminator");
     }
@@ -166,7 +166,7 @@ public class Terminator inherits RobotBase{
    * make the content of the B9.java file the following:
  
    ```java
-public class B9 inherits RobotBase{
+public class B9 extends RobotBase{
     public B9(){
         super("B9");
     }
@@ -187,7 +187,7 @@ public class B9 inherits RobotBase{
    * make the content of the Joshua.java file the following:
  
    ```java
-public class Joshua inherits RobotBase{
+public class Joshua extends RobotBase{
     public Joshua(){
         super("Joshua");
     }
