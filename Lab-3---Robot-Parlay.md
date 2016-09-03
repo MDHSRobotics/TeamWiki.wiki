@@ -1,6 +1,6 @@
 [Home](Home) / [References](References) / [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
 
-# Lab 3 - Mock Robot
+# Lab 3 - Robot Parlay
 
 #### Objective
 In this lab, you will use Java's Object Oriented capabilities to simulate the FRC framework
