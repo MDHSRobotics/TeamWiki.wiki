@@ -49,5 +49,5 @@ public class Game{
 2. Change the project settings to compile and run your new java file
    * using the project / compile options menu, change the settings to the following:
    ![compiler options](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/java%20lab3%20-%20compiler%20options.jpg)
-2. click on the compile button and correct any errors you may have made
-2. click on the execute button.  The program will execute and result in `Game state: starting` being printed in the console
+   * click on the compile button and correct any errors you may have made
+   * click on the execute button.  The program will execute and result in `Game state: starting` being printed in the console
