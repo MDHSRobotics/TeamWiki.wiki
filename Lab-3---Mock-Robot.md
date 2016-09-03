@@ -19,3 +19,13 @@ In this lab, you will create a system that simulates the FRC system and models t
 
    1. Use the [tutorialspoint online editor](http://www.tutorialspoint.com/compile_java_online.php)
       It will load with the famous Hello World example already filled in
+   2. In the file menu on the left, right click on the HelloWorld.java file and rename it Game.java
+   3. Change the class name from HelloWorld to Game.  Your file content should look like the following:
+```java
+public class Game{
+
+     public static void main(String []args){
+        System.out.println("Hello World");
+     }
+}
+```
