@@ -236,5 +236,8 @@ public class Game{
     } 
 }
    ```
-   * 
+   * implement the selectPlayers method
+   ```java
+
+   ```
  
