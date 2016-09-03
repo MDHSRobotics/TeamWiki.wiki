@@ -43,6 +43,36 @@ public class Game{
    * make the content of the Robot.java file the following:
  
    ```java
-public class RobotBase{
+public abstract class RobotBase{
+    public abstract initialize();
+    public abstract void speak();
+    
+    private String name;
+    public String getName(){
+        return name;
+    }
+
+    private String state;
+    public String getState(){
+        return state;
+    }
+    public void setState(String state){
+        this.state = state;
+        System.out.println("robot "+getName()+" state: "+getState());
+    }
+    
+    private String thought;
+    public String getThought(){
+        return thought;
+    }
+    public void setThought(String thought){
+        this.thought = thought;
+    }
+    
+    public RobotBase (String name){
+        this.name = name;
+        setState("created");
+    }
+    
 }
    ```
