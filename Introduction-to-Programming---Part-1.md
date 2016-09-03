@@ -20,7 +20,8 @@ The objective of this document is to help orient those who are new to programmin
 ### 7. [FRC Java](https://wpilib.screenstepslive.com/s/4485/m/13809)
    * [wpilibj framework by Worcester Polytechnic Institute (WPI)](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
-### 8. [Base Robot Project](https://github.com/MDHSRobotics/MaterBot)
+### 8. [Lab 3 - Mock Robot](Lab 3 - Mock Robot)
+### 9. [Base Robot Project](https://github.com/MDHSRobotics/MaterBot)
 
 
 [next](Introduction to Programming - Part 2)
