@@ -160,3 +160,24 @@ public class Terminator inherits RobotBase{
     
 }
    ```
+
+2. Create the B9 class
+   * use the file menu to create a new file.  The file will be empty and will be named NewFile.java.  Use the file menu to rename the file to `B9.java`
+   * make the content of the B9.java file the following:
+ 
+   ```java
+public class B9 inherits RobotBase{
+    public B9(){
+        super("B9")
+    }
+    
+    public initialize(){
+        setThought("Danger, Will Robinson!");
+    }
+
+    public speak(){
+        System.out.println(getThought());
+    }
+    
+}
+   ```
