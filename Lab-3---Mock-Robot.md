@@ -44,7 +44,7 @@ public class Game{
  
    ```java
 public abstract class RobotBase{
-    public abstract init();
+    public abstract void init();
     public abstract void speak();
     
     private String name;
@@ -75,6 +75,7 @@ public abstract class RobotBase{
     }
     
 }
+
    ```
 
 2. Create the C3PO class
@@ -87,11 +88,11 @@ public class C3PO extends RobotBase{
         super("C3PO");
     }
     
-    public init(){
+    public void init(){
         setThought("It's time like this that I really feel like shutting down.");
     }
 
-    public speak(){
+    public void speak(){
         System.out.println(getThought());
     }
     
@@ -108,11 +109,11 @@ public class WallE extends RobotBase{
         super("Wall-E");
     }
     
-    public init(){
+    public void init(){
         setThought("Wall-E!");
     }
 
-    public speak(){
+    public void speak(){
         System.out.println(getThought());
     }
     
@@ -129,11 +130,11 @@ public class Chappie extends RobotBase{
         super("Chappie");
     }
     
-    public init(){
+    public void init(){
         setThought("I've got blings!");
     }
 
-    public speak(){
+    public void speak(){
         System.out.println(getThought());
     }
     
@@ -150,11 +151,11 @@ public class Terminator extends RobotBase{
         super("Terminator");
     }
     
-    public init(){
+    public void init(){
         setThought("I'll be back!");
     }
 
-    public speak(){
+    public void speak(){
         System.out.println(getThought());
     }
     
@@ -171,11 +172,11 @@ public class B9 extends RobotBase{
         super("B9");
     }
     
-    public init(){
+    public void init(){
         setThought("Danger, Will Robinson!");
     }
 
-    public speak(){
+    public void speak(){
         System.out.println(getThought());
     }
     
@@ -188,18 +189,18 @@ public class B9 extends RobotBase{
  
    ```java
 public class Joshua extends RobotBase{
-    public Joshua(){
-        super("Joshua");
-    }
-    
-    public init(){
-        setThought("How about a nice game of chess?");
-    }
+public Joshua(){
+    super("Joshua");
+}
 
-    public speak(){
-        System.out.println(getThought());
-    }
-    
+public void init(){
+    setThought("How about a nice game of chess?");
+}
+
+public void speak(){
+    System.out.println(getThought());
+}
+
 }
    ```
 
