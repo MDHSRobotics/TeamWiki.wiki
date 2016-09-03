@@ -82,4 +82,18 @@ public abstract class RobotBase{
    * make the content of the C3PO.java file the following:
  
    ```java
+public class C3PO inherits RobotBase{
+    public C3PO(){
+        super("C3PO")
+    }
+    
+    public initialize(){
+        setThought("It's time like this that I really feel like shutting down.");
+    }
+
+    public speak(){
+        System.out.println(getThought());
+    }
+    
+}
    ```
