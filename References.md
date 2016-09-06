@@ -8,6 +8,8 @@
 * [Understanding the robot lifecycle](Understanding the robot lifecycle)
 * [What is Service Discovery?](What is Service Discovery)
 * [What is a PID controller?](What is a PID controller)
+* [Understanding MaterBot](Understanding MaterBot)
+
 
 ###External References
 * [FRC Website](http://www.firstinspires.org/robotics/frc)
