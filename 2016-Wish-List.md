@@ -14,3 +14,6 @@
 * Lidar
 
 ###Equipment
+
+* Additional RoboRio
+
