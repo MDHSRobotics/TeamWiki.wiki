@@ -11,4 +11,6 @@
 
 ###Sensors
 
+* Lidar
+
 ###Equipment
