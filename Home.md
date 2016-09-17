@@ -9,7 +9,7 @@
 
 ###_Season Checklist_
 ###[Team Backlog](Team Backlog)
-###_2016 Wish List_
+###[2016 Wish List](2016 Wish List)
 ###[Repositories](https://github.com/MDHSRobotics)
 ###[References](References)
 ###[Tools](Tools)
