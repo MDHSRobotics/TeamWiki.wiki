@@ -4,7 +4,11 @@
 
 ##Capital Expenditures
 ###Tools
+
 * Chopsaw
+
 ###Hardware
+
 ###Sensors
+
 ###Equipment
