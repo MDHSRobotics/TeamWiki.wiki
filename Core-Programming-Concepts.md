@@ -24,6 +24,18 @@
       * mathematical operators: __+__, __-__, __*__, __/__
       * logical operators:  __&&__, __||__, __!__
       * conditional operators:  __>__, __<__, __==__, __<=__, __>=__, __!=__
+* Most languages provide developers with the ability to add comments to the code
+      * java single line comment:  //
+      * java comment block (can be multiline):  /* ... */
+```java
+      // my really helpful comment line
+      /* 
+         some really helpful
+         and even more valuable information
+         that helps others understand my code and 
+         helps me remember what I was trying to do
+      */
+```
 * A statement is a line of code, a specific instruction for the computer to execute.  Examples:
    * declare variable
 ```java
@@ -35,10 +47,6 @@
       grade=85;
       grade=grade+grade*0.1;
 ```
-   * run a function, sometimes called a method
-```java
-      calculateGrade(testAnswers);
-```
    * Statements can be grouped together into a code block
 ```java
 {
@@ -49,10 +57,20 @@
 ```
 
 * Most languages a have functions, sometimes called methods, which define a code block to be executed when it is called in a statement.  Functions often take one or more parameters and often return a result
-
 ```java
+      // a statement that calls a function with one parameter and returns a value
       grade = calculateGrade(testAnswers);
 ```
+```java
+      // a method or function definition
+      public double calculateGrade(String[] testAnswers){
+         double score = 0;
+         // code statements that calculates how many answers are correct and returns a score
+         // ...
+         return score;
+      }
+```
+
 
 * Most programming languages support conditional logic
    * if something is true, then do something, otherwise, do something else
