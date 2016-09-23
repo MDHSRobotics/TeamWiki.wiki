@@ -2,7 +2,7 @@
 
 #STEAMWORKS 2017 Game Preview
 
-* [2017 FIRST STEAMWORKS Game Teaser](https://www.youtube.com/watch?v=37GBEBLfhWA)
+* [2017 FIRST STEAMWORKS Game Teaser](http://www.firstinspires.org/2017-frc-teaser)
 * [2017 FIRST STEAMWORKS Game Info](http://www.firstinspires.org/robotics/frc/game-and-season)
 
 
