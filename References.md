@@ -16,3 +16,4 @@
 * [FRC Website](http://www.firstinspires.org/robotics/frc)
 * [Chief Delphi](https://www.chiefdelphi.com/forums/portal.php)
 * [Anatomy of a command-based robot program](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599745-scheduling-commands)
+* [Control System Map](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/2016_CS_Layout.jpg) courtesy of team 358.  Check out their page @ [team 358](http://www.team358.org/files/programming/ControlSystem2015-2019/)
