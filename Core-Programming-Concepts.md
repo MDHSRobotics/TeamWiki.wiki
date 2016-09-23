@@ -116,16 +116,24 @@
    * why?  do to cool things
       * polymorhism, encapsulation, inheritance, etc.
 ```java
-    public class MusicPlayer{
-        private Song[] musicLibrary;
-        private ing currentSong;
-        public Radio(Hashtable<String,Song> musicLibrary){
-           this.musicLibrary = musicLibrary;
+    public class IPod{
+
+        //private properties
+        private Song[] playList;
+        private int currentSong;
+
+        //constructor
+        public IPod(Hashtable<String,Song> playList){
+           this.playList= playList;
            int currentSong = 0;
         }
+
+        //method to play current song
         public play(){
-           stream(musicLibrary[currentSong]);
+           stream(playList[currentSong]);
         }
+
+        //method to skip to the next song and play it
         public next(){
            currentSong = currentSong + 1;
            play();
