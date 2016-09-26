@@ -8,6 +8,8 @@ MaterBot is a base robot developed by Team 4141 that encapsulates features typic
 
 ###[MaterBot project](https://github.com/MDHSRobotics/MaterBot)
 
-###
+###[Why MaterBot?](Why MaterBot)
+
+###[]()
 
 
