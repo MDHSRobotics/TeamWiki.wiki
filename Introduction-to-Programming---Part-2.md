@@ -15,8 +15,12 @@ The objective of this document is to build upon [part 1](Introduction to Program
 
 ### 4. [Lab 5 - Creating a Robot using MaterBot](Lab 5 Creating a Robot using MaterBot)
 
+### 5. [Lab 6 - Adding a Subsystem to the robot](Lab 6 Adding a Subsystem to the robot)
 
+### 6. [Lab 7 - Adding a Command to the robot](Lab 7 Adding a Command to the robot)
 
+### 7. [Understanding the MDConsole]()
 
+### 8. [Testing the robot](Testing the robot)
 
 
