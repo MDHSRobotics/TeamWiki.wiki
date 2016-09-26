@@ -18,7 +18,9 @@ A few global robot settings can be configured.  They are:
 
    ```enableWebSockets();```
 
+
    * To disable WebSockets 
+
 
    ```disableWebSockets();```
     
