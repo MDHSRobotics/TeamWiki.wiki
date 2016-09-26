@@ -17,14 +17,15 @@ Each season will require a unique fit to purpose robot.  A project must be creat
 ## Design Robot Subsystems
 First, review [Control System Contepts](Control System Contepts).
 A robot will have a number of actuators, motors and sensors needed to achieve the objectives of the mission.  These are organized in subsystems.  A robot typically has 1 drive subsystem.  A robot can have additional subsystems based on robot needs.  For example, a robot could have an arm subsystem and lift subsystem.  For each subsystem, determine the following:
-* motors needed by the subsystem
+* motors & servos needed by the subsystem
 * actuators, e.g. pneumatic linear actuator, needed by the subsystem
 * sensors, e.g. contact switches, distance sensors, etc., used by the subsystem
+* settings needed by the subsystem, e.g. limits, thresholds, gain settings, etc. 
 
 Create a document in the project created for the robot detailing the subsystems needed for the robot.
 
 ## Implement Robot
-To implement your robot, you will likely have to implement custom sybsystems and commands specific to your purpose.  
+To implement your robot, you will likely have to implement custom subsystems and commands specific to your purpose.  
 
 ###Implementing a custom Subsystem
 To implement a custom subsystem, create a class that extends MDSubsystem.  Below is an example:
