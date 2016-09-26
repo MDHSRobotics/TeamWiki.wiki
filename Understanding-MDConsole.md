@@ -11,3 +11,6 @@ MDConsole provides a better alternative. It uses websockets to communicate to th
 * __adaptive behavior__ - Based on the state that the robot or other factors during game play, the console can change its content and present what is most relevant to the operators at that time
 * __customizeable UI__ - The UI can be customized beyond what is achievable in the Smart Dashboard. The full spectrum of HTML5 capabilites can be leveraged, enabling advanced visualization and custom experiences tailored to enhance operator control
 * __Extensible Operator Interface__ - The console can be used as an extension of the operator interface, enabling it to send commands to the robot and control its systems
+
+###Features
+* __Configuration Driven__ - What MDConsole is driven by the robot configuration.  No separate configuration is needed.  See [Understanding MaterBot](Understanding MaterBot) for information on how to configure a robot.
