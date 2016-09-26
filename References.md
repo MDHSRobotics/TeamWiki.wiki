@@ -21,3 +21,4 @@
 * [Control System Map](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/2016_CS_Layout.jpg) courtesy of team 358.  Check out their page @ [team 358](http://www.team358.org/files/programming/ControlSystem2015-2019/)
 * [Team 900 Wiki](https://github.com/FRC900/ZebraWiki/wiki)
 * [Stereoscopic Computer Vision](Stereoscopic Computer Vision)
+* [Drive Trains](http://www.simbotics.org/files/pdf/drivetraindesign.pdf)  by Ben Bennett alumni of Team 2166
