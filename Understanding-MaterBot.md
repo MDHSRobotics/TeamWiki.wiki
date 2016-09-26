@@ -10,6 +10,6 @@ MaterBot is a base robot developed by Team 4141 that encapsulates features typic
 
 ###[Why MaterBot?](Why MaterBot)
 
-###[]()
+###[How to Configure the Robot?](How to Configure the Robot)
 
 
