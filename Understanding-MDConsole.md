@@ -28,3 +28,12 @@ The communication between MDConsole and the RoboRio robot is facilitated via web
 * __GameClock__ - The gameclock is a UI widget that displays the time from the robot's perspective.  If the robot is connected to the Field Management System (FMS), the clock displays game time as reported via the driver station.  Since driver station game time is not guaranteed to be accurate, the GameClock widgets offers controls to adjust the clock in order to match the official game time.  This can be used to drive time driven events.
 * __Robot State Indicator__ - A UI widget that displays the current state of the robot. It is possible to adapt the UI to the robot state.
 * __MDConsole OI__ - MDConsole also comes with an Operator Interface (OI) capability.  It can support a number of command buttons, which are configured in the OI configuration.  It can also support limited OI feedback capabilities.
+
+###Backlog
+* Add the ability to sort the order of subsystems on the UI
+* Add the ability to sort the order of settings in the subsystem card
+* Add the ability to sort the order of readings in the subsystem card
+* Improve the rumble feedback - tie to visual and potentially audible cue (e.g. mp3 file)
+* Add the ability to auto detect a video streaming source and to display video streams
+
+
