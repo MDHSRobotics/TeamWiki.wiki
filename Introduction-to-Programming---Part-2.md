@@ -11,7 +11,8 @@ The objective of this document is to build upon [part 1](Introduction to Program
 
 ### 2. [Team 4141 prior accomplishments](https://github.com/MDHSRobotics/TeamWiki/wiki/Editing%20Control%20System%20Kick%20off%20Fall%202016-slide%204)
 
-### 3. [Understanding MaterBot](https://github.com/MDHSRobotics/MaterBot)
+### 3. [Understanding MaterBot](Understanding MaterBot)
+   * [MaterBot project](https://github.com/MDHSRobotics/MaterBot)
 
 ### 4. [Lab 5 - Creating a Robot using MaterBot](Lab 5 Creating a Robot using MaterBot)
 
