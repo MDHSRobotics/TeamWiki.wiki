@@ -6,3 +6,5 @@
 In this lab, we will use the FRC instructions to create a Java command base robot.
 
 ###Steps
+1. 
+2. 
