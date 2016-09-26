@@ -7,7 +7,7 @@
 ###Objective
 The objective of this document is to build upon [part 1](Introduction to Programming - Part 1) and focus on the development of FRC Robot control systems using Mater Dei's base robot, [MaterBot](https://github.com/MDHSRobotics/MaterBot).  
 
-##### Lab 1
+##### Lab 4
 * [Programming a Command Robot using the base FRC framework](Programming a Command Robot using the base FRC framework)
 
 
