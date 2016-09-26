@@ -15,14 +15,14 @@ A few global robot settings can be configured.  They are:
 * __WebSocket__: You can choose to turn WebSockets `on` or `off`.  WebSockets streaming is one of improvements added to the base robot.  This is the infrastructure that enables both the MD Console and the ability to record telemetry information to the NoSQL database for review and analysis.
 
    * To enable WebSockets: 
-```java
-enableWebSockets();
-```
+   ```java
+   enableWebSockets();
+   ```
 
    * To disable WebSockets:
-```java
-disableWebSockets();
-```
+   ```java
+   disableWebSockets();
+   ```
  
 
 ####Drive Subsystem
