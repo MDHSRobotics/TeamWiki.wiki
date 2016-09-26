@@ -42,17 +42,17 @@ Configuring a subsystem is a 2 step process.
 
 1. Create a class that extends MDSubsystem
 
-Below is an example of a creating a subsystem class.  In our example, a canon subsystem will be added to a robot.   
-```java
+Below is an example of a creating a subsystem class.  In our example, a canon subsystem will be added to a robot.    
+   ```java
     public class CanonSubsystem extends MDSubSystem{
         ...
     }
-```
+   ```
 
 2. Configure robot to include the subsystem
 
 Below is an example of a configuration for a subsystem.  In our example, a canon subsystem has a tile motor, an encoder to detect the angular position of the canon, a shooting motor, and a contact switch to see if the canon is loaded
-```java
+   ```java
 add(
   new CanonSubsystem(this,"canon")
     .add("tiltMotor", new Victor(3))
@@ -63,7 +63,7 @@ add(
     .add("shootSpeed",new DoubleConfigSetting(0.0, 1.0, 0.87))
     .configure()
 );	
-```
+   ```
 
 ####Example Robot Configuration
 
