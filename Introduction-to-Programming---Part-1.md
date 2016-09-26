@@ -20,7 +20,5 @@ The objective of this document is to help orient those who are new to programmin
    * [wpilibj framework by Worcester Polytechnic Institute (WPI)](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
 ### 8. [Lab 3 - Robot Parlay](Lab 3 - Robot Parlay)
-### 9. [Base Robot Project](https://github.com/MDHSRobotics/MaterBot)
-
 
 [next](Introduction to Programming - Part 2)
