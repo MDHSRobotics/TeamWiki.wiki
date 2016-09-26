@@ -36,11 +36,5 @@ generated using [sequencediagram.org](http://sequencediagram.org/) | [source](ht
 * __Robot State Indicator__ - A UI widget that displays the current state of the robot. It is possible to adapt the UI to the robot state.
 * __MDConsole OI__ - MDConsole also comes with an Operator Interface (OI) capability.  It can support a number of command buttons, which are configured in the OI configuration.  It can also support limited OI feedback capabilities.
 
-###Backlog
-* Add the ability to sort the order of subsystems on the UI
-* Add the ability to sort the order of settings in the subsystem card
-* Add the ability to sort the order of readings in the subsystem card
-* Improve the rumble feedback - tie to visual and potentially audible cue (e.g. mp3 file)
-* Add the ability to auto detect a video streaming source and to display video streams
 
 
