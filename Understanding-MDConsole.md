@@ -12,5 +12,19 @@ MDConsole provides a better alternative. It uses websockets to communicate to th
 * __customizeable UI__ - The UI can be customized beyond what is achievable in the Smart Dashboard. The full spectrum of HTML5 capabilites can be leveraged, enabling advanced visualization and custom experiences tailored to enhance operator control
 * __Extensible Operator Interface__ - The console can be used as an extension of the operator interface, enabling it to send commands to the robot and control its systems
 
+###How does RoboRio and MDConsole Communicate?
+The communication between MDConsole and the RoboRio robot is facilitated via websockets.  MaterBot comes with a websocket subsystem (see [Understanding MaterBot](Understanding MaterBot)), that acts as the socket server for any clients that want to communicate to it.  MDConsole opens a websocket with the robot to initiate a communication link.  Once the communication link is established, both robot and console can send each other messages.
+
 ###Features
 * __Configuration Driven__ - What MDConsole is driven by the robot configuration.  No separate configuration is needed.  See [Understanding MaterBot](Understanding MaterBot) for information on how to configure a robot.
+* __Subystems View__ - MDConsole displays robot subsystems in a series of UI cards.  Each sybsystem card displays sensor readings associated with the subsystem and exposes subsystem settings that can be configured via the UI.  
+* __Preferences Framework__ - The MDConsole uses RoboRIo's preferences framework to save settings such that they are persisted through reboots and reprogramming events.
+* __Core Subsystems__ - Core subsystemssettings and sensor readings, including the core, websockets and diagnostics subsystems, can be viewed when needed, and are out of the way by default.  This maximizes the UI space for mission specific purposes.
+* __Event Log__ - the UI manages an event log that displays logged messages from the Robot.  The event log supports filtering of events to make it easier to find messages of interest and autoscrolling to have visibility to current messages.
+* __Connectivity Indicators__ - MDConsole features easy to see indicators that indicate whether the console is connected to the robot and to the database.
+* __Session Recording__ - MDConsole supports the ability to easily record sessions.  What gets recorded, e.g. which log messages, which events, what sensor reading, are all configured via the robot configuration.  
+* __Playback__ - Recorded sessions can be retrieved from the database and replayed via the console.
+* __Simulation__ - MDConsole supports a simulation framework where UI features can be developed using a set of simulated events.  The UI framework can generate and process the simulated events without being connected to the robot.
+* __GameClock__ - The gameclock is a UI widget that displays the time from the robot's perspective.  If the robot is connected to the Field Management System (FMS), the clock displays game time as reported via the driver station.  Since driver station game time is not guaranteed to be accurate, the GameClock widgets offers controls to adjust the clock in order to match the official game time.  This can be used to drive time driven events.
+* __Robot State Indicator__ - A UI widget that displays the current state of the robot. It is possible to adapt the UI to the robot state.
+* __MDConsole OI__ - MDConsole also comes with an Operator Interface (OI) capability.  It can support a number of command buttons, which are configured in the OI configuration.
