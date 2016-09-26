@@ -7,9 +7,8 @@ In this lab, we will use the [MaterBot](https://github.com/MDHSRobotics/MaterBot
 
 ###Steps
 
-   __Instructor Only__
-
-1.   Use the direction in the [MaterBot](https://github.com/MDHSRobotics/MaterBot) project page to fork the project
+   
+1.  __Instructor Only__ Use the direction in the [MaterBot](https://github.com/MDHSRobotics/MaterBot) project page to fork the project
 
    __ALL__
 
