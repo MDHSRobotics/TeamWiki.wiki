@@ -8,8 +8,8 @@ In this lab, we will use the [MaterBot](https://github.com/MDHSRobotics/MaterBot
 ###Steps
 
    
-1.  __Instructor Only__ Use the direction in the [MaterBot](https://github.com/MDHSRobotics/MaterBot) project page to fork the project
+1.  __***Instructor Only***__ Use the direction in the [MaterBot](https://github.com/MDHSRobotics/MaterBot) project page to fork the project
 
-   __ALL__
+   __***ALL***__
 
 2. Clone forked project
