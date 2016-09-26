@@ -66,39 +66,36 @@ add(
    ```
 
 ####Example Robot Configuration
+Below is an example of a Robot class that extends MDRobotBase and demonstrates the configuration of the robot:
 
-    public class Robot extends MDRobotBase{
+* Robot.java
+   ```java
+   public class Robot extends MDRobotBase{
+      public void configureRobot(){
+        //enable WebSockets to support MDConsole and event streaming to database
+        enableWebSockets();
 
-        ...
+        //add the drive subsystem
+	add(new MDDriveSubsystem(this, "driveSystem", Type.TankDrive)
+	  .add(MotorPosition.left, new Victor(0))
+	  .add(MotorPosition.right, new Victor(1))
+	  .add("distanceSensor",new MDAnalogInput(0))
+	  .add("accelerometer", new MD_BuiltInAccelerometer())
+	  .configure()
+	);	
 
-        public void configureRobot(){
-            //enable WebSockets to support MDConsole and event streaming to database
-            enableWebSockets();
+        //add subsystem
 
-            //add the drive subsystem
-		add(new MDDriveSubsystem(this, "driveSystem", Type.TankDrive)
-				.add(MotorPosition.left, new Victor(0))
-				.add(MotorPosition.right, new Victor(1))
-				.add("distanceSensor",new MDAnalogInput(0))
-				.add("accelerometer", new MD_BuiltInAccelerometer())
-				.configure()
-		);	
-
-    
-            //add subsystem
-
-		add(
-			    new CanonSubsystem(this,"canon")
-			        .add("tiltMotor", new Victor(3))
-			        .add("shootMotor", new Victor(4))
-			        .add("loadSolenoid",new Solenoid(0))
-			        .add("tiltEncoder", new MDAnalogInput(2))
-			        .add("isLoadedSwitch", new MDDigitalInput(2))
-			        .add("shootSpeed",new DoubleConfigSetting(0.0, 1.0, 0.87))
-			        .configure()
-		);	         
-        }
-
-        ...
-
-    }
+	add(
+	  new CanonSubsystem(this,"canon")
+	  .add("tiltMotor", new Victor(3))
+	  .add("shootMotor", new Victor(4))
+	  .add("loadSolenoid",new Solenoid(0))
+	  .add("tiltEncoder", new MDAnalogInput(2))
+	  .add("isLoadedSwitch", new MDDigitalInput(2))
+	  .add("shootSpeed",new DoubleConfigSetting(0.0, 1.0, 0.87))
+	  .configure()
+        );	         
+      }
+   }
+   ```
