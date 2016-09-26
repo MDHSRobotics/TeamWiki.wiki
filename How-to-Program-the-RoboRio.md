@@ -12,7 +12,7 @@ Check out the information on the FRC Java Programming page.  They provide good i
 
 ## Create Season Specific Project
 Each season will require a unique fit to purpose robot.  A project must be created for each season.  Instead of starting from scratch, a base project, [MaterBot](https://github.com/MDHSRobotics/MaterBot), was created that encapsulate common tasks, adds additional features and improves configuration and logging.  
-*  fork [MaterBot](https://github.com/MDHSRobotics/MaterBot), see the [How to Fork MaterBot](How to Fork MaterBot) tutorial for instructions.
+*  fork [MaterBot](https://github.com/MDHSRobotics/MaterBot)
 
 ## Design Robot Subsystems
 First, review [Control System Contepts](Control System Contepts).
