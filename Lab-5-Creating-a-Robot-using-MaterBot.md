@@ -11,6 +11,6 @@ In this lab, we will use the [MaterBot](https://github.com/MDHSRobotics/MaterBot
 
 1.   Use the direction in the [MaterBot](https://github.com/MDHSRobotics/MaterBot) project page to fork the project
 
-   __all__
+   __ALL__
 
 2. Clone forked project
