@@ -6,6 +6,7 @@
 * [GitHub](https://github.com/MDHSRobotics/TeamWiki/wiki) - Team Wiki / Documentation
 * file sharing
 * [Gliffy](https://www.gliffy.com/products/online/) - Online diagram tool
+* [SequenceDiagram tool](http://sequencediagram.org/)
 
 ##Planning & Team Management
 * [Trello](https://trello.com/) - Project management tool
