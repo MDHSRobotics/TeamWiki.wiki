@@ -3,7 +3,7 @@
 #How to Use Arduino to Extend RoboRio
 
 One of the exciting developments of the 2015-2016 season was that the team added the ability to use an Arduino's to extend the capabilities of the robot.  Specifically, two HC-SR04 distance sensors were used to assess distance to field objects and perimeters.  This opens up a whole new range of sensors and devices from the Arduino and consumer/maker markets that can now be used to extend the robot.  
-![Extending Roborio](https://www.gliffy.com/go/publish/image/11007583/L.png)
+![Extending Roborio](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Extending%20RoboRio.png)
 
 ### Getting Started
 +   [I2CArduino Project](https://github.com/MDHSRobotics/I2CArduino) - fork this project
