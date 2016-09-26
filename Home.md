@@ -8,7 +8,6 @@
    _key contacts_- Can we get a distribution list from MaterDei IT?
 
 ###_Season Checklist_
-###[Team Backlog](Team Backlog)
 ###[2016 Wish List](2016 Wish List)
 ###[Repositories](https://github.com/MDHSRobotics)
 ###[References](References)
