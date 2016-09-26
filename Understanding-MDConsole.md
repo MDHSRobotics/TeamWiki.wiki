@@ -12,6 +12,8 @@ MDConsole provides a better alternative. It uses websockets to communicate to th
 * __customizeable UI__ - The UI can be customized beyond what is achievable in the Smart Dashboard. The full spectrum of HTML5 capabilites can be leveraged, enabling advanced visualization and custom experiences tailored to enhance operator control
 * __Extensible Operator Interface__ - The console can be used as an extension of the operator interface, enabling it to send commands to the robot and control its systems
 
+###[MDConsole project](https://github.com/MDHSRobotics/MDConsole)
+
 ###How does RoboRio and MDConsole Communicate?
 The communication between MDConsole and the RoboRio robot is facilitated via websockets.  MaterBot comes with a websocket subsystem (see [Understanding MaterBot](Understanding MaterBot)), that acts as the socket server for any clients that want to communicate to it.  MDConsole opens a websocket with the robot to initiate a communication link.  Once the communication link is established, both robot and console can send each other messages.
 
