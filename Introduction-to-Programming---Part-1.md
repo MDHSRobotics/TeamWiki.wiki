@@ -11,6 +11,7 @@ The objective of this document is to help orient those who are new to programmin
    * [What is Computer Programming?](https://www.brainpop.com/technology/computerscience/computerprogramming/)
    * [Core Programming Concepts](Core Programming Concepts)
    * [Java Basics](http://www.tutorialspoint.com/java/java_basic_syntax.htm)
+   * [OO Concepts](http://beginnersbook.com/2013/04/oops-concepts/)
 
 ### 3. [Lab 1 - Hello World](Lab 1 - Hello World)
 ### 4. [Lab 2 - Hello (personalized)](Lab 2 - Hello Personalized)
