@@ -20,7 +20,7 @@ When the master wants to send data to the slave, it sends a message to the speci
 #####Register Design
 As mentioned above, the key to interfacing with I2C devices is to read and/or write to the interface register.  The specific interface design varies from application to application.  In the base [I2CArduino](https://github.com/MDHSRobotics/I2CArduino) project, the design of the interface is as follows:
 
-![I2C Register Design](https://www.gliffy.com/go/publish/image/11010899/L.png)
+![I2C Register Design](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/I2C%20Register%20Design.png)
 
 The structure is typical and is considered best practice:
 * __Device Status__ - The first register location is 2 byte register that enables the I2C device to communicate to the master it's current state, e.g. reading available, disabled, etc.
