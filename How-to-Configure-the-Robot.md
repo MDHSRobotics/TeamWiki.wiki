@@ -66,7 +66,7 @@ add(
    ```
 
 ####Example Robot Configuration
-Below is an example of a Robot class that extends MDRobotBase and demonstrates the configuration of the robot:
+Below are examples of the Robot.java and OI.java files used to configure the robot.
 
 * Robot.java
    ```java
