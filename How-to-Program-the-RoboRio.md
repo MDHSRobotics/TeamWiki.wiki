@@ -23,4 +23,27 @@ A robot will have a number of actuators, motors and sensors needed to achieve th
 
 Create a document in the project created for the robot detailing the subsystems needed for the robot.
 
-see [Understanding MaterBot](Understanding MaterBot) for more information about MaterBot and how to configure a robot
+## Implement Robot
+To implement your robot, you will likely have to implement custom sybsystems and commands specific to your purpose.  
+
+###Implementing a custom Subsystem
+To implement a custom subsystem, create a class that extends MDSubsystem.  Below is an example:
+
+```java
+```
+
+After your class is implemented, add it to the robot and configure it in the configure() method of the Robot class.
+```java
+```
+
+###Implementing a custom Command
+To implement a custom command create a class that extends MDCommand.  Below is an example:
+
+```java
+```
+
+After your class is implemented, add it to the robot and configure it in the configure() method of the Robot class.
+```java
+```
+
+see [Understanding MaterBot](Understanding MaterBot) for more information about MaterBot and how to configure a robot.
