@@ -13,7 +13,7 @@ The objective of this document is to build upon [part 1](Introduction to Program
 
 ### 3. [Understanding MaterBot](https://github.com/MDHSRobotics/MaterBot)
 
-### 4. [Lab 5 - Creating a Robot using MaterBot](https://github.com/MDHSRobotics/MaterBot)
+### 4. [Lab 5 - Creating a Robot using MaterBot](Lab 5 Creating a Robot using MaterBot)
 
 
 
