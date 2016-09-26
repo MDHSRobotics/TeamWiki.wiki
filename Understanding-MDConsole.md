@@ -15,7 +15,9 @@ MDConsole provides a better alternative. It uses websockets to communicate to th
 ###How does RoboRio and MDConsole Communicate?
 The communication between MDConsole and the RoboRio robot is facilitated via websockets.  MaterBot comes with a websocket subsystem (see [Understanding MaterBot](Understanding MaterBot)), that acts as the socket server for any clients that want to communicate to it.  MDConsole opens a websocket with the robot to initiate a communication link.  Once the communication link is established, both robot and console can send each other messages.
 
+
 ![Websocket Connection Sequence Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/SequenceDiagram%20-%20WebSocket%20Connection.png)
+
 generated using [sequencediagram.org](http://sequencediagram.org/) | [source](https://github.com/MDHSRobotics/TeamWiki/blob/master/documents/WebSocketConnectionSequenceDiagram.txt)
 
 ###Features
