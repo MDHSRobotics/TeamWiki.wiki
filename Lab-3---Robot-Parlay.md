@@ -2,7 +2,7 @@
 
 # Lab 3 - Robot Parlay
 
-#### Objective
+### Objective
 In this lab, you will use Java's Object Oriented capabilities to simulate the FRC framework
 
 ### Key Concepts
