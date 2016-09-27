@@ -104,8 +104,13 @@ public class MDPrintCommand extends MDCommand {
 }
 ```
 
-After your class is implemented, add it to the robot and configure it in the configure() method of the Robot class.
+After your Command class is implemented, add it to the robot. For example, in the case where a command is to be called from a joystick button, configure it in the configureOI() method of the OI class:
 ```java
+		add(new MDJoystick(getRobot(), "joystick1", 0)
+			.whenPressed("A",3,new MDPrintCommand(getRobot(),"A Command","A Command message"))
+			.whileHeld("leftBumper",6,new MDPrintCommand(getRobot(),"Left Bumper Command","Left Bumper Command message"))
+			.configure()
+		);
 ```
 
 see [Understanding MaterBot](Understanding MaterBot) for more information about MaterBot and how to configure a robot.
