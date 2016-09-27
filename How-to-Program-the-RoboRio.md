@@ -31,6 +31,37 @@ To implement your robot, you will likely have to implement custom subsystems and
 To implement a custom subsystem, create a class that extends MDSubsystem.  Below is an example:
 
 ```java
+public class CoreSubsystem extends MDSubsystem {
+
+	public CoreSubsystem(MDRobotBase robot, String name) {
+		super(robot, name);
+		setCore(true);
+	}
+
+	@Override
+	protected void initDefaultCommand() {
+	}
+
+	@Override
+	protected void setUp() {
+		if(getConfigSettings().containsKey("name")){
+			getRobot().setName(getConfigSettings().get("name").getString());
+		}
+		if(getConfigSettings().containsKey("autoCommand")){
+			getRobot().setAutoCommand(getConfigSettings().get("autoCommand").getString());
+		}
+	}
+
+	@Override
+	public void settingChangeListener(ConfigSetting changedSetting) {
+		if(getConfigSettings()!=null && getConfigSettings().containsKey("autoCommand")){
+			getRobot().setAutoCommand(getConfigSettings().get("autoCommand").getString());
+		}	
+		if(getConfigSettings()!=null && getConfigSettings().containsKey("name")){
+			getRobot().setName(getConfigSettings().get("name").getString());
+		}	
+	}
+}
 ```
 
 After your class is implemented, add it to the robot and configure it in the configure() method of the Robot class.
