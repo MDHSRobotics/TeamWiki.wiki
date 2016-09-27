@@ -7,6 +7,7 @@ The objective of this page is to share information on how to set up video stream
 
 ###References to review
 * [opencv library for the roborio](http://wp.wpi.edu/wpilib/2015/01/04/frc-2168-opencv-library-for-the-roborio-and-beaglebone-processors/)
+* [opencv for roborio release](https://www.chiefdelphi.com/forums/showthread.php?t=131905)
 * [mjpg-streamer opencv plugin](https://robotpy.github.io/2016/03/16/mjpg-streamer-opencv-plugin/)
 * [mjpg streamer on RoboRio](https://www.chiefdelphi.com/forums/showthread.php?t=135737)
 * [VLC Server streaming to HTML page](http://blog.mgechev.com/2014/12/31/stream-desktop-html5-video-vlc/) 
