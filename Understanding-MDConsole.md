@@ -31,15 +31,23 @@ generated using [sequencediagram.org](http://sequencediagram.org/) | [source](ht
    ![Subsystem Card](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/SubsystemCard.png) 
 * __Preferences Framework__ - The MDConsole uses RoboRIo's preferences framework to save settings such that they are persisted through reboots and reprogramming events.
 * __Core Subsystems__ - Core subsystemssettings and sensor readings, including the core, websockets and diagnostics subsystems, can be viewed when needed, and are out of the way by default.  This maximizes the UI space for mission specific purposes.
-   ![Core Settings](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CoreSettings.png) ![Core Readings](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CoresDiagnosticsReadings.png)
+   ![Core Settings](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CoreSettings.png) 
+   ![Core Readings](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CoresDiagnosticsReadings.png)
 * __Event Log__ - the UI manages an event log that displays logged messages from the Robot.  The event log supports filtering of events to make it easier to find messages of interest and autoscrolling to have visibility to current messages.
+   ![Event Log](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/EventLog.png)
 * __Connectivity Indicators__ - MDConsole features easy to see indicators that indicate whether the console is connected to the robot and to the database.
+   ![Connectivity Indicators](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Indicators.png)
 * __Session Recording__ - MDConsole supports the ability to easily record sessions.  What gets recorded, e.g. which log messages, which events, what sensor reading, are all configured via the robot configuration.  
+   ![Recording](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Recording.png)
 * __Playback__ - Recorded sessions can be retrieved from the database and replayed via the console.
+   ![Session Playback](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/SessionReplay.png)
 * __Simulation__ - MDConsole supports a simulation framework where UI features can be developed using a set of simulated events.  The UI framework can generate and process the simulated events without being connected to the robot.
+   ![Simulation](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/SImulation.png)
 * __GameClock__ - The gameclock is a UI widget that displays the time from the robot's perspective.  If the robot is connected to the Field Management System (FMS), the clock displays game time as reported via the driver station.  Since driver station game time is not guaranteed to be accurate, the GameClock widgets offers controls to adjust the clock in order to match the official game time.  This can be used to drive time driven events.
+   ![GameClock](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/GameClockWidget.png)
 * __Robot State Indicator__ - A UI widget that displays the current state of the robot. It is possible to adapt the UI to the robot state.
+   ![RobotState Indicator](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/StateWidget.png)
 * __MDConsole OI__ - MDConsole also comes with an Operator Interface (OI) capability.  It can support a number of command buttons, which are configured in the OI configuration.  It can also support limited OI feedback capabilities.
-
+   ![MDConsole OI](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/ConsoleOI.png)
 
 
