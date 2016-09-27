@@ -107,34 +107,88 @@ Below are examples of the Robot.java and OI.java files used to configure the rob
 
 * Robot.java
    ```java
-   public class Robot extends MDRobotBase{
-      public void configureRobot(){
-        //enable WebSockets to support MDConsole and event streaming to database
-        enableWebSockets();
+public class Robot extends MDRobotBase {
+    /**
+     * This function is run when the robot is first started up and should be
+     * used for any initialization code.
+     */
 
-        //add the drive subsystem
-	add(new MDDriveSubsystem(this, "driveSystem", Type.TankDrive)
-	  .add(MotorPosition.left, new Victor(0))
-	  .add(MotorPosition.right, new Victor(1))
-	  .add("distanceSensor",new MDAnalogInput(0))
-	  .add("accelerometer", new MD_BuiltInAccelerometer())
-	  .configure()
-	);	
+	@Override
+	protected void configureRobot() {
 
-        //add subsystem
+		//A commands needs to be configured for the autonomous mode.
+		//In some cases it is desirable to have more than 1 auto command and make a decision at game time which command to use
+		setAutonomousCommand(new MDCommand[]{
+				new MDPrintCommand(this,"AutonomousCommand1","AutonomousCommand1 message"),
+				new MDPrintCommand(this,"AutonomousCommand2","AutonomousCommand2 message"),
+				new MDPrintCommand(this,"AutonomousCommand3","AutonomousCommand3 message"),
+				new MDPrintCommand(this,"AutonomousCommand4","AutonomousCommand4 message")
+			}
+			, "AutonomousCommand4"  //specify the default
+		);
 
-	add(
-	  new CanonSubsystem(this,"canon")
-	  .add("tiltMotor", new Victor(3))
-	  .add("shootMotor", new Victor(4))
-	  .add("loadSolenoid",new Solenoid(0))
-	  .add("tiltEncoder", new MDAnalogInput(2))
-	  .add("isLoadedSwitch", new MDDigitalInput(2))
-	  .add("shootSpeed",new DoubleConfigSetting(0.0, 1.0, 0.87))
-	  .configure()
-        );	         
-      }
-   }
+		
+		
+		//A robot is composed of subsystems
+		//A robot will typically have 1 drive system and several other fit to purpose subsystems		
+		//The Drive system is a special subsystem in that it has specific logic handle the speed controllers
+		add(new MDDriveSubsystem(this, "driveSystem", Type.TankDrive)
+				.add(MotorPosition.left, new Victor(0))
+				.add(MotorPosition.right, new Victor(1))
+				.add("accelerometer", new MD_BuiltInAccelerometer())
+				.configure()
+		);	
+
+		
+		//Special Subsystem used for RobotDiagnostics
+		add( new DiagnosticsSubsystem(this, "diagnosticsSubsystem")
+				 .add("diagnosticsSensor",new RobotDiagnostics())
+				 .add("diagnosticsScanPeriod",new DoubleConfigSetting(0.05, 1.0, 0.1))
+				 .configure()
+		);
+		
+		//Subsystem to manage robot wide config settings
+		add( new CoreSubsystem(this, "core")
+				 .add("name",new StringConfigSetting("MaterBot"))					//go ahead name your robot
+				 .add("autoCommand",new StringConfigSetting("AutonomousCommand1"))		//name of autoCommand you wish to start with
+				 .configure()
+		);
+		
+		//Subsystem to manage WebSocket Communications
+		add( new WebSocketSubsystem(this, "WebSockets")
+				 .add("enableWebSockets",new BooleanConfigSetting(true))
+				 .configure()
+		);
+
+
+
+	}
+
+
+
+	
+	//Override lifecycle methods, as needed
+	//	@Override
+	//	public void teleopPeriodic() {
+	//		super.teleopPeriodic();
+	//		...
+	//	}
+	//	@Override
+	//	public void autonomousPeriodic() {
+	//		super.autonomousPeriodic();
+	//		...
+	//	}	
+	
+		
+		//Event manager WebSocket related methods
+		//Override as needed
+	//	@Override
+	//	public void onConnect(Session session) {
+	//		super.onConnect(session);
+	//		...
+	//	}
+		
+}
    ```
 
 * OI.java
