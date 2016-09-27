@@ -6,6 +6,7 @@
 The objective of this page is to share information on how to set up video streaming from the Robot wihtout using Network tables.
 
 ###References to review
+* [Team 2168 test results paper](http://khengineering.github.io/RoboRio/vision/cameratest/)
 * [opencv library for the roborio](http://wp.wpi.edu/wpilib/2015/01/04/frc-2168-opencv-library-for-the-roborio-and-beaglebone-processors/)
 * [opencv for roborio release](https://www.chiefdelphi.com/forums/showthread.php?t=131905)
 * [mjpg-streamer opencv plugin](https://robotpy.github.io/2016/03/16/mjpg-streamer-opencv-plugin/)
