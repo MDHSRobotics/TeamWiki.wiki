@@ -140,4 +140,37 @@ Below are examples of the Robot.java and OI.java files used to configure the rob
 * OI.java
 
    ```java
+public class OI extends OIBase{
+	
+	public OI(MDRobotBase robot) {
+		super(robot);
+		System.out.println("OI created");
+	}
+
+
+	public void configureOI(){
+		//A robot should have 1 or more operator interfaces (OI)
+		//Typically, a robot will have at least 1 joystick and 1 console
+		
+		//Configure the joystick(s) here
+		add(new MDJoystick(getRobot(), "joystick1", 0)
+			.whenPressed("A",3,new MDPrintCommand(getRobot(),"A Command","A Command message"))
+			.whileHeld("leftBumper",6,new MDPrintCommand(getRobot(),"Left Bumper Command","Left Bumper Command message"))
+			.configure()
+		);
+		//Configure the RioHID here
+		add(new RioHID(getRobot())
+			.whileHeld(new MDPrintCommand(getRobot(),"ExampleCommand1","ExampleCommand1 message"))
+			.configure()
+		);
+		//Configure the MDConsole OI here		
+		add(new ConsoleOI(getRobot())
+				.whileHeld("ExampleCommand1",0,new MDPrintCommand(getRobot(),"ExampleCommand1","ExampleCommand1 message"))
+				.whenPressed("ExampleCommand2",1,new MDPrintCommand(getRobot(),"ExampleCommand2","ExampleCommand2 message"))
+				.configure()
+			);		
+		
+	}
+
+}  
    ```
