@@ -1,0 +1,9 @@
+[Home](Home) / [References](References)
+
+#Video Streaming
+
+###Objective
+The objective of this page is to share information on how to set up video streaming from the Robot wihtout using Network tables.
+
+###References to review
+* [VLC Server streaming to HTML page](http://blog.mgechev.com/2014/12/31/stream-desktop-html5-video-vlc/) 
