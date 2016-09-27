@@ -27,7 +27,8 @@ generated using [sequencediagram.org](http://sequencediagram.org/) | [source](ht
 
 ###Features
 * __Configuration Driven__ - What MDConsole is driven by the robot configuration.  No separate configuration is needed.  See [Understanding MaterBot](Understanding MaterBot) for information on how to configure a robot.
-* __Subystems View__ - MDConsole displays robot subsystems in a series of UI cards.  Each sybsystem card displays sensor readings associated with the subsystem and exposes subsystem settings that can be configured via the UI.  
+* __Subystems View__ - MDConsole displays robot subsystems in a series of UI cards.  Each sybsystem card displays sensor readings associated with the subsystem and exposes subsystem settings that can be configured via the UI. 
+   ![Subsystem Card](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/SubsystemCard.png) 
 * __Preferences Framework__ - The MDConsole uses RoboRIo's preferences framework to save settings such that they are persisted through reboots and reprogramming events.
 * __Core Subsystems__ - Core subsystemssettings and sensor readings, including the core, websockets and diagnostics subsystems, can be viewed when needed, and are out of the way by default.  This maximizes the UI space for mission specific purposes.
 * __Event Log__ - the UI manages an event log that displays logged messages from the Robot.  The event log supports filtering of events to make it easier to find messages of interest and autoscrolling to have visibility to current messages.
