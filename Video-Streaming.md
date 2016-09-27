@@ -12,3 +12,4 @@ The objective of this page is to share information on how to set up video stream
 * [mjpg-streamer opencv plugin](https://robotpy.github.io/2016/03/16/mjpg-streamer-opencv-plugin/)
 * [mjpg streamer on RoboRio](https://www.chiefdelphi.com/forums/showthread.php?t=135737)
 * [VLC Server streaming to HTML page](http://blog.mgechev.com/2014/12/31/stream-desktop-html5-video-vlc/) 
+* [streaming 101](http://www.streaminglearningcenter.com/articles/streaming-101-the-basics---codecs-bandwidth-data-rate-and-resolution.html)
