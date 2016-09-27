@@ -31,6 +31,7 @@ generated using [sequencediagram.org](http://sequencediagram.org/) | [source](ht
    ![Subsystem Card](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/SubsystemCard.png) 
 * __Preferences Framework__ - The MDConsole uses RoboRIo's preferences framework to save settings such that they are persisted through reboots and reprogramming events.
 * __Core Subsystems__ - Core subsystemssettings and sensor readings, including the core, websockets and diagnostics subsystems, can be viewed when needed, and are out of the way by default.  This maximizes the UI space for mission specific purposes.
+   ![Core Settings](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CoreSettings.png) ![Core Readings](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CoresDiagnosticsReadings.png)
 * __Event Log__ - the UI manages an event log that displays logged messages from the Robot.  The event log supports filtering of events to make it easier to find messages of interest and autoscrolling to have visibility to current messages.
 * __Connectivity Indicators__ - MDConsole features easy to see indicators that indicate whether the console is connected to the robot and to the database.
 * __Session Recording__ - MDConsole supports the ability to easily record sessions.  What gets recorded, e.g. which log messages, which events, what sensor reading, are all configured via the robot configuration.  
