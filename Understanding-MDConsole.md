@@ -4,7 +4,10 @@
 
 ###Introduction
 
-The MDConsole is a feature that was added in the 2015-2016 season. The Smartdashboard provided by FRC turned out to be unreliable and behave unpredictably. In addition, the ability to customize it was very limited.  
+The MDConsole is a feature that was added in the 2015-2016 season. 
+![MDConsole](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/MDConsole.png)
+
+The Smartdashboard provided by FRC turned out to be unreliable and behave unpredictably. In addition, the ability to customize it was very limited.  
 
 MDConsole provides a better alternative. It uses websockets to communicate to the robot. It is an HTML5 application that uses modern web development techniques. This enables advanced capabilities, such as:
 
