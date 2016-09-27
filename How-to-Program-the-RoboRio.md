@@ -77,6 +77,31 @@ After your class is implemented, add it to the robot and configure it in the con
 To implement a custom command create a class that extends MDCommand.  Below is an example:
 
 ```java
+public class MDPrintCommand extends MDCommand {
+	
+	
+	private String message;
+
+	public MDPrintCommand(MDRobotBase robot, String name, String message) {
+		super(robot,name);
+		this.setMessage(message);
+	}
+
+	public String getMessage() {
+		return message;
+	}
+
+	public void setMessage(String message) {
+		this.message = message;
+	} 
+	
+	@Override
+	protected void execute() {
+		super.execute();
+		log("execute", message);
+	}
+
+}
 ```
 
 After your class is implemented, add it to the robot and configure it in the configure() method of the Robot class.
