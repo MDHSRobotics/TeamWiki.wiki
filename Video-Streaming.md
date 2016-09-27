@@ -11,6 +11,7 @@ The objective of this page is to share information on how to set up video stream
 * [VLC plugin installation instructions](https://www.5kplayer.com/video-music-player/vlc-web-plugin-free-download-install.htm)
 
 ###References to review
+* [Low latency streaming using OpenCV3 & UDP](https://github.com/chenxiaoqino/udp-image-streaming/)
 * [Team 2168 test results paper](http://khengineering.github.io/RoboRio/vision/cameratest/)
 * [opencv library for the roborio](http://wp.wpi.edu/wpilib/2015/01/04/frc-2168-opencv-library-for-the-roborio-and-beaglebone-processors/)
 * [opencv for roborio release](https://www.chiefdelphi.com/forums/showthread.php?t=131905)
