@@ -5,6 +5,9 @@
 ###Objective
 The objective of this page is to share information on how to set up video streaming from the Robot wihtout using Network tables.
 
+###OpenCV
+* [OpenCV site](http://opencv.org/)
+
 ###VLC Video Streaming and Viewer
 * [VLC Site](http://www.videolan.org/vlc/index.html)
 * [VLC Web Plugin](https://wiki.videolan.org/Documentation:WebPlugin/)
