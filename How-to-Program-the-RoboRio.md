@@ -66,6 +66,11 @@ public class CoreSubsystem extends MDSubsystem {
 
 After your class is implemented, add it to the robot and configure it in the configure() method of the Robot class.
 ```java
+		add( new CoreSubsystem(this, "core")
+				 .add("name",new StringConfigSetting("MaterBot"))
+				 .add("autoCommand",new StringConfigSetting("AutonomousCommand1"))
+				 .configure()
+		);
 ```
 
 ###Implementing a custom Command
