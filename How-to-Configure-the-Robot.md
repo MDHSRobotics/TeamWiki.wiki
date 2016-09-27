@@ -10,20 +10,21 @@ The Robot.java file is where one configures the commands, subsystems, actuators 
 
 The OI.java file is where one configures operator interface related items, like what command is triggered when a button is pressed an in what direction a robot moves when one of the joysticks is moved in a particular manner.  The configuration code is put in the __configureOI()__ method.  
 
-####Global Settings
-A few global robot settings can be configured.  They are:
-* __WebSocket__: You can choose to turn WebSockets `on` or `off`.  WebSockets streaming is one of improvements added to the base robot.  This is the infrastructure that enables both the MD Console and the ability to record telemetry information to the NoSQL database for review and analysis.
+####Setting the Autonomous Command
+An autonomous command needs to be configured for the autonomous period. This is done by using the setAutonomousCommand() method:
 
-   * To enable WebSockets: 
    ```java
-   enableWebSockets();
+		//A commands needs to be configured for the autonomous mode.
+		//In some cases it is desirable to have more than 1 auto command and make a decision at game time which command to use
+		setAutonomousCommand(new MDCommand[]{
+				new MDPrintCommand(this,"AutonomousCommand1","AutonomousCommand1 message"),
+				new MDPrintCommand(this,"AutonomousCommand2","AutonomousCommand2 message"),
+				new MDPrintCommand(this,"AutonomousCommand3","AutonomousCommand3 message"),
+				new MDPrintCommand(this,"AutonomousCommand4","AutonomousCommand4 message")
+			}
+			, "AutonomousCommand4"  //specify the default
+		);
    ```
-
-   * To disable WebSockets:
-   ```java
-   disableWebSockets();
-   ```
- 
 
 ####Drive Subsystem
 The Drive subsystem is a special subsystem in that there is code in the framework specifically geared to facilitating drive system functions.  To configure a drive system, add and configure an instance of MDDriveSystem to Robot class.  Note the structure below.  The MDDriveSystem constructor is used to specify a name to the subsystem and indicate the type of drive system is desired. Motors and sensors are added by calling the appropriate add method from the MDDriveSystem class.  __Important__ The configuration of a subsystem is finalized by calling the configure() method of the MDDriveSystem class.  Below is an example of a configuration for a drive system:
