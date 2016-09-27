@@ -36,7 +36,9 @@ generated using [sequencediagram.org](http://sequencediagram.org/) | [source](ht
 * __Event Log__ - the UI manages an event log that displays logged messages from the Robot.  The event log supports filtering of events to make it easier to find messages of interest and autoscrolling to have visibility to current messages.
    ![Event Log](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/EventLog.png)
 * __Connectivity Indicators__ - MDConsole features easy to see indicators that indicate whether the console is connected to the robot and to the database.
+
    ![Connectivity Indicators](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Indicators.png)
+
 * __Session Recording__ - MDConsole supports the ability to easily record sessions.  What gets recorded, e.g. which log messages, which events, what sensor reading, are all configured via the robot configuration.  
    ![Recording](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Recording.png)
 * __Playback__ - Recorded sessions can be retrieved from the database and replayed via the console.
