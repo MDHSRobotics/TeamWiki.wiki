@@ -18,6 +18,7 @@ Based on some online research, low latency should be achieved by using:
 
 ###Framework selection
 * Based on on insights from [QtMultimedia, FFMpeg, Gstreamer: comparing multimedia frameworks](http://www.ulduzsoft.com/2016/06/qtmultimedia-ffmpeg-gstreamer-comparing-multimedia-frameworks/) and other posts it appears that FFMpeg framework resolves into smaller runtime, which is a benefit.
+* [Broadcasting with FFServer and FFMpeg](https://trac.ffmpeg.org/wiki/ffserver)
 
 ###Configure FFServer and FFMPeg as input into OpenCV
 * see [How to Capture Video Stream with OpenCV](http://stackoverflow.com/questions/26691189/how-to-capture-video-stream-with-opencv-python) StackOverflow post for hints
