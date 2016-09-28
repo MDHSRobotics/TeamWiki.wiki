@@ -20,4 +20,13 @@ ___
 
    __***ALL***__
 
-2. Clone forked project
+#####Prerequisite
+ * Git client.  See [How to Git](How to Git) tutorial for information on installing the Git client.
+
+2. Clone the ToteBot2016 project.  See [How to Git](How To Git) tutorial.
+   * Open a browser window to the [ToteBot2016 Repository](https://github.com/MDHSRobotics/ToteBot2016)
+   * Click on the clone button and copy the clone URL to the clipboard
+   * Create a Repositories folder.  This folder will be used to contain all of the cloned respositories
+   * Open a command window to the Repositories folder
+   * Enter the command to clone the repository
+      `git clone https://github.com/MDHSRobotics/ToteBot2016.git`
