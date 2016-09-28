@@ -1,0 +1,30 @@
+[Home](Home) / [References](References) / [Introduction to Programming - Part 2](Introduction to Programming - Part 2)
+
+#Lab 7 - Adding a Command to the robot
+
+###Objective 
+In this lab, you will create a new Command for the robot.
+
+###Prerequisite
+* Tote2016 project opened in Eclipse
+
+###Steps
+1. Create a new Command class
+   * Expand the `src` folder in the package explorer
+   * Right click on the `org.usfirst.frc.team4141.robot.commands` package to bring up the context menu
+   * Select the Class option from the new Menu
+   * Enter a name for your Command class, e.g. MyCommand 
+   * Set the Superclass to `org.usfirst.frc.team4141.MDRobotBase.MDCommand`
+   * click the Finish button
+
+2. Implement required methods
+   * Hover over the class name, and select the auto fix option
+
+3. Add subsystem to the Robot
+   * Add the following to the configureRobot() method of the Robot class
+   ```java
+		add(new MySubsystem(this, "mySubsystem")
+				.add("setting", new IntegerConfigSetting(0,10,4))
+				.configure()
+		);	
+   ```
