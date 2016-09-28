@@ -9,6 +9,7 @@ In this lab, we will use the [MaterBot](https://github.com/MDHSRobotics/MaterBot
 
    
 1.  __***Instructor Only***__ Use the direction in the [MaterBot](https://github.com/MDHSRobotics/MaterBot) project page to fork the project
+   * see [How to Fork Guide](https://guides.github.com/activities/forking/) from GitHub
 
    __***ALL***__
 
