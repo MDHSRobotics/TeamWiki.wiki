@@ -15,4 +15,4 @@ After you have eclipse installed and you have downloaded the OpenCV library to y
 Based on some online research, low latency should be achieved by using:
 * mpeg4 without B pictures (Simple profile) or best is H.264 baseline profile (x264 gives a zerolatency option
 * transmit using UDP rather than TCP
-* 
+
