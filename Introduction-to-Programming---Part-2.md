@@ -25,6 +25,6 @@ This document will follow the principles outlined in the [How to Program the Rob
 ### 7. [Understanding MDConsole](Understanding MDConsole)
    * [MDConsole project](https://github.com/MDHSRobotics/MDConsole)
 
-### 8. [Testing the robot](Testing the robot)
+### 8. [Lab 8 - Testing the robot](Lab 8 Testing the robot)
 
 
