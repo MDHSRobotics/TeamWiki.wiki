@@ -16,3 +16,5 @@ Based on some online research, low latency should be achieved by using:
 * mpeg4 without B pictures (Simple profile) or best is H.264 baseline profile (x264 gives a zerolatency option
 * transmit using UDP rather than TCP
 
+###Configure FFServer and FFMPeg as input into OpenCV
+* see [How to Capture Video Stream with OpenCV](http://stackoverflow.com/questions/26691189/how-to-capture-video-stream-with-opencv-python) StackOverflow post for hints
