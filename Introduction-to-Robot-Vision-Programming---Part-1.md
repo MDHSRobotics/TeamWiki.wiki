@@ -18,3 +18,4 @@ Based on some online research, low latency should be achieved by using:
 
 ###Configure FFServer and FFMPeg as input into OpenCV
 * see [How to Capture Video Stream with OpenCV](http://stackoverflow.com/questions/26691189/how-to-capture-video-stream-with-opencv-python) StackOverflow post for hints
+* see [Interface between OpenCV and FFMpeg](http://ffmpeg.gusari.org/viewtopic.php?f=11&t=947) post for hints
