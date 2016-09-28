@@ -25,3 +25,4 @@
 * [Team 900 Wiki](https://github.com/FRC900/ZebraWiki/wiki)
 * [Stereoscopic Computer Vision](Stereoscopic Computer Vision)
 * [Drive Trains](http://www.simbotics.org/files/pdf/drivetraindesign.pdf)  by Ben Bennett alumni of Team 2166
+* [IIT OpenCV Programming Guide](http://www.cs.iit.edu/~agam/cs512/lect-notes/opencv-intro/opencv-intro.html)
