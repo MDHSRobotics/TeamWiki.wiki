@@ -29,4 +29,11 @@ ___
    * Create a Repositories folder.  This folder will be used to contain all of the cloned respositories
    * Open a command window to the Repositories folder
    * Enter the command to clone the repository
+
       `git clone https://github.com/MDHSRobotics/ToteBot2016.git`
+
+3. Import project into Eclipse
+   * Start Eclpise
+   * Select import from the file menu
+      * select the Existing Projects into workspace (your workspace should be set to Repositories)
+
