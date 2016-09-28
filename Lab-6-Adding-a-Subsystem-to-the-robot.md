@@ -28,3 +28,5 @@ In this lab, you will create a new Subsystem for the robot.
 				.configure()
 		);	
    ```
+
+5. Save and close any files you have created or modified.
