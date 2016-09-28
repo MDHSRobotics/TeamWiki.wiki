@@ -20,4 +20,5 @@ Based on some online research, low latency should be achieved by using:
 * see [How to Capture Video Stream with OpenCV](http://stackoverflow.com/questions/26691189/how-to-capture-video-stream-with-opencv-python) StackOverflow post for hints
 * see [Interface between OpenCV and FFMpeg](http://ffmpeg.gusari.org/viewtopic.php?f=11&t=947) post for hints
 
-###Configuring OpenCV to stream output to UDP socket
+###Configure OpenCV to stream output to UDP socket
+* See [sending opencv frames through udp socket](http://answers.opencv.org/question/69123/sending-opencv-frames-through-udp-socket-python/) guide for hints
