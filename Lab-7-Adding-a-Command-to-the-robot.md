@@ -25,7 +25,7 @@ In this lab, you will create a new Command for the robot.
 	@Override
 	protected void execute() {
 		super.execute();
-		int count = getRobot().getSubsystems().get("MySubsystem").getConfigSettings().get("setting").getInt();
+		int count = getRobot().getSubsystems().get("mySubsystem").getConfigSettings().get("setting").getInt();
 		for(int i=0;i<count;i++){
 			log("execute", "MyCommand executed");
 		}
