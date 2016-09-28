@@ -59,3 +59,4 @@ In this lab, you will create a new Command for the robot.
 		
 	}
    ```
+5. Save and close any files you have created or modified.
