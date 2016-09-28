@@ -16,6 +16,8 @@ In this lab, we will use the [MaterBot](https://github.com/MDHSRobotics/MaterBot
 
       `git push --mirror https://github.com/MDHSRobotics/ToteBot2016.git`
 
+___
+
    __***ALL***__
 
 2. Clone forked project
