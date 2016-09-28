@@ -18,7 +18,7 @@ In this lab, you will create a new Subsystem for the robot.
    * click the Finish button
 
 2. Implement required methods
-   * Hover over the class name, and select the auto fix option
+   * Hover over the class name, and select the auto fix option, this will add a constructor to the class.
 
 3. Add subsystem to the Robot
    * Add the following to the configureRobot() method of the Robot class
