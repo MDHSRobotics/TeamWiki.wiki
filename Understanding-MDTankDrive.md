@@ -11,6 +11,8 @@ The implementation is based on the [Tunable Linear Interpolated Drive](https://w
 * Implementation Pseudocode from [Tunable Linear Interpolated Drive](https://www.chiefdelphi.com/media/papers/2661?langid=2) Chief Delphi post
    ```java
 /*
+
+
 Arcade algorithm to compute left and right wheel commands
 from forward and rotate-clockwise joystick commands.
 
@@ -64,6 +66,8 @@ end;
 
    ```
 
-###Sample outputs
+###Target Countours
 ![Countour map for a=0.5, b=0.5](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/arcade%20contour%20map%20a%3D0.5%20b%3D0.5.png)
 ![Countour map for a=0.25, b=0.4](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/arcade%20contour%20map%20a%3D0.25%20b%3D0.40.png)
+
+###Calculated Countours
