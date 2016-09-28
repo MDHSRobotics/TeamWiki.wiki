@@ -63,3 +63,7 @@ else
 end;
 
    ```
+
+###Sample outputs
+![Countour map for a=0.5, b=0.5](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/arcade%20contour%20map%20a%3D0.5%20b%3D0.5.png)
+![Countour map for a=0.25, b=0.4](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/arcade%20contour%20map%20a%3D0.25%20b%3D0.40.png)
