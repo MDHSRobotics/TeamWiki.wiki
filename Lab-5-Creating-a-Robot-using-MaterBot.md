@@ -33,7 +33,9 @@ ___
       `git clone https://github.com/MDHSRobotics/ToteBot2016.git`
 
 3. Import project into Eclipse
-   * Start Eclpise
+   * Start Eclipse
+   * If prompted to select workspace, select the Repositories folder created above.  You can use Switch Workspace option of the File menu to explicitly switch the workspace to the Repositories folder. 
    * Select import from the file menu
-      * select the Existing Projects into workspace (your workspace should be set to Repositories)
+      * select the Existing Projects into workspace
+
 
