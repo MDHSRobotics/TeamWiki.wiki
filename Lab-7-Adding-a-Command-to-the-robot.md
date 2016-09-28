@@ -21,10 +21,11 @@ In this lab, you will create a new Command for the robot.
    * Hover over the class name, and select the auto fix option, this will add a constructor to the class.
 
 3. Add subsystem to the Robot
-   * Add the following to the configureRobot() method of the Robot class
+   * Override and implement the execute() method
    ```java
-		add(new MySubsystem(this, "mySubsystem")
-				.add("setting", new IntegerConfigSetting(0,10,4))
-				.configure()
-		);	
+	@Override
+	protected void execute() {
+		super.execute();
+		log("execute", "MyCommand executed");
+	}
    ```
