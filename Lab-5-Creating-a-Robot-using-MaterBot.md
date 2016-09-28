@@ -9,7 +9,11 @@ In this lab, we will use the [MaterBot](https://github.com/MDHSRobotics/MaterBot
 
    
 1.  __***Instructor Only***__ Use the direction in the [MaterBot](https://github.com/MDHSRobotics/MaterBot) project page to fork the project
-   * see [How to Fork Guide](https://guides.github.com/activities/forking/) from GitHub
+   * follow the technique described in the [duplicating a repository](https://help.github.com/articles/duplicating-a-repository/) guide:
+      * see the [Cloning a Reporsitory](https://help.github.com/articles/cloning-a-repository/) guide and the [How to Git](How to Git) tutorial to make sure you have a cloned copy of the MaterBot project with the latest codebase
+      * create a new Repository for the new project, see [Creating a new Repository](https://help.github.com/articles/creating-a-new-repository/) guide
+      * in the local repository folder being duplicated, enter the git command to mirror the repository to the new repository
+      `git push --mirror https://github.com/MDHSRobotics/ToteBot2016.git`
 
    __***ALL***__
 
