@@ -28,3 +28,4 @@ Given these constraints, a topology that minimizes the number video streams and 
 #####Things to think about
 * [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
 * [RobotPy opkg feed](http://www.tortall.net/~robotpy/feeds/2016) which contains an opencv31 build that can be deployed to the RoboRio
+* [Negligible latency using OpenCV and UDP](https://github.com/chenxiaoqino/udp-image-streaming)
