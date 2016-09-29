@@ -23,3 +23,8 @@ __Processing Power__ - On board computing power is limited, on board processing 
 
 Given these constraints, a topology that minimizes the number video streams and minimizes the number of processes that need to run on the on board processors should be favored.  Minimizing the components and processes will also help to minimize latency, along with careful selection of encoding format, resolution, video quality and processing tasks.
 
+
+
+#####Things to think about
+* [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
+* [RobotPy opkg feed](http://www.tortall.net/~robotpy/feeds/2016) which contains an opencv31 build that can be deployed to the RoboRio
