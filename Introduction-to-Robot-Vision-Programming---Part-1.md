@@ -4,6 +4,8 @@
 
 This guide will detail how to do simple computer vision programming.  The tool set used is the Java OpenCV 3.1 library.  The Java library is a thin wrapper over the c++ openCV native implementation with very little performance difference over it's native counterpart.  Since the team has more experience with Java, the Java version of OpenCV is selected.
 
+This document assumes that the reader is familiar with [Robot Vision Concepts](Robot Vision Concepts).
+
 ###Prerequisite
 * Eclipse - IDE
 * OpenCV 3.1 - computer vision library
