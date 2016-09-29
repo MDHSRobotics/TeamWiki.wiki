@@ -22,3 +22,4 @@ __Bandwidth__ - There is limited bandwidth allocated to each robot during a matc
 __Processing Power__ - On board computing power is limited, on board processing should be minimized, whenever possible.
 
 Given these constraints, a topology that minimizes the number video streams and minimizes the number of processes that need to run on the on board processors should be favored.  Minimizing the components and processes will also help to minimize latency, along with careful selection of encoding format, resolution, video quality and processing tasks.
+
