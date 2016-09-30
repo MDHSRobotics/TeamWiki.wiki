@@ -34,6 +34,7 @@ After you have eclipse installed and you have downloaded the OpenCV library to y
 
 ###Configure OpenCV to stream output to UDP socket
 * See [sending opencv frames through udp socket](http://answers.opencv.org/question/69123/sending-opencv-frames-through-udp-socket-python/) guide for hints
+* see [jlibrtp](https://github.com/sqrsystems/jlibrtp) for java rtp implementation
 
 ###Capturing images at a specicied periodic rate
 * [java util concurrent ScheduledThreadPoolExecutor example](https://examples.javacodegeeks.com/core-java/util/concurrent/scheduledthreadpoolexecutor/java-util-concurrent-scheduledthreadpoolexecutor-example/)
