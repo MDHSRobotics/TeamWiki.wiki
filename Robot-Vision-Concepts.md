@@ -12,18 +12,30 @@ There are essentially two flavors of robot vision:  Computer Vision proper and A
 
 ###Conceptual System Architecture 
 The key components of any robot vision system are:
-* __Camera__ To capture images that can be processed
-* __Image Processor__ To process images
-* __Streaming Server__ To transmit video streams to components and/or the operator
+* __Camera__ Device that captures images
+* __Frame Grabber__ Component that grabs an image frame from a camera 
+* __Image Processor__ Component that processes image data to extract information or modify image
+* __Encoder__ Component that encodes a series of images into a video stream for file storage or transmission
+* __Streaming Server__ Component that transmits video streams to a viewer and/or other components
+* __Viewer__ Component that is used to decode and display the content of a video stream on a screen
 
-There are many possible topologies to connect and stream video information, see [](). There are several constraining factors that can influence the topology selection.  
+![RobotVision Conceptual Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/RobotVision%20Conceptual%20Architecture.png)
+
+Image processing and encoding can be performed either on the robot or on the driver station.  There are many possible topologies, see [](). 
+
+There are several constraining factors that can influence the topology selection.  
 __Latency__ - It is most optimal to minimize the latency between video capture and output of video processing, especially in robotics, where real-time feedback can be critical for the human operator or for control loops.
 __Bandwidth__ - There is limited bandwidth allocated to each robot during a match.  Concurrently streaming multiple streams to multiple clients from multiple feeds is probably not realistic.
 __Processing Power__ - On board computing power is limited, on board processing should be minimized, whenever possible.
 
 Given these constraints, a topology that minimizes the number video streams and minimizes the number of processes that need to run on the on board processors should be favored.  Minimizing the components and processes will also help to minimize latency, along with careful selection of encoding format, resolution, video quality and processing tasks.
 
-
+###Products
+There are several good products that can be used:
+* [OpenCV](http://opencv.org/) - excellent and well documented computer vision library
+* [mjpg-streamer](https://github.com/robotpy/mjpg-streamer) - a lightweight encoding and streaming server
+* [FFMPEG](https://www.ffmpeg.org/) - an encoding and decoding framework, compatible with opencv
+* [FFServer]() - 
 
 #####Things to think about
 * [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
