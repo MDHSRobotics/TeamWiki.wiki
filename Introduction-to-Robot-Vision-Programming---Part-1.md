@@ -37,3 +37,4 @@ After you have eclipse installed and you have downloaded the OpenCV library to y
 
 ###Capturing images at a specicied periodic rate
 * [java util concurrent ScheduledThreadPoolExecutor example](https://examples.javacodegeeks.com/core-java/util/concurrent/scheduledthreadpoolexecutor/java-util-concurrent-scheduledthreadpoolexecutor-example/)
+* [OpenCV 3.1 javadocs](http://docs.opencv.org/java/3.1.0/index.html?org/opencv/videoio/VideoCapture.html)
