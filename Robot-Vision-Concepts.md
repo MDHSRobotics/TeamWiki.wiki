@@ -34,8 +34,8 @@ Given these constraints, a topology that minimizes the number video streams and 
 There are several good products that can be used:
 * [OpenCV](http://opencv.org/) - excellent and well documented computer vision library
 * [mjpg-streamer](https://github.com/robotpy/mjpg-streamer) - a lightweight encoding and streaming server
-* [FFMPEG](https://www.ffmpeg.org/) - an encoding and decoding framework, compatible with opencv
-* [FFServer]() - 
+* [FFMPEG](https://www.ffmpeg.org/) - an encoding and decoding framework, compatible with opencv. It can do limited streaming
+* [FFServer]() - A streaming server able to support multiple concurrent feeds, streams and clients
 
 #####Things to think about
 * [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
