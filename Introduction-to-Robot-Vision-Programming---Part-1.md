@@ -13,11 +13,6 @@ This document assumes that the reader is familiar with [Robot Vision Concepts](R
 ###Setup up your environment
 After you have eclipse installed and you have downloaded the OpenCV library to your development environment, follow the instructions in [Using OpenCV Java with Eclipse](http://docs.opencv.org/3.0-beta/doc/tutorials/introduction/java_eclipse/java_eclipse.html) guide to configure your eclipse environment to develop and run OpenCV programs.  This guide also includes a sample program to test that the set up is completed correctly.  Complete the steps in the guide and confirm that you can run the program with no errors and that your program produces the expected output.
 
-###Low Latency Design 
-Based on some online research, low latency should be achieved by using:
-* mpeg4 without B pictures (Simple profile) or best is H.264 baseline profile (x264 gives a zerolatency option
-* transmit using UDP rather than TCP
-
 ###Framework selection
 * Based on on insights from [QtMultimedia, FFMpeg, Gstreamer: comparing multimedia frameworks](http://www.ulduzsoft.com/2016/06/qtmultimedia-ffmpeg-gstreamer-comparing-multimedia-frameworks/) and other posts it appears that FFMpeg framework resolves into smaller runtime, which is a benefit.
 * [Broadcasting with FFServer and FFMpeg](https://trac.ffmpeg.org/wiki/ffserver)
