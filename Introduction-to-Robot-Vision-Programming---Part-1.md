@@ -16,6 +16,11 @@ After you have eclipse installed and you have downloaded the OpenCV library to y
 ###Installing OpenCV 3 on the RoboRio
 1. Connect the RoboRio to a network with access to the internet
 1. Follow the directions in the [How to SSH and SFTP into the RoboRio tutorial](How to SSH and SFTP into the RoboRio) and the [RobotPy OpenCV Package page](https://github.com/robotpy/roborio-opencv) to to set up the RobotPy opkg feed on your RoboRIO
+1. SSH into the RoboRio and issue the following commands
+   ```
+opkg update
+opkg upgrade
+   ```
 
 ###Framework selection
 * Based on on insights from [QtMultimedia, FFMpeg, Gstreamer: comparing multimedia frameworks](http://www.ulduzsoft.com/2016/06/qtmultimedia-ffmpeg-gstreamer-comparing-multimedia-frameworks/) and other posts it appears that FFMpeg framework resolves into smaller runtime, which is a benefit.
