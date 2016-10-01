@@ -35,7 +35,13 @@ There are several good products that can be used:
 * [OpenCV](http://opencv.org/) - excellent and well documented computer vision library
 * [mjpg-streamer](https://github.com/robotpy/mjpg-streamer) - a lightweight encoding and streaming server
 * [FFMPEG](https://www.ffmpeg.org/) - an encoding and decoding framework, compatible with opencv. It can do limited streaming
-* [FFServer]() - A streaming server able to support multiple concurrent feeds, streams and clients
+* [FFServer](http://ffmpeg.org/ffserver.html) - A streaming server able to support multiple concurrent feeds, streams and clients
+* [gstreamer](https://gstreamer.freedesktop.org/) - an advanced library for building media handling components.
+
+###Streaming video
+* [the many ways to stream video using rtp and rtsp](https://cardinalpeak.com/blog/the-many-ways-to-stream-video-using-rtp-and-rtsp/) explains the preferred approach to stream live video
+* several online sources explain that UDP results in lower transmission latency than other protocols
+* The [FMS whitepaper](https://wpilib.screenstepslive.com/s/4485/m/24193/l/291972) describes the bandwidth allocation limit per team and video streaming bandwidth requirements.
 
 #####Things to think about
 * [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
