@@ -22,18 +22,17 @@ After you have eclipse installed and you have downloaded the OpenCV library to y
     opkg update
     opkg upgrade
    ```
-1. 
+1. install opencv package
 
-###Framework selection
-* Based on on insights from [QtMultimedia, FFMpeg, Gstreamer: comparing multimedia frameworks](http://www.ulduzsoft.com/2016/06/qtmultimedia-ffmpeg-gstreamer-comparing-multimedia-frameworks/) and other posts it appears that FFMpeg framework resolves into smaller runtime, which is a benefit.
-* [Broadcasting with FFServer and FFMpeg](https://trac.ffmpeg.org/wiki/ffserver)
+    ```
+    opkg install opencv-31 
+    ```
 
 ###Configure FFServer and FFMPeg as input into OpenCV
-* see [How to Capture Video Stream with OpenCV](http://stackoverflow.com/questions/26691189/how-to-capture-video-stream-with-opencv-python) StackOverflow post for hints
+
 * see [Interface between OpenCV and FFMpeg](http://ffmpeg.gusari.org/viewtopic.php?f=11&t=947) post for hints
 
 ###Configure OpenCV to stream output to UDP socket
-* See [sending opencv frames through udp socket](http://answers.opencv.org/question/69123/sending-opencv-frames-through-udp-socket-python/) guide for hints
 * see [jlibrtp](https://github.com/sqrsystems/jlibrtp) for java rtp implementation
 
 ###Capturing images at a specicied periodic rate
