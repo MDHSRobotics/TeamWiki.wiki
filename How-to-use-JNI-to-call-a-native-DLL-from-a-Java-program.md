@@ -29,5 +29,5 @@ private native void transformImage();
 
 1. Compile your native headers.  If you wish to run javah from within eclipse, follow this [guide](http://omtlab.com/java-run-javah-from-eclipse/).  Otherwise, do it from the command line.  This will generate a c++ header (.h) file.
 
-
+1. Implement the c++ wrapper library.
 
