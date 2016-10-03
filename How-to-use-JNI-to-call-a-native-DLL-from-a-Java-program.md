@@ -23,3 +23,7 @@ private native void transformImage();
 ```java
  static { System.loadLibrary("hello");}
 ```
+
+1. Compile your java code.  In Eclipse, this is typically done by simply saving the class.
+
+1. Compile your native headers.  If you wish to run javah from within eclipse, follow this [guide](http://omtlab.com/java-run-javah-from-eclipse/).  Otherwise, do it from the command line.
