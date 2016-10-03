@@ -8,6 +8,7 @@
 ###[How to Use Arduino to Extend RoboRio](How to Use Arduino to Extend RoboRio)
 ###[How to SSH and SFTP into the RoboRio](How to SSH and SFTP into the RoboRio)
 ###[OpenCV Tutorial](http://opencv-java-tutorials.readthedocs.io/en/latest/index.html)
+###[How to use JNI to call a native DLL from a Java program](How to use JNI to call a native DLL from a Java program)
 
 ####Candidate Tutorials
 
