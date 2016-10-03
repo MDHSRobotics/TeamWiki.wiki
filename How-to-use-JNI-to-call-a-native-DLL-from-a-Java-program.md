@@ -15,15 +15,19 @@ This tutorial assumes you are familiar with how to create Java classes and have 
 
 1. Create the java class that will interact with the native wrapper library. This class declares native method signatures to indicate to the compiler which methods will be handled by the native library rather than implemented in Java. In hte following example, a class declares a method transformImage as a native method.
 
-```java
+   ```java
 private native void transformImage();
 ``` 
 
 1. Load the library into Java using the System loadLibrary() method.  This is typically accomplished in a static block at the top of the class.  Notice that the file extension of the native library is not specified.  In windows, the library will typically be .dll, in Unix and Linux, it will typically be .so and on Macs it will typically be .dylib
-```java
+
+   ```java
  static { System.loadLibrary("hello");}
 ```
 
 1. Compile your java code.  In Eclipse, this is typically done by simply saving the class.
 
-1. Compile your native headers.  If you wish to run javah from within eclipse, follow this [guide](http://omtlab.com/java-run-javah-from-eclipse/).  Otherwise, do it from the command line.
+1. Compile your native headers.  If you wish to run javah from within eclipse, follow this [guide](http://omtlab.com/java-run-javah-from-eclipse/).  Otherwise, do it from the command line.  This will generate a c++ header (.h) file.
+
+
+
