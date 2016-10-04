@@ -47,9 +47,9 @@ There are several good products that can be used:
 ###Simple Option
 A simple option, used by team 0116 and some other teams in Blue Alliance is to use mjpg-streamer. 
 ![mjpeg-streamer option](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/mjpg-streamer%20option.png)
-In this option, mjpeg-streamer is configured to use the opencv input plug-in.  The opencv input plug in allows the addition of a opencv fileter to implement image processing code.  Possible uses of this code are to implement augmented reality and overlay information that can be useful to the operator, transform to another view, like edge detection and feed into another process or possibly send information to the robot.  The output can be configured to stream the output in a few formats or capture the output to file.  
+In this option, mjpeg-streamer is configured to use the opencv input plug-in.  The opencv input plug in allows the addition of a opencv fileter to implement image processing code.  Possible uses of this code are to implement augmented reality and overlay information that can be useful to the operator, transform to another view, like edge detection and feed into another process or possibly send information to the robot.  The output can be configured to stream the output in a few formats or capture the output to file. 
 
-This option works well when the image processing is performed on the same machine as the robot code (e.g. on the roboRio).  If the image processing is performed on a separate machine (e.g. on a beagle board, Tegra, etc.) then one needs to solve for the discovery and communication between the processes running on separate machines.
+This option works well when the image processing is performed on the same machine as the robot code (e.g. on the roboRio) and uses standard cameras, like a usb or ip camera.  This option does not allow for non-standard video capture drivers, like the Zed drivers.  If the image processing is performed on a separate machine (e.g. on a beagle board, Tegra, etc.) then one needs to solve for the discovery and communication between the processes running on separate machines.
 
 ###Custom Option
 An ideal solution would enable additional features, such as
@@ -57,6 +57,7 @@ An ideal solution would enable additional features, such as
 * discovery of the robot 
 * configuration
 * communication with the console
+* flexibility to leverage complex drivers for stereoscopic cameras
 
 These can more easily be implemented in a custom option.  The existing configuration and web sockets framework can be used to configure the robot process and solve the inter-process communications.  The console can be used to adjust image capture, processing and streaming settings.
 ![Custom Robot Vision](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/custom%20option.png)
