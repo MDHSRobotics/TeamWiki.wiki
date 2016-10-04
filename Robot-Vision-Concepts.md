@@ -43,6 +43,24 @@ There are several good products that can be used:
 * several online sources explain that UDP results in lower transmission latency than other protocols
 * The [FMS whitepaper](https://wpilib.screenstepslive.com/s/4485/m/24193/l/291972) describes the bandwidth allocation limit per team and video streaming bandwidth requirements.
 
+
+###Simple Option
+A simple option, used by team 0116 and some other teams in Blue Alliance is to use mjpg-streamer. 
+![mjpeg-streamer option](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/mjpg-streamer%20option.png)
+In this option, mjpeg-streamer is configured to use the opencv input plug-in.  The opencv input plug in allows the addition of a opencv fileter to implement image processing code.  Possible uses of this code are to implement augmented reality and overlay information that can be useful to the operator, transform to another view, like edge detection and feed into another process or possibly send information to the robot.  The output can be configured to stream the output in a few formats or capture the output to file.  
+
+This option works well when the image processing is performed on the same machine as the robot code (e.g. on the roboRio).  If the image processing is performed on a separate machine (e.g. on a beagle board, Tegra, etc.) then one needs to solve for the discovery and communication between the processes running on separate machines.
+
+###Custom Option
+An ideal solution would enable additional features, such as
+
+* discovery of the robot 
+* configuration
+* communication with the console
+
+These can more easily be implemented in a custom option.  The existing configuration and web sockets framework can be used to configure the robot process and solve the inter-process communications.  The console can be used to adjust image capture, processing and streaming settings.
+![Custom Robot Vision](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/custom%20option.png)
+
 #####Things to think about
 * [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
 * [RobotPy opkg feed](http://www.tortall.net/~robotpy/feeds/2016) which contains an opencv31 build that can be deployed to the RoboRio
