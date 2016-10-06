@@ -10,3 +10,4 @@
 * [ffmpeg.org StreamingGuide](https://trac.ffmpeg.org/wiki/StreamingGuide)
 * [Media Multicasting paper](http://www.ual.es/~vruiz/Docencia/Apuntes/Multimedia/Multicasting/index.html)
 * [medialan RTSP paper](https://www.medialan.de/usecase0001.html)
+* [liveMedia live555 libraries](http://www.live555.com/liveMedia/)
