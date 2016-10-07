@@ -13,3 +13,4 @@
 * [liveMedia live555 libraries](http://www.live555.com/liveMedia/)
 * [Live streaming with live555 example](http://stackoverflow.com/questions/27279161/using-live555-to-stream-live-video-from-an-ip-camera-connected-to-an-h264-encode)
 * [Live streaming with live555 examples](https://www.imc-store.com.au/Articles.asp?ID=278)
+* [SO post with info on live streaming with live555](http://stackoverflow.com/questions/22680558/take-input-from-a-live-source-instead-of-from-a-file-in-live555)
