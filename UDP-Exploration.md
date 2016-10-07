@@ -11,3 +11,4 @@
 * [Media Multicasting paper](http://www.ual.es/~vruiz/Docencia/Apuntes/Multimedia/Multicasting/index.html)
 * [medialan RTSP paper](https://www.medialan.de/usecase0001.html)
 * [liveMedia live555 libraries](http://www.live555.com/liveMedia/)
+* [Live streaming with live555 example](http://stackoverflow.com/questions/27279161/using-live555-to-stream-live-video-from-an-ip-camera-connected-to-an-h264-encode)
