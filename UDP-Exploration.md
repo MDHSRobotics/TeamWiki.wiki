@@ -16,3 +16,4 @@
 * [SO post with info on live streaming with live555](http://stackoverflow.com/questions/22680558/take-input-from-a-live-source-instead-of-from-a-file-in-live555)
 * [c++ rtps library](http://research.edm.uhasselt.be/jori/jrtplib/documentation/)
 * [JRTPLib paper](http://www.santenco.nl/lightbox/jrtplib.pdf)
+* [camera bandwidth calculator](http://www.supercircuits.com/resources/tools/network-ip-security-camera-system-bandwidth-calculator)
