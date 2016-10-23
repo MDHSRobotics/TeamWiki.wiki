@@ -2,7 +2,7 @@
 
 #Updating gmake on Ubuntu
 
-This tutorial follows the steps described in a (StackOverflow post on updating gmake)[http://stackoverflow.com/questions/31912233/how-to-update-make-3-81-linux]
+This tutorial follows the steps described in a [StackOverflow post on updating gmake](http://stackoverflow.com/questions/31912233/how-to-update-make-3-81-linux)
 
 This assumes that your version is less than 4.1.  These steps will enable you to update your gmake to version 4.1.
 
