@@ -54,3 +54,12 @@ if [ -d "$HOME/bin" ] ; then
     PATH="$HOME/bin:/usr/local/bin:$PATH"
 fi
 ```
+
+1. If you check the make version, you should now see 4.1 as the version of make.  Issue the command
+   ```
+make -version
+```
+and you should see
+   ```
+GNU Make 4.1
+```
