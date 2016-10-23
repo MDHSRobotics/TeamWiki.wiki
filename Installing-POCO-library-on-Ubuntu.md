@@ -9,6 +9,7 @@ POCO is a C++ library containing useful components that make building C++ progra
 1. download the POCO c++ source file from `https://pocoproject.org/download/` and extract them to the `/tmp` directory
 
 1. navigate to the directory you just extracted.  In my case this is achieved by issuing the following command:
+
    ```cd /tmp/poco-1.7.6-all/```
 
 
