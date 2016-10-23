@@ -12,5 +12,9 @@ POCO is a C++ library containing useful components that make building C++ progra
 
    ```cd /tmp/poco-1.7.6-all/```
 
-
+1. Issue the following command to build the library:
+   ```
+   ./configure
+   gmake -s
+```
 
