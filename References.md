@@ -31,3 +31,4 @@
 * [Realtime Computer Vision with OpenCV](http://queue.acm.org/detail.cfm?id=2206309) - a good article about types of computer vision applicaitons
 * [streaming live webm video with ffmpeg](https://www.virag.si/2012/11/streaming-live-webm-video-with-ffmpeg/) a nice article that discusses the use of ffmpeg and ffserver to stream live video
 * [ffmpeg library documentation](https://ffmpeg.org/doxygen/trunk/index.html)
+* [x264 streaming from opencv SO](http://stackoverflow.com/questions/19427576/live555-x264-stream-live-source-based-on-testondemandrtspserver)
