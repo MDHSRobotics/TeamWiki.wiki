@@ -32,3 +32,4 @@
 * [streaming live webm video with ffmpeg](https://www.virag.si/2012/11/streaming-live-webm-video-with-ffmpeg/) a nice article that discusses the use of ffmpeg and ffserver to stream live video
 * [ffmpeg library documentation](https://ffmpeg.org/doxygen/trunk/index.html)
 * [x264 streaming from opencv SO](http://stackoverflow.com/questions/19427576/live555-x264-stream-live-source-based-on-testondemandrtspserver)
+* [low latency tuning](https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=73840)
