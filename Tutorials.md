@@ -11,6 +11,7 @@
 ###[How to use JNI to call a native DLL from a Java program](How to use JNI to call a native DLL from a Java program)
 ###[Updating gmake on Ubuntu](Updating gmake on Ubuntu)
 ###[Installing POCO library on Ubuntu](Installing POCO library on Ubuntu)
+###[Installing GStreamer on Ubuntu](Installing GStreamer on Ubuntu)
 
 ####Candidate Tutorials
 
