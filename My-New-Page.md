@@ -5,4 +5,4 @@
 Some text
 * bullet1
 * bullet2
-* ![https://github.com/MDHSRobotics/TeamWiki/blob/master/images/ArduinoProMini.jpg]
+* !(https://github.com/MDHSRobotics/TeamWiki/blob/master/images/ArduinoProMini.jpg)
