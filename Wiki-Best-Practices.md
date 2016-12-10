@@ -38,3 +38,5 @@ In order to make the Team Wiki easy to use and navigate, the following practices
    + No broken links
    + Navigation works as expected
    + Markdown works as expected
+
+[New Page](My New Page)
