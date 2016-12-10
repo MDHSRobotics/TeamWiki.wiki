@@ -5,7 +5,7 @@
 
    _Organization Structure_
 
-   _Key contacts_- 
+   _Key Contacts_- 
 * Can we get a distribution list from MaterDei IT?
 
 ###_Season Checklist_
@@ -16,4 +16,4 @@
 ###[Tutorials](Tutorials)
 ###_Design Workbooks_
 
-_Note_: italicized items are still outstanding
+_Note_: Italicized items are still outstanding
