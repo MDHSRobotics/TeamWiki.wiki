@@ -6,7 +6,7 @@
    _Organization Structure_
 
    _Key Contacts_
-* Can we get a distribution list from MaterDei IT?
+* [Insert MD IT Distribution List Here]
 
 ###_Season Checklist_
 ###[2016 Wish List](2016 Wish List)
