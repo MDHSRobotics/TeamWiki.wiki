@@ -4,4 +4,4 @@
 
 Some text
 * bullet1
-*bullet2
+* bullet2
