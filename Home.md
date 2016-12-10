@@ -1,11 +1,12 @@
 ![MD Logo](http://ocsidelines.com/wp-content/uploads/2014/08/Mater_Dei_logo.jpg)
 #Welcome to the MDHS Robotics Team Wiki!
 
-   _mission statement_
+   _Mission Statement_
 
-   _organization structure_
+   _Organization Structure_
 
-   _key contacts_- Can we get a distribution list from MaterDei IT?
+   _Key contacts_- 
+* Can we get a distribution list from MaterDei IT?
 
 ###_Season Checklist_
 ###[2016 Wish List](2016 Wish List)
@@ -15,4 +16,4 @@
 ###[Tutorials](Tutorials)
 ###_Design Workbooks_
 
-_note_: italicized items are still outstanding
+_Note_: italicized items are still outstanding
