@@ -5,7 +5,7 @@
 
    _Organization Structure_
 
-   _Key Contacts_- 
+   _Key Contacts_
 * Can we get a distribution list from MaterDei IT?
 
 ###_Season Checklist_
