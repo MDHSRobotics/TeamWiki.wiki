@@ -1,5 +1,5 @@
 # Polarity
-## robot.drive.mecanumDrive_Polar Listings
+## mecanumDrive_Polar Variable Explanation
 
 | Motion | Magnitude | Direction | Rotation |
 | ------ |-----------| ----------| ------- |
