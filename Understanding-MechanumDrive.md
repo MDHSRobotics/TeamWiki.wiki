@@ -5,6 +5,6 @@
 | ------ |-----------| ----------| ------- |
 | 1/2 Front | 1/2 | Forward | X |
 | 1/2 Reverse | -1/2 | Forward | X |
-| 1/2 Reverse | 1/2 | Reverse | X |
-| 1/2 Reverse | -1/2 | Reverse | X |
+| 1/2 Right | 1/2 | Reverse | X |
+| 1/2 Left | -1/2 | Reverse | X |
 | 1/2 Rotate (45) | N/A | N/A | ✓ |
