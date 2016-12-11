@@ -11,3 +11,5 @@ A system of coordinates in which the location of a point is determined by its di
 | 1/2 Right | 1/2 | Reverse | X |
 | 1/2 Left | -1/2 | Reverse | X |
 | 1/2 Rotate (45) | N/A | N/A | ✓ |
+
+Sources: http://www.thefreedictionary.com/Polar+graphs
