@@ -2,7 +2,7 @@
 
 A system of coordinates in which the location of a point is determined by its distance from a fixed point at the center of the coordinate space (called the pole), and by the measurement of the angle formed by a fixed line (the polar axis, corresponding to the x-axis in Cartesian coordinates) and a line from the pole through the given point. The polar coordinates of a point are given as (r, θ), where r is the distance of the point from the pole, and θ is the measure of the angle.
 
-![Polar Coordinate](https://dj1hlxw0wr920.cloudfront.net/userfiles/wyzfiles/58074cbf-dbb8-42e1-b367-a298ef28896b.png]
+![Polar Coordinate](https://dj1hlxw0wr920.cloudfront.net/userfiles/wyzfiles/58074cbf-dbb8-42e1-b367-a298ef28896b.png)
 
 ## Polar Code Variable Explanation
 
