@@ -13,3 +13,9 @@ A system of coordinates in which the location of a point is determined by its di
 | 1/2 Rotate (45) | N/A | N/A | ✓ |
 
 Sources: http://www.thefreedictionary.com/Polar+graphs
+
+# Cartesian 
+
+## Numbers that indicate the location of a point relative to a fixed reference point (the origin), being its shortest (perpendicular) distances from two fixed axes (or three planes defined by three fixed axes) that intersect at right angles at the origin.
+
+[Cartesian Coordinate](https://dj1hlxw0wr920.cloudfront.net/userfiles/wyzfiles/112ab83e-09b3-4952-be8c-97bef25aa4f0.png)
