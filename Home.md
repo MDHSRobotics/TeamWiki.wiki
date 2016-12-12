@@ -18,4 +18,4 @@
 _Note_: Italicized items are still outstanding
 
 ##_Key Contacts_
-* [MD Mentor Distribution List]
+[MD Mentor Distribution List]
