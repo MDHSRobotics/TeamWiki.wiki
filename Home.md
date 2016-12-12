@@ -5,6 +5,8 @@
 
    _Organization Structure_
 
+##Information
+
 ###_Season Checklist_
 ###[2016 Wish List](2016 Wish List)
 ###[Repositories](https://github.com/MDHSRobotics)
