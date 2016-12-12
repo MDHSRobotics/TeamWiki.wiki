@@ -22,4 +22,5 @@ Numbers that indicate the location of a point relative to a fixed reference poin
 
 ### Sources
 https://www.wyzant.com/resources/lessons/math/trigonometry/unit-circle/cartesian-vs-polar-coordinates
+
 http://www.thefreedictionary.com/Polar+graphs
