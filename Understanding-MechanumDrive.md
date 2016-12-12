@@ -20,6 +20,6 @@ Numbers that indicate the location of a point relative to a fixed reference poin
 
 ![Cartesian Coordinate](https://dj1hlxw0wr920.cloudfront.net/userfiles/wyzfiles/112ab83e-09b3-4952-be8c-97bef25aa4f0.png)
 
-Sources: 
+### Sources
 * https://www.wyzant.com/resources/lessons/math/trigonometry/unit-circle/cartesian-vs-polar-coordinates
 * http://www.thefreedictionary.com/Polar+graphs
