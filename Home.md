@@ -5,9 +5,6 @@
 
    _Organization Structure_
 
-   _Key Contacts_
-* [MD Mentor Distribution List]
-
 ###_Season Checklist_
 ###[2016 Wish List](2016 Wish List)
 ###[Repositories](https://github.com/MDHSRobotics)
@@ -17,3 +14,6 @@
 ###_Design Workbooks_
 
 _Note_: Italicized items are still outstanding
+
+   _Key Contacts_
+* [MD Mentor Distribution List]
