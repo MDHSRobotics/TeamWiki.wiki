@@ -4,7 +4,7 @@
 
 ##Team Collaboration
 * [GitHub](https://github.com/MDHSRobotics/TeamWiki/wiki) - Team Wiki / Documentation
-* **File sharing**
+* *File sharing*
 * [Gliffy](https://www.gliffy.com/products/online/) - Online diagram tool
 * [SequenceDiagram tool](http://sequencediagram.org/)
 
