@@ -11,13 +11,15 @@
 * [Understanding the robot lifecycle](Understanding the robot lifecycle)
 * [What is Service Discovery?](What is Service Discovery)
 * [What is a PID controller?](What is a PID controller)
-* [Understanding MaterBot](Understanding MaterBot)
-* [Understanding MDConsole](Understanding MDConsole)
 * [STEAMWORKS 2017 Game Preview](STEAMWORKS 2017 Game Preview)
 * [Video Streaming](Video Streaming)
-* [Understanding MDTankDrive](Understanding MDTankDrive)
 * [UDP Exploration](UDP Exploration)
+
+###Programming Definitions (Title WIP)
 * [Understanding MechanumDrive](Understanding MechanumDrive)
+* [Understanding MDTankDrive](Understanding MDTankDrive)
+* [Understanding MaterBot](Understanding MaterBot)
+* [Understanding MDConsole](Understanding MDConsole)
 
 ###External References
 * [FRC Website](http://www.firstinspires.org/robotics/frc)
