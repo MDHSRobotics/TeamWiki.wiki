@@ -2,6 +2,12 @@
 
 #References
 
+###Researched Information
+* _Person_
+* _Information_
+* _Goes Here_
+
+
 ###Team Documentation
 * [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
 * [Introduction to Programming - Part 2](Introduction to Programming - Part 2)
