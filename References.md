@@ -15,7 +15,7 @@
 * [Video Streaming](Video Streaming)
 * [UDP Exploration](UDP Exploration)
 
-###Programming Definitions (Title WIP)
+###Programming Ideologies
 * [Understanding MechanumDrive](Understanding MechanumDrive)
 * [Understanding MDTankDrive](Understanding MDTankDrive)
 * [Understanding MaterBot](Understanding MaterBot)
