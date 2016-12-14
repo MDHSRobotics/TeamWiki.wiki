@@ -1,4 +1,4 @@
-~~Note to self- fix formatting~~
+~Note to self- fix formatting~
 
 Also known as shaft encoder
 Converts the angular position of a shaft/axle to an analog or digital code
