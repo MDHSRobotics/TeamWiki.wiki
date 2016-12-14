@@ -20,6 +20,8 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Robot Vision Systems](Robot Vision Systems)
 * [Pneumatic Actuators](Pneumatic Actuators) (Matt Sanchez)
 
+_Page Edited By:_ Chris Nutter
+
 #Other Information
 
 ###Team Documentation
