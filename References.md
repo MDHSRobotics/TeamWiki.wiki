@@ -11,7 +11,7 @@
 * _Pros/Cons of different drive systems (tank, mecanum, independent, etc.)_ (Amy Viers)
 * _Gyro Sensors_ (Stacy Phan)
 * _Limit Switch Sensors_ (Josh Mock)
-* _Rotary Encoders_ (
+* _Rotary Encoders_ (Kevin Viers)
 * _Accelerometers_ (Kaylee Sanderson)
 * _Ultrasonic or Infared Rangefinder_ (Phoenix)
 * _Hall Effect Sensors_
