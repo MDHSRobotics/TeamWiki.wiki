@@ -3,22 +3,21 @@
 #References
 
 ###Researched Information
-* _Closed Loop vs. Open Loop Motion Control_ 
-* _PID Control Loop_
-* _Gears and Gear Ratio_ (Nolan Clapp)
-* _Torque vs. Speed Tradeoffs_ (Ralph Gastelum)
-* _Pros/Cons of different wheels (Inflated, hard, mechanum, & more)_ (Pearl)
-* _Pros/Cons of different drive systems (tank, mecanum, independent, etc.)_ (Amy Viers)
-* _Gyro Sensors_ (Stacy Phan)
-* _Limit Switch Sensors_ (Josh Mock)
-* _Rotary Encoders_ (Kevin Viers)
-* _Accelerometers_ (Kaylee Sanderson)
-* _Ultrasonic or Infared Rangefinder_ (Phoenix)
-* _Hall Effect Sensors_
-* _Pressure Sensors_
-* _Robot Vision Systems_
-* _Pneumatic Actuators_ (Matt Sanchez)
-
+* [Closed Loop vs. Open Loop Motion Control](Closed Loop vs. Open Loop Motion Control)
+* [PID Control Loop](PID Control Loop)
+* [Gears and Gear Ratio](Gears and Gear Ratio) (Nolan Clapp)
+* [Torque vs. Speed Tradeoffs](Torque vs. Speed Tradeoffs) (Ralph Gastelum)
+* [Pros/Cons of different wheels (Inflated, hard, mechanum, & more)](Pros/Cons of different wheels (Inflated, hard, mechanum, & more)) (Pearl)
+* [Pros/Cons of different drive systems (tank, mecanum, independent, etc.)](Pros/Cons of different drive systems (tank, mecanum, independent, etc.)) (Amy Viers)
+* [Gyro Sensors](Gyro Sensors) (Stacy Phan)
+* [Limit Switch Sensors](Limit Switch Sensors) (Josh Mock)
+* [Rotary Encoders](Rotary Encoders) (Kevin Viers)
+* [Accelerometers](Accelerometers) (Kaylee Sanderson)
+* [Ultrasonic or Infared Rangefinder](Ultrasonic or Infared Rangefinder) (Phoenix)
+* [Hall Effect Sensors](Hall Effect Sensors)
+* [Pressure Sensors](Pressure Sensors)
+* [Robot Vision Systems](Robot Vision Systems)
+* [Pneumatic Actuators](Pneumatic Actuators) (Matt Sanchez)
 
 ###Team Documentation
 * [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
