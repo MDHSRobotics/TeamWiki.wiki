@@ -4,7 +4,7 @@ I am saying random stuff but it should be insightful. I am saying random stuff b
 
 ##Another topic 
 
-|This|Is|A|Grid|Assign|
-|----|--|-|----|------|
-|Woo|lol|ol|lolol|!!|
-|Yes|No|Maybe|So|N/A|
+| This | Is | A | Grid | Assign |
+| ---- |--|-|----|------|
+| Woo | lol | ol | lolol | !! |
+| Yes | No | Maybe | So | N/A |
