@@ -20,6 +20,8 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Robot Vision Systems](Robot Vision Systems)
 * [Pneumatic Actuators](Pneumatic Actuators) (Matt Sanchez)
 
+#Other Information
+
 ###Team Documentation
 * [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
 * [Introduction to Programming - Part 2](Introduction to Programming - Part 2)
