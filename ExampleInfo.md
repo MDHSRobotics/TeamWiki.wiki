@@ -1,8 +1,8 @@
 #Bla Bla Example
-##Bla Bla SubTitle
+##Bla Bla Subtitle
 I am saying random stuff but it should be insightful. I am saying random stuff but it should be insightful. I am saying random stuff but it should be insightful. I am saying random stuff but it should be insightful. I am saying random stuff but it should be insightful. 
 
-##Another Bla Bla Title ;) 
+##Another Bla Bla Subtitle ;) 
 
 | Person | Paid | Amount |
 | ------------- | ------------- | ----- |
