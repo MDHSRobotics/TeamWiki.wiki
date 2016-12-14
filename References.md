@@ -3,9 +3,21 @@
 #References
 
 ###Researched Information
-* _Person_
-* _Information_
-* _Goes Here_
+* _CLosed Loop vs. Open Loop Motion Control_
+* _PID Control Loop_
+* _Gears and Gear Ratio_
+* _Torque vs. Speed Tradeoffs_
+* _Pros/Cons of different wheels (Inflated, hard, mechanum, & more)
+* _Pros/Cons of different drive systems (tank, mecanum, independent, etc.)_
+* _Gyro Sensors_
+* _Limit Switch Sensors_
+* _Rotary Encoders_
+* _Accelerometers_
+* _Ultrasonic or Infared Rangefinder_
+* _Hall Effect Sensors_
+* _Pressure Sensors_
+* _Robot Vision Systems_
+* _Pneumatic Actuators_
 
 
 ###Team Documentation
