@@ -3,21 +3,21 @@
 #References
 
 ###Researched Information
-* _CLosed Loop vs. Open Loop Motion Control_
+* _Closed Loop vs. Open Loop Motion Control_ 
 * _PID Control Loop_
-* _Gears and Gear Ratio_
-* _Torque vs. Speed Tradeoffs_
-* _Pros/Cons of different wheels (Inflated, hard, mechanum, & more)
-* _Pros/Cons of different drive systems (tank, mecanum, independent, etc.)_
-* _Gyro Sensors_
-* _Limit Switch Sensors_
-* _Rotary Encoders_
-* _Accelerometers_
-* _Ultrasonic or Infared Rangefinder_
+* _Gears and Gear Ratio_ (Nolan Clapp)
+* _Torque vs. Speed Tradeoffs_ (Ralph Gastelum)
+* _Pros/Cons of different wheels (Inflated, hard, mechanum, & more)_ (Pearl)
+* _Pros/Cons of different drive systems (tank, mecanum, independent, etc.)_ (Amy Viers)
+* _Gyro Sensors_ (Stacy Phan)
+* _Limit Switch Sensors_ (Josh Mock)
+* _Rotary Encoders_ (
+* _Accelerometers_ (Kaylee Sanderson)
+* _Ultrasonic or Infared Rangefinder_ (Phoenix)
 * _Hall Effect Sensors_
 * _Pressure Sensors_
 * _Robot Vision Systems_
-* _Pneumatic Actuators_
+* _Pneumatic Actuators_ (Matt Sanchez)
 
 
 ###Team Documentation
