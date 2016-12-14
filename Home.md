@@ -10,7 +10,7 @@
 ###_Season Checklist_
 ###[2016 Wish List](2016 Wish List)
 ###[Repositories](https://github.com/MDHSRobotics)
-###[References](References)
+###[References](References) <-- Students
 ###[Tools](Tools)
 ###[Tutorials](Tutorials)
 ###_Design Workbooks_
