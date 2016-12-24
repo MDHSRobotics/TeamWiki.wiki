@@ -11,6 +11,7 @@ There are two primary types of rotary encoders:
 
 
 **Different Types of Encoders**
+
 |  Conductive 	| Optical  	| On Axis Magnet  	|Off Axis Magnet|
 |---	|---	|---	|---	|---	|
 |Copper tracks are put on a PCB and used to encode the info   	| Done by shining a light on a photodiode through slits in a disc    	|   Uses a specially magnetized 2 pole neodymium magnet.	| Uses a rubber bonded ferrite magnet attached to a metal hub  	|   	|
