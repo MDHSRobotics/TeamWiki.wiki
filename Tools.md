@@ -13,6 +13,8 @@
 
 ##Design
 * TBD
+#### Table Generator for Markdown
+* http://www.tablesgenerator.com/markdown_tables#
 
 ##Software Development
 ####Java
@@ -38,5 +40,3 @@
 ####JSON
 * [jsonlint](http://jsonlint.com/) - a JSON validator
 
-#### Table Generator for Markdown
-* http://www.tablesgenerator.com/markdown_tables#
