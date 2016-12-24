@@ -14,7 +14,7 @@
 ##Design
 * TBD
 
-* [Table Generator for Markdown] (http://www.tablesgenerator.com/markdown_tables#)
+* [Table Generator for Markdown] (http://www.tablesgenerator.com/markdown_tables#) Put your data in the chart at the top of the page
 
 ##Software Development
 ####Java
