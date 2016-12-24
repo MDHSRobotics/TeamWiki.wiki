@@ -56,3 +56,10 @@ Uses 3-Bit Binary
 | 5      | on        | on        | on        | 225-270 |
 | 6      | on        | off       | off       | 270-315 |
 | 7      | on        | off       | off       | 315-360 |
+
+### References
+
+* https://en.wikipedia.org/wiki/Rotary_encoder
+
+* http://www.tablesgenerator.com/markdown_tables#
+
