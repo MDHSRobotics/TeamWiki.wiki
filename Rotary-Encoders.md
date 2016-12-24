@@ -10,7 +10,7 @@ There are two primary types of rotary encoders:
      Only reads the motion, which is used later to get the speed, distance, position, etc. Used when a shaft’s rotation is unlimited and needs to be read.
 
 
-**Different Types of Encoders**
+# **Different Types of Encoders**
 
 |  Conductive 	| Optical  	| On Axis Magnet  	|Off Axis Magnet|
 |---	|---	|---	|---	|---	|
