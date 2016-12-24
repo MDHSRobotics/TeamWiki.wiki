@@ -13,8 +13,8 @@
 
 ##Design
 * TBD
-#### Table Generator for Markdown
-* http://www.tablesgenerator.com/markdown_tables#
+
+* [Table Generator for Markdown] (http://www.tablesgenerator.com/markdown_tables#)
 
 ##Software Development
 ####Java
