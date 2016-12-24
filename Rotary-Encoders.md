@@ -2,11 +2,12 @@ Rotary (or shaft) encoders are commonly used in servo motors to converts the ang
 
 There are two primary types of rotary encoders:
 * Absolute
-Indicates the current position of the shaft
+
+     Indicates the current position of the shaft
 
 * Incremental (or relative)
-Only reads the motion, which is used later to get the speed, distance, position, etc.
-Used when a shaft’s rotation is unlimited and needs to be read.
+
+     Only reads the motion, which is used later to get the speed, distance, position, etc. Used when a shaft’s rotation is unlimited and needs to be read.
 
 
 Several ways of making an encoder:
