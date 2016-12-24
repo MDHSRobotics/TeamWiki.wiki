@@ -1,8 +1,4 @@
-~Note to self- fix formatting~
-
-Also known as shaft encoder
-Converts the angular position of a shaft/axle to an analog or digital code
-Commonly used in servo motors
+Rotary (or shaft) encoders are commonly used in servo motors to converts the angular position of a shaft/axle to an analog or digital code
 Two primary types:
 Absolute
 Indicates the current position of the shaft
