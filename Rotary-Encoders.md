@@ -23,6 +23,36 @@ There are two primary types of rotary encoders:
 
 ## Standard Binary Encoding
 
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Standard%20Binary%20Encoding.png)
+
 Uses 3-Bit Binary
 
+| Sector | Contact 1 | Contact 2 | Contact 3 | Angle   |
+|--------|-----------|-----------|-----------|---------|
+| 0      | off       | off       | off       | 0-45    |
+| 1      | off       | off       | on        | 45-90   |
+| 2      | off       | on        | off       | 90-135  |
+| 3      | off       | on        | on        | 135-180 |
+| 4      | on        | off       | off       | 180-225 |
+| 5      | on        | off       | on        | 225-270 |
+| 6      | on        | on        | off       | 270-315 |
+| 7      | on        | on        | on        | 315-360 |
 
+
+--
+
+## Gray Encoding
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Gray%20Encoding.png)
+
+Uses 3-Bit Binary
+
+| Sector | Contact 1 | Contact 2 | Contact 3 | Angle   |
+|--------|-----------|-----------|-----------|---------|
+| 0      | off       | off       | off       | 0-45    |
+| 1      | off       | off       | on        | 45-90   |
+| 2      | off       | on        | on        | 90-135  |
+| 3      | off       | on        | off       | 135-180 |
+| 4      | on        | on        | off       | 180-225 |
+| 5      | on        | on        | on        | 225-270 |
+| 6      | on        | off       | off       | 270-315 |
+| 7      | on        | off       | off       | 315-360 |
