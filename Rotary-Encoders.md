@@ -10,12 +10,9 @@ There are two primary types of rotary encoders:
      Only reads the motion, which is used later to get the speed, distance, position, etc. Used when a shaft’s rotation is unlimited and needs to be read.
 
 
-Several ways of making an encoder:
-Conductive
-Copper tracks are put on a PCB and used to encode the info. Very rare
-Optical
-Done by shining a light on a photodiode through slits in a disc. Common but sensitive to dust
-On-Axis Magnet
-Uses a specially magnetized 2 pole neodymium magnet. Requires a custom motor shaft. Seems like a pretty trash option tbh
-Off-Axis magnetic
-Uses a rubber bonded ferrite magnet attached to a metal hub. Flexible to be used in many applications, can be programmed to accept many pole widths, less fragile than optical
+**Different Types of Encoders**
+|  Conductive 	| Optical  	| On Axis Magnet  	|Off Axis Magnet|
+|---	|---	|---	|---	|---	|
+|Copper tracks are put on a PCB and used to encode the info   	| Done by shining a light on a photodiode through slits in a disc    	|   Uses a specially magnetized 2 pole neodymium magnet.	| Uses a rubber bonded ferrite magnet attached to a metal hub  	|   	|
+|Fairly Rare   	|   Common  	| Requires a custom motor shaft  	|  Flexible to be used in many applications, can be programmed to accept many pole widths 	|   	|
+|   	| Sensitive to dust	|   	|  less fragile than optical 	|   	|
