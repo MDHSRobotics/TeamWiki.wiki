@@ -1,5 +1,5 @@
 ## Pneumatic Control Valve Actuator
-*Actuators are used to frequently open and close valves in a compressed system
+* Actuators are used to frequently open and close valves in a compressed system
 * Converts energy typically in the form of compressed air into mechanical motion
 * This motion can be rotary or linear
 
