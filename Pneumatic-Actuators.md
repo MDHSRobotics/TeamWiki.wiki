@@ -17,6 +17,7 @@
 ### Diaphragm Style
 *  The diaphragm-style actuator includes a rubber diaphragm and stem in a circular steel housing. This style of actuators is ideal for valves requiring shorter travel, such as diaphragm valves and globe valves.
 
-## Applications
+## Video Link
+* https://youtu.be/tiyOHzgSa-s
 
 
