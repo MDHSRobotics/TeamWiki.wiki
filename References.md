@@ -20,14 +20,11 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Robot Vision Systems](Robot Vision Systems)
 * [Pneumatic Actuators](Pneumatic Actuators) (Matt Sanchez)
 
-_Page Edited By:_ Chris Nutter
-
 #Other Information
 
-###FIRST Steamworks 2017 Documentation
+###Kickoff Documentation
 * [Game Manual](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
-
-###
+* [Programming Ideas](Programming Ideas)
 
 ###Team Documentation
 * [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
