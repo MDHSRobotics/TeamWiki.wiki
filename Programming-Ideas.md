@@ -15,6 +15,7 @@
 * 2 Motors Shoot
 * 1 Locking Motor
 * Encoder
+* Rotation Feeder
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41MQFy3TpCL._SY355_.jpg)
 
