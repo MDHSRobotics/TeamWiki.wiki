@@ -35,5 +35,7 @@
 
 # Rope
 * Drive Motors VS Lift Motors
+* Encoder
+* Switch
 
 # Lidar
