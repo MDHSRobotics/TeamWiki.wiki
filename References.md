@@ -24,6 +24,9 @@ _Page Edited By:_ Chris Nutter
 
 #Other Information
 
+###FIRST Steamworks 2017 Documentation
+* [Game Manual](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
+
 ###Team Documentation
 * [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
 * [Introduction to Programming - Part 2](Introduction to Programming - Part 2)
