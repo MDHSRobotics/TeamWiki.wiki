@@ -22,7 +22,7 @@
 
 ### Retrieving
 
-![](https://i.ytimg.com/vi/gVToWuG2QIA/hqdefault.jpg)
+![](https://qph.ec.quoracdn.net/main-qimg-9bfbd4de0f0ffe0cdf80fbdfb6d01974-c?convert_to_webp=true)
 
 ### Releasing
 
