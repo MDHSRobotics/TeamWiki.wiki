@@ -12,7 +12,7 @@ Accelerometers are electromechanical devices that sense either static or dynamic
 
 ### How to connect to an Accelerometer
 For most accelerometers, the basic connections required for operation are power and the communication lines.
-
+[With Arduino](https://cdn-learn.adafruit.com/assets/assets/000/002/513/medium800/sensors_Accelerometer_Calibration_bb-1024.jpg?1396783962)
 ### Communication Interface
 Accelerometers will communicate over an analog, digital, or pulse-width modulated connection interface.
 
