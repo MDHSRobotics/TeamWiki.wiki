@@ -37,5 +37,6 @@
 * Drive Motors VS Lift Motors
 * Encoder
 * Switch
+* Distance
 
 # Lidar
