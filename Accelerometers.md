@@ -21,3 +21,7 @@ Accelerometers will communicate over an analog, digital, or pulse-width modulate
 * Accelerometers with a digital interface can either communicate over SPI or I2C communication protocols. These tend to have more functionality and be less susceptible to noise than analog accelerometers.
 
 * Accelerometers that output data over pulse-width modulation (PWM) output square waves with a known period, but a duty cycle that varies with changes in acceleration.
+
+## Videos
+* https://www.youtube.com/watch?v=i2U49usFo10
+* https://www.youtube.com/watch?v=HM_Vj8weu4I
