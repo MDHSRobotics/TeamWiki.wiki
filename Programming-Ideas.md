@@ -34,5 +34,5 @@
 ![](http://i50.tinypic.com/67jvgh.gif)
 
 # Rope
-
+* Drive Motors VS Lift Motors
 # Lidar
