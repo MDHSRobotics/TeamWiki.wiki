@@ -22,12 +22,12 @@
 
 ### Retrieving
 
-*Conveyor Belt
+* Conveyor Belt
 ![](https://qph.ec.quoracdn.net/main-qimg-9bfbd4de0f0ffe0cdf80fbdfb6d01974-c?convert_to_webp=true)
 
 ### Releasing
 
-*Trap Door
+* Trap Door
 ![](http://i50.tinypic.com/67jvgh.gif)
 
 # Rope
