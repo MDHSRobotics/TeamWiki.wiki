@@ -16,7 +16,7 @@
 * 1 Locking Motor
 * Encoder
 
-![](http://d3d71ba2asa5oz.cloudfront.net/32001164/images/6270%2011%20inch%20gumball%20machine__1.jpg)
+![](http://d3d71ba2asa5oz.cloudfront.net/32001164/images/6265%2015%20inch%20gumball%20machine__2.jpg)
 
 # Ball System
 
