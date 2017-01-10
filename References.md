@@ -44,6 +44,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Understanding MDTankDrive](Understanding MDTankDrive)
 * [Understanding MaterBot](Understanding MaterBot)
 * [Understanding MDConsole](Understanding MDConsole)
+* [Understanding HolySee](Understanding HolySee)
 
 ###External References
 * [FRC Website](http://www.firstinspires.org/robotics/frc)
