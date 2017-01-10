@@ -25,3 +25,8 @@ HolySee is Team4141's framework for vision processing.  The framework consists o
 * Enable video system to send messages to RoboRio
 * Enable RoboRio to configure video system
 
+##Operating Note
+DNSSD is used to detect the presence of RoboRio and to announce HolySee as a video system to RoboRio.  Whichever detects the other first can initiate a connection to the other.  After a connection is established, the sequence diagram below describes key interactions:
+
+   ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Startup%20Sequence.png)
+
