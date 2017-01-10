@@ -16,5 +16,3 @@
 
 _Note_: Italicized items are still outstanding
 
-##_Key Contacts_
-[MD Mentor Distribution List]
