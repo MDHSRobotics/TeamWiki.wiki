@@ -3,7 +3,7 @@
 #Understanding HolySee
 
 HolySee is Team4141's framework for vision processing.  The framework consists of 3 main components
-* MSee - This module is implemented in Java and is a wrapper around CSee that coordinates communications between the vision processing system and the RoboRio.  This is implemented in Java in order to reuse the web sockets framework developed in MaterBot.  This component also manages DNSSD, camera discovery, and vision system configuration.
+* __MSee__ - This module is implemented in Java and is a wrapper around CSee that coordinates communications between the vision processing system and the RoboRio.  This is implemented in Java in order to reuse the web sockets framework developed in MaterBot.  This component also manages DNSSD, camera discovery, and vision system configuration.
 
    ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/MSee%20Conceptual%20Architecture.png)
 
