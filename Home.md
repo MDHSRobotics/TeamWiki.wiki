@@ -8,7 +8,6 @@
 ##Information
 
 ###_Season Checklist_
-###[2016 Wish List](2016 Wish List)
 ###[Repositories](https://github.com/MDHSRobotics)
 ###[References](References) _<-- Students_
 ###[Tools](Tools)
