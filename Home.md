@@ -1,5 +1,5 @@
 ![MD Logo](http://socalsidelines.com/wp-content/uploads/2015/08/Mater-Dei-logo.jpg)
-#Welcome to the MDHS Robotics Team Wiki!
+#MDHS Robotics Team Wiki
 
    _Mission Statement_
 
