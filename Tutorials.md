@@ -2,16 +2,21 @@
 
 #Tutorials
 
-###[How to Wiki](How to Wiki)  
-###[How to Git](How to Git)  
-###[How to Program the RoboRio](How to Program the RoboRio)   
-###[How to Use Arduino to Extend RoboRio](How to Use Arduino to Extend RoboRio)
-###[How to SSH and SFTP into the RoboRio](How to SSH and SFTP into the RoboRio)
-###[OpenCV Tutorial](http://opencv-java-tutorials.readthedocs.io/en/latest/index.html)
-###[How to use JNI to call a native DLL from a Java program](How to use JNI to call a native DLL from a Java program)
-###[Updating gmake on Ubuntu](Updating gmake on Ubuntu)
-###[Installing POCO library on Ubuntu](Installing POCO library on Ubuntu)
-###[Installing GStreamer on Ubuntu](Installing GStreamer on Ubuntu)
+###Basic Beginning Information
+[How to Wiki](How to Wiki)  
+[How to Git](How to Git)  
+
+###Programming/RoboRio
+[How to Program the RoboRio](How to Program the RoboRio)   
+[How to Use Arduino to Extend RoboRio](How to Use Arduino to Extend RoboRio)
+[How to SSH and SFTP into the RoboRio](How to SSH and SFTP into the RoboRio)
+
+###Other Tutorials
+[OpenCV Tutorial](http://opencv-java-tutorials.readthedocs.io/en/latest/index.html)
+[How to use JNI to call a native DLL from a Java program](How to use JNI to call a native DLL from a Java program)
+[Updating gmake on Ubuntu](Updating gmake on Ubuntu)
+[Installing POCO library on Ubuntu](Installing POCO library on Ubuntu)
+[Installing GStreamer on Ubuntu](Installing GStreamer on Ubuntu)
 
 ####Candidate Tutorials
 
