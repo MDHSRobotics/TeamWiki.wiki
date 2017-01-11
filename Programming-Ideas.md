@@ -10,7 +10,7 @@
 
 * Sensor Load
 
-# Shoot
+# Shoot (Low Priority)
 
 * 2 Motors Shoot
 * 1 Locking Motor
@@ -19,7 +19,7 @@
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41MQFy3TpCL._SY355_.jpg)
 
-# Ball System
+# Ball System (High Priority)
 
 ### Retrieving
 
@@ -33,7 +33,7 @@
 
 ![](http://i50.tinypic.com/67jvgh.gif)
 
-# Rope
+# Rope (Mid Priority)
 * Drive Motors VS Lift Motors
 * Encoder
 * Switch
