@@ -31,7 +31,7 @@
 
 * Trap Door
 
-![](http://i50.tinypic.com/67jvgh.gif) + ![](https://media.giphy.com/media/HYWgaGAxJ5uoM/giphy.gif)
+![](http://i50.tinypic.com/67jvgh.gif) #+ ![](https://media.giphy.com/media/HYWgaGAxJ5uoM/giphy.gif)
 
 # Rope (Mid Priority)
 * Drive Motors VS Lift Motors
