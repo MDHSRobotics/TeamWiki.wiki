@@ -62,3 +62,4 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [ffmpeg library documentation](https://ffmpeg.org/doxygen/trunk/index.html)
 * [x264 streaming from opencv SO](http://stackoverflow.com/questions/19427576/live555-x264-stream-live-source-based-on-testondemandrtspserver)
 * [low latency tuning](https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=73840)
+* [Excellent article on how to dynamically load classes at runtime in Linux C++](http://www.linuxjournal.com/article/3687?page=0,0)
