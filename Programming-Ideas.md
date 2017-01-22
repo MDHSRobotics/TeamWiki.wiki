@@ -18,7 +18,7 @@
 * lower guard servo
 * turn agitator motor
 
-![](https://images-na.ssl-images-amazon.com/images/I/41MQFy3TpCL._SY355_.jpg)
+![](http://grathio.com/assets_c/2010/05/secret_knock_gumball_machine_diagram-thumb-691x486-407.jpg)
 
 # Ball System (High Priority) [80% Complete]
 
