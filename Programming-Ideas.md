@@ -10,7 +10,7 @@
 
 * Sensor Load
 
-# Shoot (Low Priority) [10% Complete]
+# Shoot (Low Priority) [60% Complete]
 
 * 1 Motor Shoot
 * 1 servo (rotation feeder)
