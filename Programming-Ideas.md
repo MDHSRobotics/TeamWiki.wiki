@@ -14,6 +14,9 @@
 
 * 1 Motor Shoot
 * 1 servo (rotation feeder)
+* turn shooter motor
+* lower guard servo
+* turn agitator motor
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41MQFy3TpCL._SY355_.jpg)
 
