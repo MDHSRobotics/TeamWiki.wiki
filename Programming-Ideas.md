@@ -35,6 +35,8 @@
 * Trap Door
 
 Like the one from Jabba's Palace
+![](https://i.imgur.com/RdRjSE6.gif)
+
 
 # Rope (Mid Priority) [40% Complete]
 * Drive Motors VS Lift Motors
