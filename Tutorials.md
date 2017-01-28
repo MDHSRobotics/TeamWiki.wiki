@@ -17,6 +17,7 @@
 * [Updating gmake on Ubuntu](Updating gmake on Ubuntu)
 * [Installing POCO library on Ubuntu](Installing POCO library on Ubuntu)
 * [Installing GStreamer on Ubuntu](Installing GStreamer on Ubuntu)
+* [GStreamer command examples]()
 
 ###Candidate Tutorials
 
