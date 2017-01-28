@@ -6,3 +6,7 @@
 * Sample command to record test video to a file
 
     gst-launch-1.0 -e -v videotestsrc ! videoconvert ! x264enc ! mp4mux ! filesink location="test.mp4"
+
+* Sample command to :
+
+    gst-launch-1.0 v4l2src ! autovideosink
