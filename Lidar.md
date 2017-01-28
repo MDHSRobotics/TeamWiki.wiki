@@ -1,8 +1,8 @@
 [Home](Home) / [References](References)
 
-#Lidar
+#LIDAR (Light Imaging, Detection, And Ranging)
 
-Lidar is a type of sensor that can be used to scan the area around a robot.  It performs a 360 degree scan and captures the distance of objects around a robot.  
+LIDAR is a type of sensor that can be used to scan the area around a robot.  It performs a 360 degree scan and captures the distance of objects around a robot.  
 
 ![](https://upload.wikimedia.org/wikipedia/commons/c/c0/LIDAR-scanned-SICK-LMS-animation.gif)
 
