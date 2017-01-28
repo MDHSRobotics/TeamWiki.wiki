@@ -39,7 +39,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [STEAMWORKS 2017 Game Preview](STEAMWORKS 2017 Game Preview)
 * [Video Streaming](Video Streaming)
 * [UDP Exploration](UDP Exploration)
-* [Lidar](Lidar)
+* [LIDAR](Lidar)
 
 ###Programming Ideologies
 * [Understanding MechanumDrive](Understanding MechanumDrive)
