@@ -9,7 +9,7 @@
 
 ###_Season Checklist_
 ###[Repositories](https://github.com/MDHSRobotics)
-###[References](References) _<-- Students_
+###[References](References)
 ###[Tools](Tools)
 ###[Tutorials](Tutorials)
 ###_Design Workbooks_
