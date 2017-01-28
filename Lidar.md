@@ -8,4 +8,4 @@ Lidar is a type of sensor that can be used to scan the area around a robot.  It 
 
 ###Useful Links
 * [RPLidar A1 from SlamTec](http://www.slamtec.com/en/lidar/a1)
-* [sample driver implementation](https://github.com/robopeak/rplidar_ros/blob/master/src/node.cpp)
+* [Sample Driver Implementation](https://github.com/robopeak/rplidar_ros/blob/master/src/node.cpp)
