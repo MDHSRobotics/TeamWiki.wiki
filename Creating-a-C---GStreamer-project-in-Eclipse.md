@@ -20,7 +20,7 @@ The command `pkg-config --cflags gstreamer-1.0` gives you the required dependenc
    * /usr/include/glib-2.0
    * /usr/lib/x86_64-linux-gnu/glib-2.0/include
 
-#### Add `pthread` as another optimization flag in the __Optimization__ section of your C++ compiler build settings
+#### Add `-pthread` as another optimization flag in the __Optimization__ section of your C++ compiler build settings
 
 ##3.  Add links to required libraries in your project's c++ build settings
 
