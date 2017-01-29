@@ -29,9 +29,8 @@ The command `pkg-config --libs gstreamer-1.0` gives you the required dependencie
 -lgstreamer-1.0 -lgobject-2.0 -lglib-2.0 
 ```
 
-#### Add the following include folders in the __Includes__ section of your C++ compiler build settings
+#### Add the following libraries in the __Libraries__ section of your C++ linker build settings
    * gstreamer-1.0
    * gobject-2.0
    * glib-2.0
 
-#### Add `pthread` as another optimization flag in the __Optimization__ section of your C++ compiler build settings
