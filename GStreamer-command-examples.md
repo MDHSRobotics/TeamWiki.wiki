@@ -7,6 +7,10 @@
 
     gst-launch-1.0 -e -v videotestsrc ! videoconvert ! x264enc ! mp4mux ! filesink location="test.mp4"
 
-* Sample command to :
+* Sample command to display a video from the default camera to the video player:
 
     gst-launch-1.0 v4l2src ! autovideosink
+
+* Sample command to record video from a specified camera to a specified file video 
+* Sample command to play a specified file to the video player
+
