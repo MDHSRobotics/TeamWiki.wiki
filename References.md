@@ -9,7 +9,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Gears and Gear Ratio](Gears and Gear Ratio) (Nolan Clapp)
 * [Torque vs. Speed Tradeoffs](Torque vs. Speed Tradeoffs) (Ralph Gastelum)
 * [Pros and Cons of each wheel type](Pros-Cons-of-each-wheel-type) (Pearl)
-* [Pros/Cons of different drive systems (tank, mecanum, independent, etc.)](Pros/Cons of different drive systems (tank, mecanum, independent, etc.)) (Amy Viers)
+* [Pros/Cons of different drive systems (tank, mecanum, independent, etc.)](Pros-Cons-of-Different-Drive-configurations) (Amy Viers)
 * [Gyro Sensors](Gyro Sensors) (Stacy Phan)
 * [Limit Switch Sensors](Limit Switch Sensors) (Josh Mock)
 * [Rotary Encoders](Rotary Encoders) (Kevin Viers)
