@@ -8,7 +8,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [PID Control Loop](PID Control Loop)
 * [Gears and Gear Ratio](Gears and Gear Ratio) (Nolan Clapp)
 * [Torque vs. Speed Tradeoffs](Torque vs. Speed Tradeoffs) (Ralph Gastelum)
-* [Pros/Cons of different wheels (Inflated, hard, mechanum, & more)](Pros/Cons of different wheels (Inflated, hard, mechanum, & more)) (Pearl)
+* [Pros/Cons of different wheels (Inflated, hard, mechanum, & more)](Pros/Cons of different wheel types)) (Pearl)
 * [Pros/Cons of different drive systems (tank, mecanum, independent, etc.)](Pros/Cons of different drive systems (tank, mecanum, independent, etc.)) (Amy Viers)
 * [Gyro Sensors](Gyro Sensors) (Stacy Phan)
 * [Limit Switch Sensors](Limit Switch Sensors) (Josh Mock)
