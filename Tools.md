@@ -40,3 +40,11 @@
 ####JSON
 * [jsonlint](http://jsonlint.com/) - a JSON validator
 
+####Streaming
+
+* [VLC Media Player] (https://www.videolan.org/vlc/index.html) - cross-platform, open-source video/audio player, streamer, recorder, more
+
+* [Gstreamer] (https://gstreamer.freedesktop.org/) - cross-platform video streamer
+
+* [Gstreamer cheat sheet] (http://wiki.oz9aec.net/index.php/Gstreamer_cheat_sheet) - useful commands and hints about using gstreamer
+
