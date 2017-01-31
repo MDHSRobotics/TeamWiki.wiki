@@ -46,7 +46,7 @@
 
 * [Gstreamer] (https://gstreamer.freedesktop.org/) - cross-platform video streamer
 
-* [Gstreamer install instructions for ubuntu] (http://askubuntu.com/questions/380346/how-to-install-gstreamer-1-0-in-ubuntu-12-04) - how to install Gstreamer on ubuntu and ubuntu variants such as LinuxMint
+* [Gstreamer install instructions for ubuntu] (https://askubuntu.com/questions/723723/is-it-possible-to-install-gstreamer-gstreamer-core-and-plugins-1-6-3-stable-rele) - how to install Gstreamer on ubuntu and ubuntu variants such as LinuxMint
 
 * [Gstreamer cheat sheet] (http://wiki.oz9aec.net/index.php/Gstreamer_cheat_sheet) - useful commands and hints about using gstreamer
 
