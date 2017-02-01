@@ -50,3 +50,5 @@
 
 * [Gstreamer cheat sheet] (http://wiki.oz9aec.net/index.php/Gstreamer_cheat_sheet) - useful commands and hints about using gstreamer
 
+* [Gstreamer pipelines page from TI] (http://processors.wiki.ti.com/index.php/Example_GStreamer_Pipelines) - Texas Instruments page on gstreamer, pipelines
+
