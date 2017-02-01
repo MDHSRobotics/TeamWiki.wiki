@@ -5,6 +5,12 @@
 
    _Organization Structure_
 
+## Schedule:
+
+Tuesdays and Thursdays- 3:00-8:00
+
+Saturdays- 9:00-5:00
+
 ##Information
 
 ###_Season Checklist_
