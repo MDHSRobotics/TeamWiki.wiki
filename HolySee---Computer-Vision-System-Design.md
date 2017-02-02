@@ -26,6 +26,8 @@ Core to the image processing solution is a high performance streaming pipeline a
 
 The CV pipeline is a configurable pipeline that enables multiple devices to be connected into the system. Currently cameras and LIDAR devices are supported. Each device can be configured into the pipeline with a few options:
 
+![camera segment](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Video_CV_Segment.png)
+
    * __Cameras__ can be configured to have a raw video feed available for the operator to view
    * __Cameras__ can be configured to have an augmented reality view
    * __Cameras__ can be configured to have a custom appsink which can enable the computer vision system to interact directly with the robot
