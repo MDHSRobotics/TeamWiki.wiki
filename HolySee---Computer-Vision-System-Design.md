@@ -43,3 +43,6 @@ note: highlighed components denotes custom components which are differentiated f
 In the following example, a lidar and a camera are both connected in the system.  Each device is configured with each of the above features enabled.
 
 ![CV Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV_Pipeline.png)
+
+
+#### see [CV Development](CV Development) for details regarding developing required custom components.
