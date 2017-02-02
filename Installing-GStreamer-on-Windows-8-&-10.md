@@ -13,6 +13,14 @@ https://gstreamer.freedesktop.org/data/pkg/windows/
 From here you will choose the latest version package. DON'T download the developer (devel) package. What worked for me on Windows: gstreamer-1.0-x86_64-1.11.1.msi (2017-01-17).
 
 
+
+
+
+
+
+
+
+
 Start installing gstreamer, find file in computer
 
 
