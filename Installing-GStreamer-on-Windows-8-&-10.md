@@ -20,7 +20,7 @@ Follow these command prompt lines:
 
 1. cd C :\gstreamer\1.0\x86_64\bin
 
-may vary depending what package you downloaded / which directory you placed it in
+-may vary depending what package you downloaded / which directory you placed it in
 
 2. dir
 
