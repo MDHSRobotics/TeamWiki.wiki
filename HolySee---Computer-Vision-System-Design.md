@@ -22,8 +22,18 @@ HolySee is Team4141's computer vision system.  It is designe to run on a separat
    
 
 ###Streaming Pipeline Architecture
-Core to the image processing solution is a high performance streaming pipeline and image processing functions.  __Gstreamer__ was selected for the streaming pipeline library because it provided a large collection of ready made high performance components that could be reused.  as a set of libraries because they are high performance and have been widely adopted.  __OpenCV__ was selected for the image processing because they provided a variety of tools that facilitate image processing development and leverage GPU acceleration.  In addition, GRIP, a tool provided by FRC to faclitate image processing filter design and tuning, generates OpenCV code to implement designed filters.
+Core to the image processing solution is a high performance streaming pipeline and image processing functions.  __Gstreamer__ was selected for the streaming pipeline library because it provided a large collection of ready made high performance components that could be reused.  as a set of libraries because they are high performance and have been widely adopted.  __OpenCV__ was selected for the image processing because they provided a variety of tools that facilitate image processing development and leverage GPU acceleration.  In addition, GRIP, a tool provided by FRC to faclitate image processing filter design and tuning, generates OpenCV code to implement designed filters.  In order to manage the bandwidth consumption, only 1 video feed at a time is selected to be streamed to the operator console.
 
-The CV pipeline is a configurable pipeline that enables multiple devices to be connected into the system. Currently cameras and LIDAR devices are supported.  
+The CV pipeline is a configurable pipeline that enables multiple devices to be connected into the system. Currently cameras and LIDAR devices are supported. Each device can be configured into the pipeline with a few options:
+
+   * __Cameras__ can be configured to have a raw video feed available for the operator to view
+   * __Cameras__ can be configured to have an augmented reality view
+   * __Cameras__ can be configured to have a custom appsink which can enable the computer vision system to interact directly with the robot
+
+   * __Lidars__ can be configured to have an augmented reality view
+   * __Lidars__ can be configured to have a custom appsink which can enable the computer vision system to interact directly with the robot
+   * __Lidars__ can be configured to save the data to file
+
+In the following example, a lidar and a camera are both connected in the system.  Each device is configured with each of the above features enabled.
 
 ![CV Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV_Pipeline.png)
