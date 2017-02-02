@@ -22,4 +22,4 @@ The following pipeline can be used to develop CV AppSinks in isolation from the 
 ###Lidar Development
 The following pipeline can be used to develop the Lidar AppSrc in isolation from the more complex pipeline.  This pipeline uses a live video player, facilitating rapid develop and test iterations.
 
-![Lidar Dev Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Lidar_CV_Segment.png)
+![Lidar Dev Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Lidar%20Appsource%20Dev%20Pipeline.png)
