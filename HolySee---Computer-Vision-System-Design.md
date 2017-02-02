@@ -2,7 +2,7 @@
 
 #HolySee -  Computer Vision System Design
 
-HolySee is Team4141's computer vision system.  It is designe to run on a separate co-processor, such as the Tegra TX1.  
+HolySee is Team4141's computer vision system.  It is designe to run on a separate co-processor, such as the Tegra TX1. It is composed of 3 parts, MSee (the agent that runs on the co-processer, CSee (image processing and video streaming native components), and iSee (UI). 
 
 ####Block Architecture
 ![HolySee Block Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Block%20Arch.png)
