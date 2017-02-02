@@ -2,7 +2,7 @@
 
 #Installing GStreamer on Windows 8 & 10
 
-##GStreamer is a library for constructing graphs of media-handling components. The applications it supports range from simple Ogg/Vorbis playback, audio/video streaming to complex audio (mixing) and video (non-linear editing) processing.
+###GStreamer is a library for constructing graphs of media-handling components. The applications it supports range from simple Ogg/Vorbis playback, audio/video streaming to complex audio (mixing) and video (non-linear editing) processing.
 
 To start the installation process, access this link:
 https://gstreamer.freedesktop.org/data/pkg/windows/
@@ -13,6 +13,6 @@ Start installing gstreamer, find file in computer
 
 Follow these command prompt lines:
 1. cd C :\gstreamer\1.0\x86_64\bin
-- may vary depending what package you downloaded / which directory you placed it in
+may vary depending what package you downloaded / which directory you placed it in
 2. dir
-2. gst- launch-1.0.exe videotestsrc ! autovideosink
+3. gst- launch-1.0.exe videotestsrc ! autovideosink
