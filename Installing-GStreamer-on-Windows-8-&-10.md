@@ -14,7 +14,7 @@ From here you will choose the latest version package. DON'T download the develop
 
 
 Start installing gstreamer, find file in computer
-
+                                                                                               
 
 Follow these command prompt lines:
 
