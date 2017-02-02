@@ -6,6 +6,7 @@ HolySee is Team4141's computer vision system.  It is designe to run on a separat
 
 ####Block Architecture
 ![HolySee Block Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Block%20Arch.png)
+
 1. __MSee__ a Java application which is the orchestrator of the vision system.  
    * MSee manages system configuration
    * MSee discovers connected input devices (cameras and lidar)
