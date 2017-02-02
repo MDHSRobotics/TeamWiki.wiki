@@ -32,6 +32,8 @@ The CV pipeline is a configurable pipeline that enables multiple devices to be c
    * __Cameras__ can be configured to have an augmented reality view
    * __Cameras__ can be configured to have a custom appsink which can enable the computer vision system to interact directly with the robot
 
+![lidar segment](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Lidar_CV_Segment.png)
+
    * __Lidars__ can be configured to have an augmented reality view
    * __Lidars__ can be configured to have a custom appsink which can enable the computer vision system to interact directly with the robot
    * __Lidars__ can be configured to save the data to file
