@@ -23,3 +23,5 @@ HolySee is Team4141's computer vision system.  It is designe to run on a separat
 
 ###Streaming Pipeline Architecture
 Core to the image processing solution is a high performance streaming pipeline and image processing functions.  __Gstreamer__ was selected for the streaming pipeline library because it provided a large collection of ready made high performance components that could be reused.  as a set of libraries because they are high performance and have been widely adopted.  __OpenCV__ was selected for the image processing because they provided a variety of tools that facilitate image processing development and leverage GPU acceleration.  In addition, GRIP, a tool provided by FRC to faclitate image processing filter design and tuning, generates OpenCV code to implement designed filters.
+
+[CV Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV_Pipeline.png)
