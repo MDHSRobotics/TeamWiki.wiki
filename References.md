@@ -40,6 +40,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Video Streaming](Video Streaming)
 * [UDP Exploration](UDP Exploration)
 * [LIDAR](Lidar)
+* [HolySee - Computer Vision System Design](HolySee - Computer Vision System Design)
 
 ###Programming Ideologies
 * [Understanding MechanumDrive](Understanding MechanumDrive)
