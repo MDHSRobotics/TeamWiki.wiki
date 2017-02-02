@@ -17,6 +17,7 @@
 * [Updating gmake on Ubuntu](Updating gmake on Ubuntu)
 * [Installing POCO library on Ubuntu](Installing POCO library on Ubuntu)
 * [Installing GStreamer on Ubuntu](Installing GStreamer on Ubuntu)
+* [Installing GStreamer on Windows 8 & 10](Installing GStreamer on Windows 8 & 10)
 * [Creating a C++ GStreamer project in Eclipse](Creating a C++ GStreamer project in Eclipse)
 * [GStreamer command examples](GStreamer command examples)
 
