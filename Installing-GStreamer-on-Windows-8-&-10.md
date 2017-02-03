@@ -1,6 +1,6 @@
 [Home](Home) / [Tutorials](Tutorials)
 
-#Installing GStreamer on Windows 8 & 10
+##Installing GStreamer on Windows 8 & 10
 
 ####GStreamer is a library for constructing graphs of media-handling components. The applications it supports range from simple Ogg/Vorbis playback, audio/video streaming to complex audio (mixing) and video (non-linear editing) processing.
 
