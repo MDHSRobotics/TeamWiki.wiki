@@ -12,5 +12,6 @@
     gst-launch-1.0 v4l2src ! autovideosink
 
 * Sample command to record video from a specified camera to a specified file video 
+TBC
 * Sample command to play a specified file to the video player
-
+TBC
