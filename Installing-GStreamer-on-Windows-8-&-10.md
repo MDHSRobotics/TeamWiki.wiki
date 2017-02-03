@@ -24,4 +24,4 @@ Follow these command prompt lines:
 
 * dir
 
-* gst- launch-1.0.exe videotestsrc ! autovideosink
+* gst-launch-1.0.exe videotestsrc ! autovideosink
