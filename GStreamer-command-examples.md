@@ -24,3 +24,5 @@ TBC
 * Sample command to play a specified file to the video player
 
 TBC
+
+#####revisions from Gstreamer-.10 to Gstreamer-1.0
