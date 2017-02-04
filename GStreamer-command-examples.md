@@ -11,7 +11,7 @@
 
     gst-launch-1.0 v4l2src ! autovideosink
 
-or
+    or
 
     gst-launch-1.0 autovideosrc ! autovideosink
 
