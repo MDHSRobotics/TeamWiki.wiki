@@ -25,4 +25,4 @@ TBC
 
 TBC
 
-#####revisions from Gstreamer-.10 to Gstreamer-1.0
+#####revisions from Gstreamer-.10 to Gstreamer-1.0: https://gstreamer.freedesktop.org/documentation/application-development/appendix/porting-1.0.html
