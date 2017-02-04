@@ -7,6 +7,8 @@
 
     gst-launch-1.0 -e -v videotestsrc ! videoconvert ! x264enc ! mp4mux ! filesink location="test.mp4"
 
+    install "complete" package 
+
 * Sample command to display a video from the default camera to the video player:
 
     gst-launch-1.0 v4l2src ! autovideosink
