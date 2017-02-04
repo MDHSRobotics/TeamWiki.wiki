@@ -10,6 +10,8 @@
 * Sample command to display a video from the default camera to the video player:
 
     gst-launch-1.0 v4l2src ! autovideosink
+    gst-launch-1.0 autovideosrc ! autovideosink
+
 
 * Sample command to record video from a specified camera to a specified file video 
 
