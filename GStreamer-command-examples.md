@@ -7,7 +7,7 @@
 
     gst-launch-1.0 -e -v videotestsrc ! videoconvert ! x264enc ! mp4mux ! filesink location="test.mp4"
 
-    install "complete" package 
+    install "complete" package to have x264enc in lib
 
 * Sample command to display a video from the default camera to the video player:
 
