@@ -9,6 +9,10 @@
 
     install "complete" package to have x264enc in lib
 
+    ####Updated: 
+
+       gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
+
 * Sample command to display a video from the default camera to the video player:
 
     gst-launch-1.0 v4l2src ! autovideosink
