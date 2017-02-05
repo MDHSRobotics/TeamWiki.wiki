@@ -54,4 +54,4 @@
 
 * [Videostreaming with Gstreamer] (http://www.z25.org/static/_rd_/videostreaming_intro_plab/) - good page on the basics of gstreamer
 
-* [Gstreamer data dump] () - Where all of Kevin's Gstreamer troubleshooting stuff will go
+* [Gstreamer data dump] (https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer-stuff) - Where all of Kevin's Gstreamer troubleshooting stuff will go
