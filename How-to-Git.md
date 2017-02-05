@@ -25,7 +25,8 @@ After navigating to the local directory of the repository, the typical sequence 
    `git -c user.name="CAMPSMITH" -c user.email="msmith92663@gmail.com" commit -m "adding images"`
 +   pushing changed to the remote repository `git push`
 
-+   "when you don't want to commit changes but want to fetch and pull code"  (git reset --hard origin/master)
++   "when you don't want to commit changes but want to fetch and pull" code  
+    `git reset --hard origin/master`
 
 +   [Signing up for a GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 +   [Get a Git client](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
