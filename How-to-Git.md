@@ -38,3 +38,4 @@ After navigating to the local directory of the repository, the typical sequence 
 +   [How to clone an existing GitHub project](https://help.github.com/articles/cloning-a-repository/)
 +   [How to add a local project to GitHub](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
 +   [Extensive GIT tutorial](https://www.learnenough.com/git-tutorial)
++   [If you are having a bad day] (https://youtu.be/dQw4w9WgXcQ)
