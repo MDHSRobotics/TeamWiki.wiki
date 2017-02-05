@@ -53,3 +53,5 @@
 * [Gstreamer pipelines page from TI] (http://processors.wiki.ti.com/index.php/Example_GStreamer_Pipelines) - Texas Instruments page on gstreamer, pipelines
 
 * [Videostreaming with Gstreamer] (http://www.z25.org/static/_rd_/videostreaming_intro_plab/) - good page on the basics of gstreamer
+
+* [Gstreamer data dump] () - Where all of Kevin's Gstreamer troubleshooting stuff will go
