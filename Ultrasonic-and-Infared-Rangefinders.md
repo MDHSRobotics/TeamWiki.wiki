@@ -15,6 +15,9 @@ Distance= (travel time/2) * 340m/s
 
 
 
+
+
+
 ##Infared Sensors
 Infared sensors function by shooting a beam of infared light, which is reflected back into the sensor. When the light returns, it hits the sensor at angle angle that depends on the distance of the object. 
 ![](http://www.electronicshub.org/wp-content/uploads/2015/01/4.-Working-principle-of-IR-sensor.jpg)
