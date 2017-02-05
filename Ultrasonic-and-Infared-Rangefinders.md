@@ -11,10 +11,7 @@ This is represented by a formula:
 
 Distance= (travel time/2) * 340m/s
 
-340 m/s is the speed of sound.
-
-
-
+340 m/s is the speed of sound.  
 
 
 
