@@ -57,4 +57,4 @@ Input- `gst-launch-1.0 -vv -e v4l2src device=/dev/video0  \
 ! rtph264pay config-interval=10 pt=96 \
 ! udpsink host=127.0.0.1 port=5004`
 
-This got the camera to turn on, however I was still unable to open it in VLC using any of the previous network addresses (rtp://@127.0.0.1 , rtp://127.0.0.1 , rtp://@127.0.0.1:5004 , rtp://@5004 , udp://@:5004 ). All gave the same SDP Required... error from above.
+This got the camera to turn on, however I was still unable to open it in VLC using any of the previous network addresses (rtp://@127.0.0.1 , rtp://127.0.0.1 , rtp://@127.0.0.1:5004 , rtp://@5004 , udp://@:5004 , udp://@0.0.0.0:5004). All gave the same SDP Required... error from above.
