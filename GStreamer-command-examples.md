@@ -9,9 +9,8 @@
     gst-launch-1.0 v4l2src ! autovideosink 
     ####(v4l2src = linux)
 
-    or
-
     gst-launch-1.0 autovideosrc ! autovideosink
+    #### Windows
 
 ####Example gstreamer commands:
 * Sample command to record test video to a file
