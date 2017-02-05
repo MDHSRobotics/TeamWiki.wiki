@@ -43,4 +43,6 @@ Want some audio alongside the recording? try:
 
 * gst-launch-1.0 autovideosrc ! autovideosink autoaudiosrc ! autoaudiosink
 
-You are now ready to start saving recordings to your computer.
+You are now ready to start saving recordings to your computer!
+
+* [GStreamer command examples](GStreamer command examples)
