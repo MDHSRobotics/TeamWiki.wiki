@@ -24,6 +24,8 @@
 
     #####(Replace "autovideosrc" with "videotestsrc" to record a test video.)
 
+       You should find your recorded video in your bin
+
        
 
 * Sample command to record video from a specified camera to a specified file video 
