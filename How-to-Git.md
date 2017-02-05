@@ -10,6 +10,8 @@ After navigating to the local directory of the repository, the typical sequence 
 +   get latest from the remote reposiory `git fetch`
 +   check out the local repository `git checkout`
 +   do some work, e.g. add, edit or remove files as needed
+
++   HOW TO GIT PUSH
 +   add changes to local repository `git add .`
 +   commit changes 
    
@@ -24,8 +26,8 @@ After navigating to the local directory of the repository, the typical sequence 
    
    `git -c user.name="CAMPSMITH" -c user.email="msmith92663@gmail.com" commit -m "adding images"`
 +   pushing changed to the remote repository
-    `git add .`
     `git push`
+
 
 +   "when you don't want to commit changes but want to fetch and pull" code  
     `git reset --hard origin/master`
