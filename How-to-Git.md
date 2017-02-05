@@ -23,7 +23,9 @@ After navigating to the local directory of the repository, the typical sequence 
      +   example: 
    
    `git -c user.name="CAMPSMITH" -c user.email="msmith92663@gmail.com" commit -m "adding images"`
-+   pushing changed to the remote repository `git push`
++   pushing changed to the remote repository
+    `git add .`
+    `git push`
 
 +   "when you don't want to commit changes but want to fetch and pull" code  
     `git reset --hard origin/master`
