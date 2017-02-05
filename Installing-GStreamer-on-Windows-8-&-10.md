@@ -23,12 +23,22 @@ Follow these command prompt lines carefully:
 
 * cd C :\gstreamer\1.0\x86_64\bin
 
-#####(may vary depending what package you downloaded / which directory you placed it in)
+    #####(may vary depending what package you downloaded / which directory you placed it in)
 
 * dir
 
-##### search for "gst-launch-1.0.exe" file
+    ##### search for "gst-launch-1.0.exe" file
 
-Now you are ready to do a test run;
+Now you are ready to do a test run:
 
 * gst-launch-1.0.exe videotestsrc ! autovideosink
+
+Ready to record with a camera? type the following command:
+
+* gst-launch-1.0 autovideosrc ! autovideosink
+
+Want some audio alongside the recording? try:
+
+* gst-launch-1.0 autovideosrc ! autovideosink autoaudiosrc ! autoaudiosink
+
+You are now ready to start saving recordings to your computer.
