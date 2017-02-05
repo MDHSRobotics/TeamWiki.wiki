@@ -21,7 +21,7 @@
 
        gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
 
-        install "COMPLETE" package to have x264enc in lib
+       install "COMPLETE" package to have x264enc in lib
 
 * Sample command to record video from a specified camera to a specified file video 
 
