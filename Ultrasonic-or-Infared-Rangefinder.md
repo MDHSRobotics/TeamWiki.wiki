@@ -1,5 +1,6 @@
 # Sensor Types
 
+
 ##Ultrasonic Sensors
 
 Ultrasonic sensors work by emitting a pulse of sound, normally at 40 kHz, 
