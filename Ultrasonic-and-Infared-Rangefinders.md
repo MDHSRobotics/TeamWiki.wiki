@@ -11,11 +11,7 @@ This is represented by a formula:
 
 Distance= (travel time/2) * 340m/s
 
-340 m/s is the speed of sound.  
-  
-  
-
-
+340 m/s is the speed of sound.
 
 ##Infared Sensors
 Infared sensors function by shooting a beam of infared light, which is reflected back into the sensor. When the light returns, it hits the sensor at angle angle that depends on the distance of the object. 
