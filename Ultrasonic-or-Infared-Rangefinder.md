@@ -10,4 +10,6 @@ wave to return(called an "echo") can be used to measure the distance between the
 and what is in front of it. 
 This is represented by a formula: 
 
-Distance= (travel time/2) * speed of sound
+Distance= (travel time/2) * 340m/s
+
+340 m/s is the speed of sound.
