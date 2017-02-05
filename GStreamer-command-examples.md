@@ -2,25 +2,24 @@
 
 #GStreamer command examples
 
-####Example gstreamer commands:
-* Sample command to record test video to a file
-
-    gst-launch-1.0 -e -v videotestsrc ! videoconvert ! x264enc ! mp4mux ! filesink location="test.mp4"
-
-    install "complete" package to have x264enc in lib
-
-    ####Updated: 
-
-       gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
-
 * Sample command to display a video from the default camera to the video player:
 
-    gst-launch-1.0 v4l2src ! autovideosink
+    gst-launch-1.0 v4l2src ! autovideosink ####(v4l2src = linux)
 
     or
 
     gst-launch-1.0 autovideosrc ! autovideosink
 
+####Example gstreamer commands:
+* Sample command to record test video to a file
+
+    gst-launch-1.0 -e -v videotestsrc ! videoconvert ! x264enc ! mp4mux ! filesink location="test.mp4"
+
+    install "COMPLETE" package to have x264enc in lib
+
+    ####Updated: 
+
+       gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
 
 * Sample command to record video from a specified camera to a specified file video 
 
