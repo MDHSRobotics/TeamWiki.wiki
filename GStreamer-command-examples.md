@@ -15,7 +15,7 @@
 ####Commands to save recorded videos:
 * Sample command to record test video to a file
 
-       gst-launch-1.0 -e -v videotestsrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
+  gst-launch-1.0 -e -v videotestsrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
 
        You should find your recorded video in your bin. Keep in mind that this does not record audio.
 
