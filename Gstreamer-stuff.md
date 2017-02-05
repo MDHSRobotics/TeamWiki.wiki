@@ -31,4 +31,16 @@ So then I tried to receive it on VLC (network stream rtp://@127.0.0.1) but it di
 `SDP required:
 A description in SDP format is required to receive the RTP stream. Note that rtp:// URIs cannot work with dynamic RTP payload format (96).`
 
+---
+
+Input- `gst-launch-1.0 -vv -e v4l2src device=/dev/video0  \
+! videoscale \
+! "video/x-raw,width=352,height=288,framerate=10/1" \
+! queue  \
+! x264enc \
+! h264parse \
+! rtph264pay config-interval=10 pt=96 \
+! udpsink host=127.0.0.1 port=5004`
+
+This got the camera to turn on, however I was still unable to open it in VLC using any of the previous network addresses (rtp://@127.0.0.1 , rtp://127.0.0.1 , rtp://@127.0.0.1:5004 , rtp://@5004 )
 
