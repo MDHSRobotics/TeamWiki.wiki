@@ -8,5 +8,6 @@ and then measuring the amount of time that it takes to receive that same sound w
 The sound wave always travels at the same speed, so the time it takes for the sound 
 wave to return(called an "echo") can be used to measure the distance between the sensor 
 and what is in front of it. 
+This is represented by a formula: 
 
-This is represented by a formula: Distance= (travel time/2) * speed of sound
+Distance= (travel time/2) * speed of sound
