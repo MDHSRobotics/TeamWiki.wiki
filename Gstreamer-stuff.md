@@ -1,6 +1,21 @@
 ### All testing done on ubuntu-based machine running linuxmint 18.1 Cinnamon 3.2.6
 
 
+-----
+All of the stack overflow pages I have visited when working on this-
+
+* https://stackoverflow.com/questions/34088035/gstreamer-webcam-stream-from-raspberry-to-vlc-pc
+* https://stackoverflow.com/questions/13154983/gstreamer-rtp-stream-to-vlc
+* https://stackoverflow.com/questions/31111327/stream-webcam-video-with-gstreamer-1-0-over-udp-to-vlc-player
+* https://stackoverflow.com/questions/37511395/using-gstreamer-to-stream-from-webcam-over-udp
+* https://stackoverflow.com/questions/7669240/webcam-streaming-using-gstreamer-over-udp
+* https://stackoverflow.com/questions/27969541/stream-webcam-video-with-gstreamer-1-0-over-udp-to-pc
+* https://stackoverflow.com/questions/10464658/how-can-i-encode-a-video-to-h264
+* https://stackoverflow.com/questions/23399419/gstreamer-ffdec-h264-missing
+* https://stackoverflow.com/questions/17359579/gstreamer-x264enc-not-found
+
+-----
+
 Input- `gst-launch-1.0 -vv -e autovideosrc ! "video/x-raw,width=352,height=288,framerate=25/1"\ ! queue ! x264enc speed-preset=1 ! h264parse ! mpegtsmux ! rtpmp2tpay ! udpsink host=127.0.0.1 port=5004`
 
 Output- `WARNING: erroneous pipeline: could not parse caps "video/x-raw,width=352,height=288,framerate=25/1\"`
