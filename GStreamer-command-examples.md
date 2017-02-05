@@ -17,12 +17,14 @@
 
        gst-launch-1.0 -e -v videotestsrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
 
-       (You should find your recorded video in your bin. Keep in mind that this does not record audio.)
+       (You should find your recorded video in your bin.)
 
 
 * Sample command to record video from a specified camera to a specified file video 
 
     gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
+
+    (You should find your recorded video in your bin. Keep in mind that this does not record audio.)
 
 * Sample command to play a specified file to the video player
 
