@@ -21,6 +21,8 @@ Start installing gstreamer, and find file(s) in computer. During installation, c
                                                                                                
 Follow these command prompt lines carefully:
 
+* cd\
+
 * cd C :\gstreamer\1.0\x86_64\bin
 
     #####(may vary depending what package you downloaded / which directory you placed it in)
