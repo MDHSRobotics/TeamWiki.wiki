@@ -26,9 +26,9 @@
 
 * Sample command to record video from a specified camera to a specified file video 
 
-TBC
+    TBC
 * Sample command to play a specified file to the video player
 
-TBC
+    TBC
 
 #####Revisions from Gstreamer-0.10 to Gstreamer-1.0: https://gstreamer.freedesktop.org/documentation/application-development/appendix/porting-1.0.html
