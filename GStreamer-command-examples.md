@@ -15,21 +15,15 @@
 ####Commands to save recorded videos:
 * Sample command to record test video to a file
 
-    gst-launch-1.0 -e -v videotestsrc ! videoconvert ! x264enc ! mp4mux ! filesink location="test.mp4"
-
-
-    ####Updated: 
-
-       gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
-
-    #####(Replace "autovideosrc" with "videotestsrc" to record a test video.)
+       gst-launch-1.0 -e -v videotestsrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
 
        You should find your recorded video in your bin. Keep in mind that this does not record audio.
 
 
 * Sample command to record video from a specified camera to a specified file video 
 
-    TBC
+    gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
+
 * Sample command to play a specified file to the video player
 
     TBC
