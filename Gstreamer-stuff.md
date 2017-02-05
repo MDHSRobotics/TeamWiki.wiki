@@ -35,7 +35,7 @@ A description in SDP format is required to receive the RTP stream. Note that rtp
 
 Input- `gst-launch-1.0 -vv -e v4l2src device=/dev/video0  \
 ! videoscale \
-! "video/x-raw,width=352,height=288,framerate=10/1" \
+! "video/x-raw,width=1280,height=720,framerate=10/1" \
 ! queue  \
 ! x264enc \
 ! h264parse \
