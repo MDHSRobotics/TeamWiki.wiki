@@ -6,7 +6,7 @@
 
 ![GIT Flow](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/GIT%20flow.png)
 
-##HOW TO GIT FETCH
+###HOW TO GIT FETCH
 After navigating to the local directory of the repository, the typical sequence of commands:
 +   get latest from the remote reposiory `git fetch`
 +   check out the local repository `git checkout`
@@ -14,7 +14,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   "when you don't want to commit changes but want to fetch and pull" code  
     `git reset --hard origin/master`
 
-##HOW TO GIT PUSH
+###HOW TO GIT PUSH
 +   add changes to local repository `git add .`
 +   commit changes 
    
