@@ -22,6 +22,8 @@
 
        gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
 
+    ####Replace "autovideosrc" with "videotestsrc" to record a test video.
+
        
 
 * Sample command to record video from a specified camera to a specified file video 
