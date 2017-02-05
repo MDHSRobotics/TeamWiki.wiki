@@ -11,7 +11,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   check out the local repository `git checkout`
 +   do some work, e.g. add, edit or remove files as needed
 
-+   HOW TO GIT PUSH
+##HOW TO GIT PUSH
 +   add changes to local repository `git add .`
 +   commit changes 
    
