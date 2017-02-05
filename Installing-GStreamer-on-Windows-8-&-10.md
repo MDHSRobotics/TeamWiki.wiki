@@ -17,15 +17,18 @@ From here you will choose the latest version package. Download the developer (de
              (2017-01-17)
 
 
-Start installing gstreamer, find file in computer
+Start installing gstreamer, and find file(s) in computer. During installation, choose the COMPLETE package among the three choices.
                                                                                                
-
-Follow these command prompt lines:
+Follow these command prompt lines carefully:
 
 * cd C :\gstreamer\1.0\x86_64\bin
 
 #####(may vary depending what package you downloaded / which directory you placed it in)
 
 * dir
+
+##### search for "gst-launch-1.0.exe" file
+
+Now you are ready to do a test run;
 
 * gst-launch-1.0.exe videotestsrc ! autovideosink
