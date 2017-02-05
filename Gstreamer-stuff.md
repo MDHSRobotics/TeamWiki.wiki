@@ -27,7 +27,7 @@ Output- `Setting pipeline to PAUSED ...`
 `Setting pipeline to PLAYING ...`
 `New clock: GstSystemClock`
 
-So then I tried to receive it on VLC but it didn't like it, giving me the error code 
+So then I tried to receive it on VLC (network stream rtp://@127.0.0.1) but it didn't like it, giving me the error code 
 `SDP required:
 A description in SDP format is required to receive the RTP stream. Note that rtp:// URIs cannot work with dynamic RTP payload format (96).`
 
