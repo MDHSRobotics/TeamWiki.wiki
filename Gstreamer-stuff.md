@@ -48,16 +48,17 @@ A description in SDP format is required to receive the RTP stream. Note that rtp
 
 ---
 
-Input- `gst-launch-1.0 -vv -e v4l2src device=/dev/video0  \
+~~Input- `gst-launch-1.0 -vv -e v4l2src device=/dev/video0  \
 ! videoscale \
 ! "video/x-raw,width=1280,height=720,framerate=10/1" \
 ! queue  \
 ! x264enc \
 ! h264parse \
 ! rtph264pay config-interval=10 pt=96 \
-! udpsink host=127.0.0.1 port=5004`
+! udpsink host=127.0.0.1 port=5004`~~
 
-This got the camera to turn on, however I was still unable to open it in VLC using any of the previous network addresses (rtp://@127.0.0.1 , rtp://127.0.0.1 , rtp://@127.0.0.1:5004 , rtp://@5004 , udp://@:5004 , udp://@0.0.0.0:5004). All gave the same SDP Required... error from above.
+I tested this again and got a syntax error so this command is a huge question
+~~This got the camera to turn on, however I was still unable to open it in VLC using any of the previous network addresses (rtp://@127.0.0.1 , rtp://127.0.0.1 , rtp://@127.0.0.1:5004 , rtp://@5004 , udp://@:5004 , udp://@0.0.0.0:5004). All gave the same SDP Required... error from above.~~
 
 
 ---
