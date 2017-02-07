@@ -8,6 +8,7 @@ HolySee is Team4141's framework for vision processing.  It is designed to run on
 ![HolySee Block Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Block%20Arch.png)
 
 The framework consists of 3 main components:
+
 1. __MSee__ - This module is the orchestrator of the system.  It is implemented in c++. This component is dependent on gstreamer.  This component
    * manages system configuration
    * discovers connected input devices (cameras and lidar)
