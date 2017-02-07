@@ -2,20 +2,20 @@
 
 #Understanding HolySee
 
-HolySee is Team4141's framework for vision processing.  It is designed to run on a separate co-processor, such as the Tegra TX1. , CSee (image processing and video streaming native components), and iSee (UI). 
+HolySee is Team4141's framework for vision processing.  It is designed to run on a separate co-processor, such as the Tegra TX1. 
 
 ##Block Architecture
 ![HolySee Block Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Block%20Arch.png)
 
 The framework consists of 3 main components:
-1. __MSee__ - This module is the orchestrator of the system.  It is implemented in Java in order to reuse the web sockets framework developed in MaterBot.  This component also manages DNSSD, camera discovery, and vision system configuration.
-   * MSee manages system configuration
-   * MSee discovers connected input devices (cameras and lidar)
-   * MSee discovers Roborio presence and established a communication channel with RoboRio (WebSockets)
-   * MSee encapsulates CSee, the native implementation of the vision processing and streaming pipeline
-   * MSee enables control over which channel is streamed to the operator console
+1. __MSee__ - This module is the orchestrator of the system.  It is implemented in c++. This component is dependent on gstreamer.  This component
+   * manages system configuration
+   * discovers connected input devices (cameras and lidar)
+   * discovers Roborio presence and establishes a communication channel with RoboRio via WebSockets
+   * Used CSee, the shared library of custom gstreamer plug-ins for computer vision and augmented reality
+   * enables control over which channel is streamed to the operator console 
 
-1. __CSee__ - This module is implemented in C++.  Using JNI, this module is embedded in MSee.  This module does complex image processing functions like object identification, object tracking, augmented reality and video streaming. It is dependent on the OpenCV and gstreamer libraries, powerful, high performance c++ libraries what are open source and highly utilized in the industry.
+1. __CSee__ - This module is a C++ shared library consisting of custom developed image processing gstreamer plugins for functions such as object identification, object tracking, augmented reality and computer vision. It is dependent on the OpenCV and gstreamer libraries, powerful, high performance c++ libraries what are open source and highly utilized in the industry.
 
 1. __ISee__ - This module provides the UI components on the driver console that enables the operator to select views from the vision system to observe.  Due to bandwidth constraints, the system will stream only 1 view at a time.  
    * ISee enables the operator to select which channel is streamed from the robot to the console
