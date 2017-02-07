@@ -63,3 +63,7 @@ Uses 3-Bit Binary
 
 * http://www.tablesgenerator.com/markdown_tables#
 
+* https://youtu.be/cn83jR2mchw
+
+* https://youtu.be/RiDyHaKtiMQ
+
