@@ -67,3 +67,4 @@ Uses 3-Bit Binary
 
 * https://youtu.be/RiDyHaKtiMQ
 
+* https://www.posital.com/en/products/absolute-encoders/absolute-vs-incremental.php
