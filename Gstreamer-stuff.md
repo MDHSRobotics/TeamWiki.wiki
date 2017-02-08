@@ -67,3 +67,5 @@ I tested this again and got a syntax error so this command is a huge question
 Success? Sorta
 
 This input `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc speed-preset=1 ! h264parse ! mpegtsmux ! rtpmp2tpay ! udpsink host=127.0.0.1 port=5004` started up the camera and I was able to "view" it in VLC using this as the network `udp://@127.0.0.1:5004`. However the video I recieved looked like a corrupt video was playing.
+
+edit: replacing 'autovideosrc' with 'videotestsrc' got the preview to play however the bandwidth appeared to be way too low to stream even the corner where the snow thing is
