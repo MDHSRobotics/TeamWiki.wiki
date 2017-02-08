@@ -74,4 +74,9 @@ edit: replacing `autovideosrc` with `videotestsrc` got the preview to play howev
 ---
 
 success! 
-`gst-launch-1.0 -vv -e videotestsrc ! queue ! x264enc bitrate=5000 ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5004` resulted in a 5mb/s stream that was clear
+`gst-launch-1.0 -vv -e videotestsrc ! queue ! x264enc bitrate=5000 ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5004` resulted in a 5mb/s stream that was clear.
+
+Todo: 
+* Reduce delay
+
+* Do UDP multicast
