@@ -20,7 +20,7 @@
 * [Installing GStreamer on Windows 8 & 10](Installing GStreamer on Windows 8 & 10)
 * [Creating a C++ GStreamer project in Eclipse](Creating a C++ GStreamer project in Eclipse)
 * [GStreamer command examples](GStreamer command examples)
-* [Gstreamer install + UDP stream info] (Gstreamer Install and UDP stream instructions)
+* [Gstreamer install + UDP stream info] (https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer--Install-and-UDP-stream-instructions)
 
 ###Candidate Tutorials
 
