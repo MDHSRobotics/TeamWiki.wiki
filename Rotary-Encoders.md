@@ -60,10 +60,10 @@ Uses 3-Bit Binary
 ### References
 
 ####Read
-* https://en.wikipedia.org/wiki/Rotary_encoder
-* https://www.posital.com/en/products/absolute-encoders/absolute-vs-incremental.php
-* http://wpilib.screenstepslive.com/s/4485/m/13809/l/599717-encoders-measuring-rotation-of-a-wheel-or-other-shaft
-* http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm
+* [Wiki] (https://en.wikipedia.org/wiki/Rotary_encoder)
+* [Absolute vs. Incremental] (https://www.posital.com/en/products/absolute-encoders/absolute-vs-incremental.php)
+* [FRC Website: encoders] (http://wpilib.screenstepslive.com/s/4485/m/13809/l/599717-encoders-measuring-rotation-of-a-wheel-or-other-shaft)
+* [Andy Mark: US Digital E4T-360-250 Encoder] http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm
 
 ####Watch
 * https://youtu.be/cn83jR2mchw
