@@ -59,9 +59,13 @@ Uses 3-Bit Binary
 
 ### References
 
+####Read
 * https://en.wikipedia.org/wiki/Rotary_encoder
-* http://www.tablesgenerator.com/markdown_tables#
-* https://youtu.be/cn83jR2mchw
-* https://youtu.be/RiDyHaKtiMQ
 * https://www.posital.com/en/products/absolute-encoders/absolute-vs-incremental.php
 * http://wpilib.screenstepslive.com/s/4485/m/13809/l/599717-encoders-measuring-rotation-of-a-wheel-or-other-shaft
+* http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm
+
+####Watch
+* https://youtu.be/cn83jR2mchw
+* https://youtu.be/RiDyHaKtiMQ
+
