@@ -60,11 +60,8 @@ Uses 3-Bit Binary
 ### References
 
 * https://en.wikipedia.org/wiki/Rotary_encoder
-
 * http://www.tablesgenerator.com/markdown_tables#
-
 * https://youtu.be/cn83jR2mchw
-
 * https://youtu.be/RiDyHaKtiMQ
-
 * https://www.posital.com/en/products/absolute-encoders/absolute-vs-incremental.php
+* http://wpilib.screenstepslive.com/s/4485/m/13809/l/599717-encoders-measuring-rotation-of-a-wheel-or-other-shaft
