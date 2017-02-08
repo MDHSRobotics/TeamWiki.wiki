@@ -41,7 +41,7 @@ You should be able to get a video stream from the camera/test that you chose.\
 
 # Plans for the future:
 
-* Like I said, reduce the latency. If anyone has any ideas let me know, either in person or [email me]<viers.ke.e@gmail.com>
+* Like I said, reduce the latency. If anyone has any ideas let me know, either in person or email me <viers.ke.e@gmail.com>
 
 * Also, I need to make it a UDP multicast so we can choose between the cameras.
 
