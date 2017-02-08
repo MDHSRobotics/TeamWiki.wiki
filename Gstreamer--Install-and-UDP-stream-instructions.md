@@ -37,7 +37,7 @@ Enter this to manually select which camera will be used `gst-launch-1.0 -vv -e /
 
 3. For the url put `udp://@127.0.0.1:5004`
 
-You should be able to get a video stream from the camera/test that you chose.\
+You should be able to get a video stream from the camera/test that you chose.
 
 # Plans for the future:
 
