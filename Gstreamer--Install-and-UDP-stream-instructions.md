@@ -1,4 +1,4 @@
-# Ok guys here's a step by step (no pictures yet, I need to boot into Linux to do that and it's a pain. It'll happen eventually)
+# Ok guys here's a step by step (no pictures yet, I need to boot into Linux to do that and it's a pain. It'll happen eventually.)
 
 ## Step 1. Install gstreamer
 
