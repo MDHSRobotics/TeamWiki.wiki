@@ -39,7 +39,7 @@ Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 
 
 2. Right click in the playback area and click Open Media then select Open Network 
 
-3. For the url put `udp://@127.0.0.1:5004`
+3. For the url put `udp://@127.0.0.1:5004` **For local streaming.** We are still working on streaming from one computer to another.
 
 You should be able to get a video stream from the camera/test that you chose.
 
