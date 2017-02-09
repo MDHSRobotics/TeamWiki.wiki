@@ -1,4 +1,4 @@
-# Ok guys here's a step by step (no pictures yet, I need to boot into Linux to do that and it's a pain. It'll happen eventually.)
+# Ok guys here's a step by step (no pictures yet, I need to boot into Linux to do that and it's a pain. It'll happen eventually)
 
 ## Step 1. Install gstreamer
 
@@ -46,6 +46,8 @@ You should be able to get a video stream from the camera/test that you chose.
 # Plans for the future:
 
 * Like I said, reduce the latency. If anyone has any ideas let me know, either in person or email me <viers.ke.e@gmail.com>
+
+1. This was partially fixed. We got the latency down to ~2 seconds, with 1 second being built into VLC and we can't shorten it without making the stream unviewable. Work will be done to reduce latency even more.
 
 * Also, I need to make it a UDP multicast so we can choose between the cameras.
 
