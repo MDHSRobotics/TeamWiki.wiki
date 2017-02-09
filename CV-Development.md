@@ -13,6 +13,9 @@ It is often very desirable to develop components in isolation before they are in
 The following pipeline can be used to develop AR filters in isolation from the more complex pipeline.  This pipeline uses a recorded camera feed and live video player, facilitating rapid develop and test iterations.
 
 ![AR Dev Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/AR%20Dev%20Pipeline.png)
+```
+gst-launch-1.0 -e --gst-plugin-path=/projects/ARFilter/x64/Release autovideosrc ! video/x-raw ! videoconvert ! video/x-raw,format=BGRx ! arfilter filter=squareAR ! autovideosink
+```
 
 ###CV Development 
 The following pipeline can be used to develop CV AppSinks in isolation from the more complex pipeline.  This pipeline uses a recorded camera feed, facilitating rapid develop and test iterations.
