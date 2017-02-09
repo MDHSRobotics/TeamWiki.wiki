@@ -28,7 +28,7 @@ Enter this for testing the default camera `gst-launch-1.0 -vv -e autovideosrc ! 
 
 Enter this to manually select which camera will be used `gst-launch-1.0 -vv -e /dev/video0 ! queue ! x264enc bitrate=5000 ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5004` (replace the /dev/video0 with /dev/video1, /dev/video2 etc.)
 
-### Update 1: We lowered the latency to ~2 seconds (Thanks Chris)
+### Update 1: We lowered the latency to ~1.5 seconds
 
 Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 speed-preset=superfast ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5000`
 
@@ -39,7 +39,7 @@ Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 
 
 2. Right click in the playback area and click Open Media then select Open Network 
 
-3. For the url put `udp://@127.0.0.1:5004` **For local streaming.** We are still working on streaming from one computer to another.
+3. For the url put `udp://@127.0.0.1:5000` **For local streaming.** We are still working on streaming from one computer to another.
 
 You should be able to get a video stream from the camera/test that you chose.
 
