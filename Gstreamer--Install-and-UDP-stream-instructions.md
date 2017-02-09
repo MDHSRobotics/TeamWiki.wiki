@@ -47,12 +47,12 @@ You should be able to get a video stream from the camera/test that you chose.
 
 * Like I said, reduce the latency. If anyone has any ideas let me know, either in person or email me <viers.ke.e@gmail.com>
 
-### This was partially fixed. We got the latency down to ~2 seconds, with 1 second being built into VLC and we can't shorten it without making the stream unviewable. Work will be done to reduce latency even more.
+###### This was partially fixed. We got the latency down to ~2 seconds, with 1 second being built into VLC and we can't shorten it without making the stream unviewable. Work will be done to reduce latency even more.
 
 * Also, I need to make it a UDP multicast so we can choose between the cameras.
 
 * I also would like to reduce the bandwidth (if possible) by fine tuning the compression for the Jetson TX1. I'll probably throw some compression together for different devices if I have the time and desire.
 
-* If I have time I'd like to make it so the stream is saved locally, as it would be pretty cool.
+* If I have time I'd like to make it so the stream is saved locally, as it would be pretty cool. If not, I'll just record the video that is streamed in using OBS or similar
 
-* Lastly, I need to work on getting the command to run on boot so it can actually be used in a competition.
+* Lastly, I need to work on getting the command to run on boot so it can actually be used in a competition. This should be fairly easy
