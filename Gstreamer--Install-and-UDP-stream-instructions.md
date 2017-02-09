@@ -41,6 +41,8 @@ Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 
 
 3. For the url put `udp://@127.0.0.1:5000` **For local streaming.** We are still working on streaming from one computer to another.
 
+4. Cick on 'Show more options' and set the Caching to 250ms
+
 You should be able to get a video stream from the camera/test that you chose.
 
 # Plans for the future:
