@@ -26,8 +26,16 @@
 
     (You should find your recorded video in your bin. Keep in mind that this does not record audio.)
 
+
+####Commands to playback video or images from file
 * Sample command to play a specified file to the video player
 
     TBC
+
+* Sample command to play back a specified image to the video player.
+   ```
+gst-launch-1.0 filesrc location=IMG_7099.JPG ! jpegdec ! imagefreeze ! autovideosink
+   ```
+
 
 #####Revisions from Gstreamer-0.10 to Gstreamer-1.0: https://gstreamer.freedesktop.org/documentation/application-development/appendix/porting-1.0.html
