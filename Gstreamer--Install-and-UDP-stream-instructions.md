@@ -45,15 +45,9 @@ Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 
 
 You should be able to get a video stream from the camera/test that you chose.
 
-# Plans for the future:
+# Plans for the future: 
 
-* ~Like I said, reduce the latency. If anyone has any ideas let me know, either in person or email me <viers.ke.e@gmail.com>~
-
-###### ~This was partially fixed. We got the latency down to ~2 seconds, with 1 second being built into VLC and we can't shorten it without making the stream unviewable. Work will be done to reduce latency even more.~
-
-###### Ya boiii we got the latency down to about 3/5ths of a second 
-
-* Also, I need to make it a UDP multicast so we can choose between the cameras.
+* I need to make it a UDP multicast so we can choose between the cameras.
 
 * I also would like to reduce the bandwidth (if possible) by fine tuning the compression for the Jetson TX1. I'll probably throw some compression together for different devices if I have the time and desire.
 
