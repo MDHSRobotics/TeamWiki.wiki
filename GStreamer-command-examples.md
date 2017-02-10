@@ -9,9 +9,12 @@
    ```
 gst-launch-1.0 v4l2src ! autovideosink 
    ```
-    
-    gst-launch-1.0 autovideosrc ! autovideosink
-    #### (Windows)
+
+   * in Windows
+   ``` 
+gst-launch-1.0 autovideosrc ! autovideosink
+   ```
+
 
 ####Commands to save recorded videos:
 * Sample command to record test video to a file
