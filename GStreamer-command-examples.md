@@ -51,4 +51,11 @@ gst-launch-1.0 filesrc location=IMG_7099.JPG ! jpegdec ! imagefreeze ! autovideo
 gst-launch-1.0 autovideosrc ! videoconvert ! video/x-raw,format=GRAY8 ! videoconvert  ! autovideosink
    ```
 
+####Streaming mjpeg over udp multicast
+* Sample command to stream a mjpeg stream over UDP multicast.  IP address range designates this as a local multicast.
+   * in linux
+   ```
+v4l2src ! jpegenc ! mpegtsmux ! rtpmp2tpay ! udpsink host=239.255.41.41 port=5806
+   ```
+
 #####Revisions from Gstreamer-0.10 to Gstreamer-1.0: https://gstreamer.freedesktop.org/documentation/application-development/appendix/porting-1.0.html
