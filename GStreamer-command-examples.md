@@ -27,10 +27,11 @@ gst-launch-1.0 autovideosrc ! autovideosink
 
 
 * Sample command to record video from a specified camera to a specified file video 
-
+   * in both linux and Windows
+   ```
     gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
-
-    (You should find your recorded video in your bin. Keep in mind that this does not record audio.)
+   ```
+   (You should find your recorded video in your bin. Keep in mind that this does not record audio.)
 
 
 ####Commands to playback video or images from file
@@ -39,6 +40,7 @@ gst-launch-1.0 autovideosrc ! autovideosink
     TBC
 
 * Sample command to play back a specified image to the video player.
+   * in both linux and Windows
    ```
 gst-launch-1.0 filesrc location=IMG_7099.JPG ! jpegdec ! imagefreeze ! autovideosink
    ```
