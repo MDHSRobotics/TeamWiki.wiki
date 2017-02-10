@@ -5,10 +5,11 @@
 ####Start off:
 
 * Sample command to display a video from the default camera to the video player:
-
-    gst-launch-1.0 v4l2src ! autovideosink 
-    ####(v4l2src = Linux)
-
+   * in linux:
+   ```
+gst-launch-1.0 v4l2src ! autovideosink 
+   ```
+    
     gst-launch-1.0 autovideosrc ! autovideosink
     #### (Windows)
 
