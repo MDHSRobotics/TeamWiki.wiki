@@ -15,7 +15,6 @@ gst-launch-1.0 v4l2src ! autovideosink
 gst-launch-1.0 autovideosrc ! autovideosink
    ```
 
-
 ####Commands to save recorded videos:
 * Sample command to record test video to a file
    * in both linux and Windows
@@ -45,5 +44,11 @@ gst-launch-1.0 autovideosrc ! autovideosink
 gst-launch-1.0 filesrc location=IMG_7099.JPG ! jpegdec ! imagefreeze ! autovideosink
    ```
 
+####Manipulating video format 
+* Sample command to convert video format from color to black and white using a cap filter.
+   * in both linux and Windows
+   ```
+gst-launch-1.0 autovideosrc ! videoconvert ! video/x-raw,format=GRAY8 ! videoconvert  ! autovideosink
+   ```
 
 #####Revisions from Gstreamer-0.10 to Gstreamer-1.0: https://gstreamer.freedesktop.org/documentation/application-development/appendix/porting-1.0.html
