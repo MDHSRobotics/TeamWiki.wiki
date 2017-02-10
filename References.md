@@ -19,7 +19,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Pressure Sensors](Pressure Sensors)
 * [Robot Vision Systems](Robot Vision Systems)
 * [Pneumatic Actuators](Pneumatic Actuators) (Matt Sanchez)
-* [Talon SRX](https://github.com/MDHSRobotics/TeamWiki/wiki/Talon-SRX) (Daniel)
+* [Talon SRX](Talon-SRX) (Daniel)
 
 #Other Information
 
