@@ -12,7 +12,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Pros/Cons of different drive systems (tank, mecanum, independent, etc.)](Pros-Cons-of-Different-Drive-configurations) (Amy Viers)
 * [Gyro Sensors](Gyro Sensors) (Stacy Phan)
 * [Limit Switch Sensors](Limit Switch Sensors) (Josh Mock)
-* [Rotary Encoders](Rotary Encoders) (PHIIIIII)
+* [Rotary Encoders](Rotary Encoders) (Kevin)
 * [Accelerometers](Accelerometers) (Kaylee Sanderson)
 * [Ultrasonic or Infared Rangefinder](Ultrasonic or Infared Rangefinder) (Jack)
 * [Hall Effect Sensors](Hall Effect Sensors)
