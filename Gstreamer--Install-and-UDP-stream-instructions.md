@@ -28,6 +28,8 @@ Enter this for testing the default camera `gst-launch-1.0 -vv -e autovideosrc ! 
 
 Enter this to manually select which camera will be used `gst-launch-1.0 -vv -e /dev/video0 ! queue ! x264enc bitrate=5000 ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5004` (replace the /dev/video0 with /dev/video1, /dev/video2 etc.)
 
+`udp://@127.0.0.1:5004`
+
 ### Update 1: We lowered the latency to ~1.5 seconds
 
 Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 speed-preset=superfast qp-min=30 tune=zerolatency ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5000`
