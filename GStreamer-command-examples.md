@@ -16,7 +16,7 @@ gst-launch-1.0 autovideosrc ! autovideosink
    ```
 
 ####Commands to save recorded videos:
-* Sample command to record test video to a file
+* Sample command to record __test video to a file
    * in both linux and Windows
    ```
        gst-launch-1.0 -e -v videotestsrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
