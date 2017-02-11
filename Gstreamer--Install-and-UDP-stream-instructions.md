@@ -34,6 +34,11 @@ Enter this to manually select which camera will be used `gst-launch-1.0 -vv -e /
 
 Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 speed-preset=superfast qp-min=30 tune=zerolatency ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5000`
 
+`udp://@127.0.0.1:5000`
+
+_for me the latency was much less... less than 1 second. (bit rate: 0)_
+
+
 
 ### And to pick it up in VLC:
 
