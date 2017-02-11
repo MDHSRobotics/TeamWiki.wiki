@@ -36,8 +36,10 @@ gst-launch-1.0 autovideosrc ! autovideosink
 ####Commands to playback video or images from file
 * Sample command to play a specified file to the video player
    ```
-    gst-launch-1.0 filesrc location=output.avi ! avidemux name=d d. ! queue ! autovideosink
+    gst-launch-1.0 filesrc location=output.avi ! decodebin ! videoconvert ! autovideosink
    ```
+
+   (This will display your recorded video file output.avi)
 
 * Sample command to play back a specified image to the video player.
    * in both linux and Windows
