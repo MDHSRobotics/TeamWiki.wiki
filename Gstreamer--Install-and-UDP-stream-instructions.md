@@ -36,7 +36,7 @@ Use this line `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 
 
 `udp://@127.0.0.1:5000`
 
-_for me the latency was much less... less than 1 second. (bit rate: 0)_
+_for me the latency was much less... less than 1 second. (Caching: 0ms)_
 
 
 
