@@ -4,4 +4,4 @@
 
 | Button             | Type & Number          | Command      |
 | ------------------ | ---------------------- | ------------ |
-| Trigger (Button 1) | RVictor: 0; LVictor: 1 | ShootCommand |
+| Trigger (Button 1) | R-Victor: 0; L-Victor: 1; Solenoid: 2 | ShootCommand |
