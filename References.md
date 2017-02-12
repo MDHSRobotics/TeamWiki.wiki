@@ -67,3 +67,4 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [low latency tuning](https://www.raspberrypi.org/forums/viewtopic.php?f=43&t=73840)
 * [Excellent article on how to dynamically load classes at runtime in Linux C++](http://www.linuxjournal.com/article/3687?page=0,0)
 * [Multicast Addressing](http://www.tcpipguide.com/free/t_IPMulticastAddressing.htm)
+* [Another team's wiki, supposedly has code for UDP Multicast? I need to look into it but I'm gonna go to bed, if I forget to change this then I also forgot to look at the code and tell me to look at it (Kevin)] (https://github.com/RedInquisitive/Stronghold-2016)
