@@ -11,4 +11,4 @@
 | Button 9              | S-Victor: 7; F-Victor: 8              | UnjamShootCommand           |
 | Button 10             | Victor: 2                             | UnjamBallsystemCommand      |
 | Button 11             | Victor: 6                             | RopeRiseCommand             |
-| Button 12             | N/A (Based off null)                  | RumbleCommand               |
+| Button 12             | N/A (Based off _null_)                | RumbleCommand               |
