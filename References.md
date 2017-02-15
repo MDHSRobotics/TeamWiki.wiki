@@ -20,6 +20,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Robot Vision Systems](Robot Vision Systems)
 * [Pneumatic Actuators](Pneumatic Actuators) (Matt Sanchez)
 * [Talon SRX](Talon-SRX) (Daniel)
+* [Pneumatics](Pneumatics) (Dab)
 
 #Other Information
 
