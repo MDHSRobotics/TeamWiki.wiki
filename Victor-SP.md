@@ -3,6 +3,7 @@
 Motor controller
 
 White: Positive
+
 Green: Negative
 
 Has two modes: coast and brake
