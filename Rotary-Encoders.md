@@ -66,7 +66,7 @@ Uses 3-Bit Binary
 * [Absolute vs. Incremental] (https://www.posital.com/en/products/absolute-encoders/absolute-vs-incremental.php)
 * [Andy Mark: US Digital E4T-360-250 Encoder] (http://www.andymark.com/E4T-OEM-Miniature-Optical-Encoder-Kit-p/am-3132.htm)
 * [More about US Digital E4T-360-250 Encoder] (http://www.usdigital.com/products/e4t)
-
+* [Test] (file:///C:/Users/cyber/Desktop/PossibleEncoderCode.pdf)
 
 ####Watch
 * https://youtu.be/cn83jR2mchw
