@@ -27,10 +27,15 @@ https://stcvalve.com/STC-DOWNLOAD/SOP-2V025.pdf
 
 
 ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsAirtank.jpeg)
+
 ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsTopview.jpeg)
+
 ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsSolenoid.jpeg)
+
 ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsCompressor.jpeg)
+
 ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsBoard.jpeg)
+
 ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsAll.jpeg)
 
 
