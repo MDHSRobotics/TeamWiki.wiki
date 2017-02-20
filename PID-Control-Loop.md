@@ -73,7 +73,7 @@ Sample Code (Courtesy of an image to text converter)
 `+ quadEncoderPos);`
 `“ + quadEncoderVelocity);`
 
-`//robert is a noob`
+`//kevin is a _______!
 
 `+ analogPos);`
 `“ + analogVelocity);`
