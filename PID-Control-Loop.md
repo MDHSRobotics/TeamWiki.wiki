@@ -33,3 +33,48 @@ https://www.youtube.com/watch?annotation_id=annotation_891845&feature=iv&src_vid
 
 
 https://github.com/CrossTheRoadElec/FRC-Examples/blob/master/JAVA_VelocityClosedLoop/src/org/usfirst/frc/team469/robot/Robot.java
+
+
+
+Sample Code (Courtesy of an image to text converter)
+
+`double currentAmps = _talons[masterId].getOutputCurrent();`
+`double outputV = _talons[masterId].getOutputVoltage();`
+
+`double busV = _talons[masterId].getBusVoltage();`
+
+`double quadEncoderPos = _talons[masterId].getEncPosition();`
+`double quadEncoderVelocity = _talons[master1d].getEchelocity();`
+`int analogPos = _talons[masterId].getAnalogInPosition();`
+
+`int analogVelocity = _talons[masterId].getAnalogInVelocity();`
+`double selectedSensorPos = _talons[masterId].getPosition();`
+`double selectedSensorSpeed = _talons[master1d].getSpeed();`
+
+`int closeLoopErr = _talons[masterId].getClosedLoopError();`
+
+`if(bEverySecond){`
+`System.out.print1n("currentAmps" + currentAmps);`
+`System.out.print1n("outputv:" + outputv);`
+`System.out.println("output%:" + 100*(outputV / busV) );`
+`System.out.print1n("busv:" + busV);`
+`System.out.print1n("");`
+`System.out.print1n("quadEncoderPos:`
+`System.out.println("quadEncoderVelocity:`
+`System.out.print1n("");`
+`System.out.print1n("analogPos:`
+`System.out.print1n("analogVelocity:`
+`System.out.println("");`
+`System.out.print1n("selectedSensorPosz + selectedSensorPos);`
+`System.out.print1n("selectedSensorSpeed:" + selectedSensorSpeed);`
+`System.out.print1n("");`
+`System.out.print1n("closeLoopErr:`
+
+`+ quadEncoderPos);`
+`“ + quadEncoderVelocity);`
+
+`+ analogPos);`
+`“ + analogVelocity);`
+
+`+ closeLoopErr);`
+
