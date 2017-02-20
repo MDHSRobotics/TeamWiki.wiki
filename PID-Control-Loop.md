@@ -4,7 +4,7 @@
 * P Gain: Kp constant to use when control mode is a closed-loop mode.
 * I Gain: KI constant to use when control mode is a closed-loop mode.
 * D Gain: KD constant to use when control mode is a closed-loop mode.
-* F Gain: KF constant to use when control mode is a closed-loop mode.
+* Feed Forward Gain: KF constant to use when control mode is a closed-loop mode.
 * I Zone: Integral Zone. When nonzero, Integral Accumulator is automatically cleared
 when the absolute value of Closed-Loop Error exceeds it.
 * (Closed-Loop) Ramp Rate: Ramp rate to apply when control mode is a closed-loop
