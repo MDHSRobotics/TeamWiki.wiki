@@ -17,7 +17,7 @@ closed-loop.
 
 
 
-
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/RTEmagicC_CTL1504_WEB_F3_PID_DISCRETE_DeltaComputer-x1-feedforward_motion.jpg.jpg?raw=true)
 
 
 
