@@ -21,6 +21,7 @@
 * [Creating a C++ GStreamer project in Eclipse](Creating a C++ GStreamer project in Eclipse)
 * [GStreamer command examples](GStreamer command examples)
 * [Gstreamer install + UDP stream info] (https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer--Install-and-UDP-stream-instructions)
+* [How to set up a developer for Computer Vision](How to set up a developer for Computer Vision)
 
 ###Candidate Tutorials
 
