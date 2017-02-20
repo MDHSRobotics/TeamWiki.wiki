@@ -1,18 +1,18 @@
 [Home](Home) / [References](References)
 
 #PID Explained
-*P Gain: Kp constant to use when control mode is a closed-loop mode.
-*I Gain: KI constant to use when control mode is a closed-loop mode.
-*D Gain: KD constant to use when control mode is a closed-loop mode.
-*F Gain: KF constant to use when control mode is a closed-loop mode.
-*I Zone: Integral Zone. When nonzero, Integral Accumulator is automatically cleared
+* P Gain: Kp constant to use when control mode is a closed-loop mode.
+* I Gain: KI constant to use when control mode is a closed-loop mode.
+* D Gain: KD constant to use when control mode is a closed-loop mode.
+* F Gain: KF constant to use when control mode is a closed-loop mode.
+* I Zone: Integral Zone. When nonzero, Integral Accumulator is automatically cleared
 when the absolute value of Closed-Loop Error exceeds it.
-*(Closed-Loop) Ramp Rate: Ramp rate to apply when control mode is a closed-loop
+* (Closed-Loop) Ramp Rate: Ramp rate to apply when control mode is a closed-loop
 mode.
-*Allowable Closed-Loop Error: When Closed-Loop Error’s magnitude is less than this
+* Allowable Closed-Loop Error: When Closed-Loop Error’s magnitude is less than this
 signal, Integral Accum and motor output are auto-zeroed during closed-loop.
-*Peak Closed-Loop Output: Caps the maximal or peak motor-output during closed-loop.
-*Nominal Closed-Loop Output: Promotes the minimal or weakest motor-output during
+* Peak Closed-Loop Output: Caps the maximal or peak motor-output during closed-loop.
+* Nominal Closed-Loop Output: Promotes the minimal or weakest motor-output during
 closed-loop.
 
 
