@@ -14,7 +14,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Limit Switch Sensors](Limit Switch Sensors) (Josh Mock)
 * [Rotary Encoders](Rotary Encoders) (Kevin)
 * [Accelerometers](Accelerometers) (Kaylee Sanderson)
-* [Ultrasonic or Infared Rangefinder](Ultrasonic or Infared Rangefinder) (Jack)
+* [Ultrasonic or Infared Rangefinder](Ultrasonic or Infared Rangefinder) 
 * [Hall Effect Sensors](Hall Effect Sensors)
 * [Pressure Sensors](Pressure Sensors)
 * [Robot Vision Systems](Robot Vision Systems)
