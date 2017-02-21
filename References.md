@@ -47,7 +47,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ###Programming Ideologies
 * [Understanding MechanumDrive](Understanding MechanumDrive)
 * [Understanding MDTankDrive](Understanding MDTankDrive)
-* [Why MaterBot](Why MaterBot)
+* [Why MaterBot?](Why MaterBot)
 * [Understanding MDConsole](Understanding MDConsole)
 * [Understanding HolySee](Understanding HolySee)
 * [Controller Layout](Controller Layout)
