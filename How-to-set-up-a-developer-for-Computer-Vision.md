@@ -27,8 +27,8 @@ Now you should be in the Workspace "HolySee".
 
 
 ##6.  Build Csee3
-1.Right click on Csee3.
-2.click on "Build Project"
+1. Right click on Csee3.
+2. click on "Build Project"
 You should have no error.
 If you do have couple errors, check if you install gstreamer right firstly.
 
