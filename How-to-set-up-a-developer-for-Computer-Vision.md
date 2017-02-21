@@ -35,7 +35,8 @@ If you do have couple errors, check if you install gstreamer right firstly.
 
 ##7.  Test gstreamer set up
 Copy the following code and paste to Terminal
+```
     gst-launch-1.0 videotestsrc ! autovideosink
-
+```
 
 ###YOU FINISH THAT!!!!
