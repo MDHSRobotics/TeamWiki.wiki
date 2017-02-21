@@ -1,0 +1,9 @@
+[Home](Home) / [References](References)
+
+#LED Light Strip Control
+
+LED light strips are a fun way to add personality to your robot.  They can also be used to communicate information by displaying different light patterns.  Below are a list of references that may useful in determining what light strip we have and how it can be controlled.
+
+
+* [Difference between LPD8806, WS2801, LPD6803 Discussion thread in the Arduino Forum](http://forum.arduino.cc/index.php?topic=115853.0)
+* [LPD8806 Arduino Project on GitHub](https://github.com/adafruit/LPD8806)
