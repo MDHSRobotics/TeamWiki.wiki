@@ -20,4 +20,4 @@ Features
 * __Diagnostics Subsystem__ which periodically scans sensor readings and sends them to the console for display or recording
 * __Drive Sybsystem__ with the ability to select tank, mecanum, or 4 wheel drive via configuration settings and the ability to tune drive settings via the console
 * __ADIS16448_IMU Gyro Implementation__ so that this gyro can easily be added on any robot
-
+* __I2C Arduino Extension__ which allows us to add Artuino devices, sensors and actuators as extensions to our RoboRio robot
