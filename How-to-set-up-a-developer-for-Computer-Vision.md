@@ -2,10 +2,10 @@
 
 #How to set up a developer for Computer Vision
 
-###Install gstreamer and gstreamer library on ubuntu
+##1.  Install gstreamer and gstreamer library on ubuntu
 
 
-###clone Holysee from github
+##2.  clone Holysee from github
 [How to clone an existing GitHub Project](https://help.github.com/articles/cloning-a-repository/).
 
 
