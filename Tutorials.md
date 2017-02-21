@@ -22,6 +22,8 @@
 * [GStreamer command examples](GStreamer command examples)
 * [Gstreamer install + UDP stream info] (https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer--Install-and-UDP-stream-instructions)
 * [How to set up a developer for Computer Vision](How to set up a developer for Computer Vision)
+* [GStreamer on Tegra X1 with Everything needed! (Chris' Dream)][https://developer.ridgerun.com/wiki/index.php?title=Gstreamer_pipelines_for_Tegra_X1]
+
 
 ###Candidate Tutorials
 
