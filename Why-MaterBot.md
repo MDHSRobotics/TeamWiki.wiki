@@ -1,4 +1,4 @@
-[Home](Home) / [References](References) / [Understanding MaterBot](Understanding MaterBot)
+[Home](Home) / [References](References)
 
 #Why MaterBot?
 
