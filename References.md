@@ -71,3 +71,4 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Multicast Addressing](http://www.tcpipguide.com/free/t_IPMulticastAddressing.htm)
 * [Another team's wiki, supposedly has code for UDP Multicast? I need to look into it but I'm gonna go to bed, if I forget to change this then I also forgot to look at the code and tell me to look at it (Kevin)] (https://github.com/RedInquisitive/Stronghold-2016)
 * [Awesome PID modelling tool](http://www.rentanadviser.com/en/pid-fuzzy-logic/pid-fuzzy-logic.aspx)
+* [Motion & Path Planning References](Motion & Path Planning References)
