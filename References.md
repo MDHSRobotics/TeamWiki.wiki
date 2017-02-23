@@ -43,6 +43,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Video Streaming](Video Streaming)
 * [UDP Exploration](UDP Exploration)
 * [LIDAR](Lidar)
+* [Prepping Tegra TX1 for use on robot](Prepping Tegra TX1 for use on robot)
 
 ###Programming Ideologies
 * [Understanding MechanumDrive](Understanding MechanumDrive)
