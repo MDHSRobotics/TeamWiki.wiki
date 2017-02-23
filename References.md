@@ -44,6 +44,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [UDP Exploration](UDP Exploration)
 * [LIDAR](Lidar)
 * [Prepping Tegra TX1 for use on robot](Prepping Tegra TX1 for use on robot)
+* [Configuring Linux Environment for custom plugins](Configuring Linux Environment for custom plugins)
 
 ###Programming Ideologies
 * [Understanding MechanumDrive](Understanding MechanumDrive)
