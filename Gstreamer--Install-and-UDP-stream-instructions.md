@@ -32,7 +32,7 @@ Enter this to manually select which camera will be used `gst-launch-1.0 -vv -e /
 
 ### Update 2: We lowered the latency to ~0.64 seconds!
 
-Use this line (Linux) `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=256 speed-preset=superfast qp-min=30 tune=zerolatency ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5000`
+Use this line (Linux) `gst-launch-1.0 -vv -e autovideosrc ! queue ! x264enc bitrate=1024 speed-preset=superfast qp-min=30 tune=zerolatency ! mpegtsmux alignment=7 ! rndbuffersize max=1316 min=1316 ! udpsink host=127.0.0.1 port=5000`
 
 `udp://@127.0.0.1:5000`
 
