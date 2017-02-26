@@ -20,8 +20,6 @@ cd make-4.1
 ./configure
 make
 sudo make install
-cd ..
-rm -rf make-4.1.tar.gz make-4.1
 ```
 
 1. update your profile file so that this version is one used by default.  Use an editor of your choice and edit your profile file.  This file is found at `~/.profile`
