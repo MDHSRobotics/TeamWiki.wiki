@@ -14,7 +14,7 @@ POCO is a C++ library containing useful components that make building C++ progra
 
 1. navigate to the directory you just extracted.  In my case this is achieved by issuing the following command:
 
-   ```cd /tmp/poco-1.7.8/```
+   ```cd /tmp/poco-1.7.8```
 
 1. Issue the following command to build the library:
    ```
