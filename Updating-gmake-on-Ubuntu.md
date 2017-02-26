@@ -16,6 +16,7 @@ make -version
 cd /tmp
 wget http://ftp.gnu.org/gnu/make/make-4.1.tar.gz
 tar xvf make-4.1.tar.gz
+cd make-4.1
 ./configure
 make
 sudo make install
