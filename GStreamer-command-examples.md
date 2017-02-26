@@ -62,3 +62,8 @@ gst-launch-1.0 v4l2src ! jpegenc ! mpegtsmux ! rtpmp2tpay ! udpsink host=239.255
    ```
 
 #####Revisions from Gstreamer-0.10 to Gstreamer-1.0: https://gstreamer.freedesktop.org/documentation/application-development/appendix/porting-1.0.html
+
+#####Sample command to test custom lidar gstreamer plug in elements
+   ```
+gst-launch-1.0 --gst-plugin-path=. lidarsrc device=/dev/ttyUSB0 simulate=true ! lidarimg ! video/x-raw, format=GRAY8, framerate=5/1, widht=640, height=480  ! videoconvert ! xvimagesink
+   ```
