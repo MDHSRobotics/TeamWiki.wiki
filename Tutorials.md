@@ -25,6 +25,7 @@
 * [GStreamer on Tegra X1 with Everything Needed! (Chris' Dream)](https://developer.ridgerun.com/wiki/index.php?title=Gstreamer_pipelines_for_Tegra_X1)
 * [Anderson Powerpole connectors how-to](https://www.youtube.com/watch?v=QzLvdR6X81k)
 * [Installing CodeLite IDE on a Ubuntu version 14.04](Installing CodeLite IDE on a Ubuntu version 14.04)
+* [Installing Codelite IDE on a Ubuntu version 16.04](Installing Codelite IDE on a Ubuntu version 16.04)
 
 ###Candidate Tutorials
 
