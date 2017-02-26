@@ -55,7 +55,7 @@ if [ -d "$HOME/bin" ] ; then
 fi
 ```
 
-1. If you check the make version, you should now see 4.1 as the version of make.  In a new termminal window, issue the command
+1. If you check the make version, you should now see 4.1 as the version of make.  In a new terminal window, issue the command
    ```
 make -version
 ```
