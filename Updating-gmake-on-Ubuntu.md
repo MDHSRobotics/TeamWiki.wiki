@@ -20,6 +20,7 @@ cd make-4.1
 ./configure
 make
 sudo make install
+cd ..
 rm -rf make-4.1.tar.gz make-4.1
 ```
 
