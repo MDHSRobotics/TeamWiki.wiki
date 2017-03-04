@@ -8,3 +8,4 @@ NOTE: The LED light strip that we have is the WS2801.
 * [Code for WS2801 on GitHub] (https://github.com/adafruit/Adafruit-WS2801-Library)
 (remember to clone into eclipse)
 * [Difference between LPD8806, WS2801, LPD6803 Discussion thread in the Arduino Forum](http://forum.arduino.cc/index.php?topic=115853.0)
+* [Q and A Forum] (http://forum.arduino.cc/index.php?topic=205164.0)
