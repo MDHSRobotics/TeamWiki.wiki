@@ -8,3 +8,6 @@ In Linux, user accounts need to be authorized to use USB.  See [ROS Answers post
 ```
 sudo gpasswd --add ${USER} dialout
 ```
+
+You will have to logout and then log back in before the group change is recognized.
+
