@@ -14,5 +14,5 @@ Steps followed were adapted from these two references.  The Arduino refers to FT
 Steps:
 
 1. Download the kernel, for me, at this time: [L4T sources 24.2.1](http://developer.nvidia.com/embedded/dlc/l4t-sources-24-2-1)
-1. Extract the kernal sources into a workspace.  I used the file manager and expanded it in ```~/workspace/```
+1. Extract the kernal sources into a workspace.  I used the file manager and extracted it to ```~/workspace/l4t-24.2.1/sources```
 1. 
