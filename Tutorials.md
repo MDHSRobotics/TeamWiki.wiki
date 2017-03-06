@@ -27,7 +27,7 @@
 * [Anderson Powerpole connectors how-to](https://www.youtube.com/watch?v=QzLvdR6X81k)
 * [Installing CodeLite IDE on a Ubuntu version 14.04](Installing CodeLite IDE on a Ubuntu version 14.04)
 * [Installing Codelite IDE on a Ubuntu version 16.04](Installing Codelite IDE on a Ubuntu version 16.04)
-
+* [Rebuilding the Tegra kernel to support CP201x driver](Rebuilding the Tegra kernel to support CP201x driver)
 ###Candidate Tutorials
 
 * How to plan and manage teams using Trello 
