@@ -21,3 +21,5 @@ Steps:
 sudo apt-get install ncurses-bin libncurses5-dev
 make menuconfig
 ```
+1. Navigate to `General Setup > Local version` and set it to `-gdacac96`
+1. 
