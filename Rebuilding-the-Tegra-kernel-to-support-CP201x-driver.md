@@ -15,4 +15,9 @@ Steps:
 
 1. Download the kernel, for me, at this time: [L4T sources 24.2.1](http://developer.nvidia.com/embedded/dlc/l4t-sources-24-2-1)
 1. Extract the kernal sources into a workspace.  I used the file manager and extracted it to ```~/workspace/l4t-24.2.1/sources```
-1. 
+1. In the location where you extracted the sources in the previous step, you should see many packages.  One should be `kernel_src.tbz2`.  Using the file manager, you can select this file and extract it into this location
+1. Next build & launch the menuconfig tool to configure the kernel options. menuconfig
+```
+sudo apt-get install ncurses-bin libncurses5-dev
+make menuconfig
+```
