@@ -75,3 +75,4 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Awesome PID modelling tool](http://www.rentanadviser.com/en/pid-fuzzy-logic/pid-fuzzy-logic.aspx)
 * [Motion & Path Planning References](Motion & Path Planning References)
 * [LED Light Strip Control](LED Light Strip Control)
+* [FRC Jetson TX1 Resource Page](http://wpilib.screenstepslive.com/s/4485/m/63630/l/679399-jetson-tx1-developer-kit)
