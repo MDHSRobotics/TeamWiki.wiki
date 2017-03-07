@@ -7,3 +7,4 @@ The Tx1 does not support CP201x out of the box.  Recompiling the kernel module i
 ###Useful links
 * [Jetson TX1 project to get another Lidar data via I2C](https://github.com/jetsonhacks/JHLidarLite_V2)
 * [Jetson TX1 I2C tutorial](http://www.jetsonhacks.com/2015/12/08/gpioi2c-on-jetson-tx1-lidar-lite-v2-installation/)
+* [c++ I2C reference](http://elinux.org/Interfacing_with_I2C_Devices)
