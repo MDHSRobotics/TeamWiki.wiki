@@ -14,4 +14,4 @@ The Tx1 does not support CP201x out of the box.  Recompiling the kernel module i
 ###Arduino
 * [SLAMTEC's Arduino driver for RP Lidar A1](https://github.com/robopeak/rplidar_arduino)
 * [I2C slave library for Arduino compatible with SMBus](http://playground.arduino.cc/uploads/Code/TinyWireS.zip)
-* [Arduino Playground on I2C (master and slave)](http://playground.arduino.cc/Code/USIi2c)
+* [Arduino Playground article on setting up I2C for 400 khz bandwidth](http://forum.arduino.cc/index.php?topic=16793.0)
