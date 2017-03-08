@@ -10,3 +10,6 @@ The Tx1 does not support CP201x out of the box.  Recompiling the kernel module i
 * [Linux I2C reference](http://elinux.org/Interfacing_with_I2C_Devices)
 * [Linux i2c Wiki](https://i2c.wiki.kernel.org/index.php/Main_Page)
 * [I2C Device Library](https://www.i2cdevlib.com/)
+
+###Arduino
+* [SLAMTEC's Arduino driver for RP Lidar A1](https://github.com/robopeak/rplidar_arduino)
