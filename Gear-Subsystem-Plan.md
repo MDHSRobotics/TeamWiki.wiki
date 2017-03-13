@@ -1,6 +1,6 @@
 [Home](Home) / [References](References)
 
-###Pictures
+#Pictures
 
 ![](http://i.imgur.com/NVaJLQO.jpg)
 
