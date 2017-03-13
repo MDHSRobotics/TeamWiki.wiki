@@ -12,6 +12,8 @@
 ![](http://i.imgur.com/SsVMC5l.jpg)
 
 ![](http://i.imgur.com/E2df1oL.jpg)
+* The mode chart lays out the framework of the Gear subsystem. Each solenoid's purpose is put in activity as the chart demonstrates the state that each solenoid will be during each period.
 
 ![](http://i.imgur.com/XSBQwxc.jpg)
 
+This cycle is the cycle of the entire gear subsystem. From collection to delivery. The cycle lists which solenoid is which spot during execution and what will activate each state. 
