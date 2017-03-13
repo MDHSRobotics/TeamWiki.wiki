@@ -18,4 +18,4 @@
 
 ![](http://i.imgur.com/XSBQwxc.jpg)
 
-This cycle is the cycle of the entire gear subsystem. From collection to delivery. The cycle lists which solenoid is which spot during execution and what will activate each state. 
+* This cycle is the cycle of the entire gear subsystem. From collection to delivery. The cycle lists which solenoid is which spot during execution and what will activate each state. 
