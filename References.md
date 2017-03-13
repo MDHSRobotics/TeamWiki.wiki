@@ -54,6 +54,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Understanding MDConsole](Understanding MDConsole)
 * [Understanding HolySee](Understanding HolySee)
 * [Controller Layout](Controller Layout)
+* [Gear Subsystem Plan](Gear Subsystem Plan)
 
 ###External References
 * [FRC Website](http://www.firstinspires.org/robotics/frc)
