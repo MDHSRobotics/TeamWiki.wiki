@@ -14,7 +14,7 @@ Saturdays- 9:00-5:00
 
 ## Information
 
-[Repositories](https://github.com/MDHSRobotics)
+### [Repositories](https://github.com/MDHSRobotics)
 
 [References](References)
 
