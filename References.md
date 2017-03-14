@@ -1,9 +1,11 @@
 [Home](Home)
 
-#References
+# References
+
 Students are assigned specific topics to research and import into the GitHub to further assist the rest of the class. To post information, click the link on your topic and click on the Edit button at the top-right and post information. Make sure to cite any sources with the URL. [Here](ExampleInfo) is an example of a neatly formatted document.
 
-###Researched Information
+### Researched Information
+
 * [Closed Loop vs. Open Loop Motion Control](Closed Loop vs. Open Loop Motion Control)
 * [PID Control Loop](PID Control Loop)
 * [Gears and Gear Ratio](Gears and Gear Ratio) (Nolan Clapp)
@@ -23,14 +25,16 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Pneumatics](Pneumatics) (Dab)
 * [Victor SP] (Victor-SP) (Kevin)
 
-#Other Information
+# Other Information
 
-###Kickoff Documentation
+### Kickoff Documentation
+
 * [Game Manual](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
 * [FIRST Steamworks Resource Library](http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 * [Programming Ideas](Programming Ideas)
 
-###Team Documentation
+### Team Documentation
+
 * [Introduction to Programming - Part 1](Introduction to Programming - Part 1)
 * [Introduction to Programming - Part 2](Introduction to Programming - Part 2)
 * [Introduction to Robot Vision Programming - Part 1](Introduction to Robot Vision Programming - Part 1)
@@ -56,7 +60,8 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Controller Layout](Controller Layout)
 * [Gear Subsystem Plan](Gear Subsystem Plan)
 
-###External References
+### External References
+
 * [FRC Website](http://www.firstinspires.org/robotics/frc)
 * [Chief Delphi](https://www.chiefdelphi.com/forums/portal.php)
 * [Anatomy of a command-based robot program](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599745-scheduling-commands)
