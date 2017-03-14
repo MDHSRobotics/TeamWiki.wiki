@@ -6,7 +6,8 @@ Students are assigned specific topics to research and import into the GitHub to 
 
 ### Researched Information
 
-* [Closed Loop vs. Open Loop Motion Control](Closed Loop vs. Open Loop Motion Control)
+[Closed Loop vs. Open Loop Motion Control](Closed Loop vs. Open Loop Motion Control)
+
 * [PID Control Loop](PID Control Loop)
 * [Gears and Gear Ratio](Gears and Gear Ratio) (Nolan Clapp)
 * [Torque vs. Speed Tradeoffs](Torque vs. Speed Tradeoffs) (Ralph Gastelum)
