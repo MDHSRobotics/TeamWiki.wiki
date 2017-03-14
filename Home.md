@@ -5,7 +5,7 @@
 
    _Organization Structure_
 
-## Schedule:
+##Schedule:
 
 Tuesdays and Thursdays- 3:00-8:00 (Maybe adding Wednesdays and/or Fridays)
 
@@ -13,13 +13,10 @@ Saturdays- 9:00-5:00
 
 ##Information
 
-###_Season Checklist_
-
-###[Repositories](https://github.com/MDHSRobotics)
-###[References](References)
-###[Tools](Tools)
-###[Tutorials](Tutorials)
-###_Design Workbooks_
+[Repositories](https://github.com/MDHSRobotics)
+[References](References)
+[Tools](Tools)
+[Tutorials](Tutorials)
 
 _Note_: Italicized items are still outstanding
 
