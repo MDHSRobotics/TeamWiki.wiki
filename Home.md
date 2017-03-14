@@ -2,10 +2,6 @@
 
 # MDHS Robotics Team Wiki
 
-   _Mission Statement_
-
-   _Organization Structure_
-
 ## Schedule:
 
 Tuesdays and Thursdays- 3:00-8:00 (Maybe adding Wednesdays and/or Fridays)
