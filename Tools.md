@@ -23,7 +23,7 @@
 * [Eclipse IDE](http://eclipse.org/)
 * [FRC WPILib Java Eclipse Plug In](http://first.wpi.edu/FRC/roborio/release/eclipse/)
 
-####Browser / UI
+#### Browser / UI
 * [Sublime Text](https://www.sublimetext.com/) - Editor of choice for HTML & Javascript development
 * [Material Design Lite](https://getmdl.io/) - UI widgets and responsive support
 * [Angular](https://angularjs.org/) - UI development framework
@@ -31,16 +31,16 @@
 * [Material Icons](https://design.google.com/icons/) - scalable application icon font library 
 * [Font Awesome](http://fontawesome.io/) - scalable application icon font library 
 
-####Version Control
+#### Version Control
 * [GitHub](https://github.com/MDHSRobotics) - Repositories
 
-####NoSQL DB
+#### NoSQL DB
 * [CouchDB](http://couchdb.apache.org/) - JSON document database to store and analyze robot instrumentation
 
-####JSON
+#### JSON
 * [jsonlint](http://jsonlint.com/) - a JSON validator
 
-####Streaming
+#### Streaming
 
 * [VLC Media Player](https://www.videolan.org/vlc/index.html) - cross-platform, open-source video/audio player, streamer, recorder, more
 
