@@ -51,7 +51,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Configuring Linux Environment for custom plugins](Configuring Linux Environment for custom plugins)
 * [I2C solution for Tx1 to RPLidar](I2C solution for Tx1 to RPLidar)
 
-###Programming Ideologies
+### Programming Ideologies
 * [Understanding MechanumDrive](Understanding MechanumDrive)
 * [Understanding MDTankDrive](Understanding MDTankDrive)
 * [Why MaterBot?](Why MaterBot)
