@@ -41,17 +41,10 @@
 * [jsonlint](http://jsonlint.com/) - a JSON validator
 
 #### Streaming
-
 * [VLC Media Player](https://www.videolan.org/vlc/index.html) - cross-platform, open-source video/audio player, streamer, recorder, more
-
 * [Gstreamer](https://gstreamer.freedesktop.org/) - cross-platform video streamer
-
 * [Gstreamer install instructions for ubuntu](http://askubuntu.com/questions/279509/how-can-i-install-gstreamer-1-0-in-ubuntu-12-04) - how to install Gstreamer on ubuntu and ubuntu variants such as LinuxMint
-
 * [Gstreamer cheat sheet](http://wiki.oz9aec.net/index.php/Gstreamer_cheat_sheet) - useful commands and hints about using gstreamer
-
 * [Gstreamer pipelines page from TI](http://processors.wiki.ti.com/index.php/Example_GStreamer_Pipelines) - Texas Instruments page on gstreamer, pipelines
-
 * [Videostreaming with Gstreamer](http://www.z25.org/static/_rd_/videostreaming_intro_plab/) - good page on the basics of gstreamer
-
 * [Gstreamer data dump](https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer-stuff) - Where all of Kevin's Gstreamer troubleshooting stuff will go
