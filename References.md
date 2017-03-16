@@ -5,9 +5,8 @@
 Students are assigned specific topics to research and import into the GitHub to further assist the rest of the class. To post information, click the link on your topic and click on the Edit button at the top-right and post information. Make sure to cite any sources with the URL. [Here](ExampleInfo) is an example of a neatly formatted document.
 
 ### Researched Information
-
-[Closed Loop vs. Open Loop Motion Control](Closed Loop vs. Open Loop Motion Control)
-* [PID Control Loop](PID Control Loop)
+* [Closed Loop vs. Open Loop Motion Control](Closed Loop vs. Open Loop Motion Control)
+* [PID Control Loop](https://github.com/MDHSRobotics/TeamWiki/wiki/PID%20Control%20Loop)
 * [Gears and Gear Ratio](Gears and Gear Ratio) (Nolan Clapp)
 * [Torque vs. Speed Tradeoffs](Torque vs. Speed Tradeoffs) (Ralph Gastelum)
 * [Pros and Cons of each wheel type](Pros-Cons-of-each-wheel-type) (Pearl)
