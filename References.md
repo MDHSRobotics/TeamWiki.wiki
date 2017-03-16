@@ -37,7 +37,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Introduction to Programming - Part 1](Introduction-to-Programming---Part-1)
 * [Introduction to Programming - Part 2](Introduction-to-Programming---Part-2)
 * [Introduction to Robot Vision Programming - Part 1](Introduction-to-Robot-Vision-Programming---Part-1)
-* [FRC Control System Concepts](Control System-Contepts)
+* [FRC Control System Concepts](Control-System-Contepts)
 * [Robot Vision Concepts](Robot-Vision-Concepts)
 * [Understanding the robot lifecycle](Understanding-the-robot-lifecycle)
 * [What is Service Discovery?](What-is-Service-Discovery)
