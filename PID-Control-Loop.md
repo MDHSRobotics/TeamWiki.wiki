@@ -1,6 +1,6 @@
 [Home](Home) / [References](References)
 
-#PID Explained
+# PID Explained
 * P Gain: Kp constant to use when control mode is a closed-loop mode.
 * I Gain: KI constant to use when control mode is a closed-loop mode.
 * D Gain: KD constant to use when control mode is a closed-loop mode.
