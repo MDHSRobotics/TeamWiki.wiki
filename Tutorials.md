@@ -1,34 +1,34 @@
 [Home](Home)
 
-#Tutorials
+# Tutorials
 
-###Basic Beginning Information
-* [How to Wiki](How to Wiki)  
-* [How to Git](How to Git)  
+### Basic Beginning Information
+* [How to Wiki](How-to-Wiki)  
+* [How to Git](How-to-Git)  
 
-###Programming/RoboRio
-* [How to Program the RoboRio](How to Program the RoboRio)   
-* [How to Use Arduino to Extend RoboRio](How to Use Arduino to Extend RoboRio)
-* [How to SSH and SFTP into the RoboRio](How to SSH and SFTP into the RoboRio)
+### Programming/RoboRio
+* [How to Program the RoboRio](How-to-Program-the-RoboRio)   
+* [How to Use Arduino to Extend RoboRio](How-to-Use-Arduino-to-Extend-RoboRio)
+* [How to SSH and SFTP into the RoboRio](How-to-SSH-and-SFTP-into-the-RoboRio)
 
-###Other Tutorials
-* [How to enable a user account to use USB in Linux](How to enable a user account to use USB in Linux)
+### Other Tutorials
+* [How to enable a user account to use USB in Linux](How-to-enable-a-user-account-to-use-USB-in-Linux)
 * [OpenCV Tutorial](http://opencv-java-tutorials.readthedocs.io/en/latest/index.html)
-* [How to use JNI to call a native DLL from a Java program](How to use JNI to call a native DLL from a Java program)
-* [Updating gmake on Ubuntu](Updating gmake on Ubuntu)
-* [Installing POCO library on Ubuntu](Installing POCO library on Ubuntu)
-* [Installing GStreamer on Ubuntu](Installing GStreamer on Ubuntu)
-* [Installing GStreamer on Windows 8 & 10](Installing GStreamer on Windows 8 & 10)
-* [Creating a C++ GStreamer project in Eclipse](Creating a C++ GStreamer project in Eclipse)
-* [GStreamer command examples](GStreamer command examples)
+* [How to use JNI to call a native DLL from a Java program](How-to-use-JNI-to-call-a-native-DLL-from-a-Java-program)
+* [Updating gmake on Ubuntu](Updating-gmake-on-Ubuntu)
+* [Installing POCO library on Ubuntu](Installing-POCO-library-on-Ubuntu)
+* [Installing GStreamer on Ubuntu](Installing GStreamer-on-Ubuntu)
+* [Installing GStreamer on Windows 8 & 10](Installing-GStreamer-on-Windows-8-&-10)
+* [Creating a C++ GStreamer project in Eclipse](Creating-a-C++-GStreamer-project-in-Eclipse)
+* [GStreamer command examples](GStreamer-command-examples)
 * [Gstreamer install + UDP stream info] (https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer--Install-and-UDP-stream-instructions)
-* [How to set up a developer for Computer Vision](How to set up a developer for Computer Vision)
+* [How to set up a developer for Computer Vision](How-to-set-up-a-developer-for-Computer-Vision)
 * [GStreamer on Tegra X1 with Everything Needed! (Chris' Dream)](https://developer.ridgerun.com/wiki/index.php?title=Gstreamer_pipelines_for_Tegra_X1)
 * [Anderson Powerpole connectors how-to](https://www.youtube.com/watch?v=QzLvdR6X81k)
-* [Installing CodeLite IDE on a Ubuntu version 14.04](Installing CodeLite IDE on a Ubuntu version 14.04)
-* [Installing Codelite IDE on a Ubuntu version 16.04](Installing Codelite IDE on a Ubuntu version 16.04)
-* [Rebuilding the Tegra kernel to support CP201x driver](Rebuilding the Tegra kernel to support CP201x driver)
-###Candidate Tutorials
+* [Installing CodeLite IDE on a Ubuntu version 14.04](Installing-CodeLite-IDE-on-a-Ubuntu-version-14.04)
+* [Installing Codelite IDE on a Ubuntu version 16.04](Installing-Codelite-IDE-on-a-Ubuntu-version-16.04)
+* [Rebuilding the Tegra kernel to support CP201x driver](Rebuilding-the-Tegra-kernel-to-support-CP201x-driver)
+### Candidate Tutorials
 
 * How to plan and manage teams using Trello 
 * How to post questions on Chief Delphi
