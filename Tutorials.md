@@ -21,7 +21,7 @@
 * [Installing GStreamer on Windows 8 & 10](Installing-GStreamer-on-Windows-8-&-10)
 * [Creating a C++ GStreamer project in Eclipse](Creating-a-C++-GStreamer-project-in-Eclipse)
 * [GStreamer command examples](GStreamer-command-examples)
-* [Gstreamer install + UDP stream info] (https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer--Install-and-UDP-stream-instructions)
+* [Gstreamer install + UDP stream info](https://github.com/MDHSRobotics/TeamWiki/wiki/Gstreamer--Install-and-UDP-stream-instructions)
 * [How to set up a developer for Computer Vision](How-to-set-up-a-developer-for-Computer-Vision)
 * [GStreamer on Tegra X1 with Everything Needed! (Chris' Dream)](https://developer.ridgerun.com/wiki/index.php?title=Gstreamer_pipelines_for_Tegra_X1)
 * [Anderson Powerpole connectors how-to](https://www.youtube.com/watch?v=QzLvdR6X81k)
