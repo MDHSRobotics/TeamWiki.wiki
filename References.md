@@ -22,7 +22,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Pneumatic Actuators](Pneumatic Actuators) (Matt Sanchez)
 * [Talon SRX](Talon-SRX) (Daniel)
 * [Pneumatics](Pneumatics) (Dab)
-* [Victor SP] (Victor-SP) (Kevin)
+* [Victor SP](Victor-SP) (Kevin)
 
 # Other Information
 
