@@ -9,7 +9,9 @@ Solenoid Valves are electromagnetically operated valve. Depending on how many po
 On the solenoids, there is a chart on it which has the flow of air (for the most part, we will be using a 5 port solenoid which basically has two states of air flow). On one side, there are two valves which are labeled: A and B. On the bottom, there are three valves which are labeled: R, P, and S. The input valve is the P port, and the output valve is found in port A and B. Port R and S are exhaust ports which should automatically release pressure at 115 psi (I could be wrong, but check the manual). 
 
 ### Wiring
-By opening up the circuit board (please use the manual and know how to put it back together) you will find two pins on top and one pin on the bottom. The top pins are labeled 1 and 2, however the bottom is not labeled. This is where we spent 2 weeks on this figuring it out. The bottom is also ground! Or at leas base ground used as a safety in case of a power surge. But when it comes to wiring, you can either wire it to ground, or just leave it out (at least try to wire it so we don't waste 50 dollars on another solenoid).  
+By opening up the circuit board (please use the manual and know how to put it back together) you will find two pins on top and one pin on the bottom. The top pins are labeled 1 and 2, however the bottom is not labeled. This is where we spent 2 weeks on this figuring it out. The bottom is also ground! Base ground used as a safety in case of a power surge. But when it comes to wiring, you can either wire it to ground, or just leave it out (at least try to wire it so we don't waste 50 dollars on another solenoid).  
+
+
 
 ## Example Wiring from 2017 Season
 ![](https://raw.githubusercontent.com/MDHSRobotics/TeamWiki/master/images/2017%20pneumatics.png)
