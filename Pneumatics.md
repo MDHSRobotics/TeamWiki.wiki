@@ -11,6 +11,9 @@ On the solenoids, there is a chart on it which has the flow of air (for the most
 ### Wiring
 By opening up the circuit board (please use the manual and know how to put it back together) you will find two pins on top and one pin on the bottom. The top pins are labeled 1 and 2, however the bottom is not labeled. This is where we spent 2 weeks on this figuring it out. The bottom is also ground! Or at leas base ground used as a safety in case of a power surge. But when it comes to wiring, you can either wire it to ground, or just leave it out (at least try to wire it so we don't waste 50 dollars on another solenoid).  
 
+## Example Wiring from 2017 Season
+![](https://raw.githubusercontent.com/MDHSRobotics/TeamWiki/master/images/2017%20pneumatics.png)
+
 
 
 //Extra Resources
