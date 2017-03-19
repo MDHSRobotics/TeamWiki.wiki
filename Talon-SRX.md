@@ -100,4 +100,4 @@ electrically identical.
 * It appears that the best way to get several Talon SRXs in series is to assign each an ID (excluding 0, go from 1 to 62). Do this for each talon SRX individually, noting which one has what ID (probably by putting a label on it or something). 
 
 Here's a wiring diagram that _should_ work:
-
+![](https://raw.githubusercontent.com/MDHSRobotics/TeamWiki/master/images/CANWiringDiagram.png)
