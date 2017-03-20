@@ -1,12 +1,12 @@
 [Home](Home) / [Tutorials](Tutorials)
 
-#How to Git
+# How to Git
 
 ### Understanding the GIT Flow
 
 ![GIT Flow](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/GIT%20flow.png)
 
-###HOW TO GIT FETCH
+### HOW TO GIT FETCH
 After navigating to the local directory of the repository, the typical sequence of commands:
 +   get latest from the remote reposiory `git fetch`
 +   check out the local repository `git checkout`
@@ -14,7 +14,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   "when you don't want to commit changes but want to fetch and pull" code  
     `git reset --hard origin/master`
 
-###HOW TO GIT PUSH
+### HOW TO GIT PUSH
 +   add changes to local repository `git add .`
 +   commit changes 
    
@@ -31,7 +31,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   pushing changed to the remote repository
     `git push`
 
-###Other Stuff
+### Other Stuff
 +   [Signing up for a GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 +   [Get a Git client](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
 +   [GitHub Guides](https://guides.github.com)
