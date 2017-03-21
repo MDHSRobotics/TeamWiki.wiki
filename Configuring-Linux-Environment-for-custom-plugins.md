@@ -1,6 +1,6 @@
 [Home](Home) / [References](References)
 
-#Configuring Linux Environment for custom plugins
+# Configuring Linux Environment for custom plugins
 
 It may be necessary to update the configuration of your environment variables in order for your Linux environment to work properly.
 
