@@ -1,8 +1,8 @@
 [Home](Home) / [Tutorials](Tutorials)
 
-#GStreamer command examples
+# GStreamer command examples
 
-####Start off:
+#### Start off:
 
 * Sample command to display a video from the default camera to the video player:
 
