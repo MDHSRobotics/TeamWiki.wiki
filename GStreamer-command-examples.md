@@ -81,12 +81,15 @@
    ```
       gst-launch-1.0 --gst-plugin-path=. lidarsrc device=/dev/ttyUSB0 simulate=true ! lidarimg ! video/x-raw, format=GRAY8, framerate=5/1, widht=640, height=480  ! videoconvert ! xvimagesink
 
-gst-launch-1.0 --gst-plugin-path=/usr/local/msee filesrc location=~/Desktop/gearfunctiontest.avi ! decodebin ! videoconvert ! arfilter filter=gearAR ! video/x-raw,format=BGR ! videoconvert ! xvimagesink 
    ```
 
 ##### Camera playback on the Tegra TX1
    ```
       gst-launch-1.0 nvcamerasrc fpsRange="30 30" ! 'video/xraw(memory:NVMM),width=(int)3840, height=(int)2160,format=(string)I420, framerate=(fraction)30/1' ! nvtee ! nvivafilter cuda-process=true customer-lib-name="libnvsample_cudaprocess.so" ! 'video/x-raw(memory:NVMM), format=(string)NV12' ! nvoverlaysink -e 
+
+
+      gst-launch-1.0 --gst-plugin-path=/usr/local/msee filesrc location=~/Desktop/gearfunctiontest.avi ! decodebin ! videoconvert ! arfilter filter=gearAR ! video/x-raw,format=BGR ! videoconvert ! xvimagesink 
+
    ```
 
 ##### Augmented Reality filter on the Tegra TX1 camera
