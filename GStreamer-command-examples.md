@@ -5,6 +5,7 @@
 ####Start off:
 
 * Sample command to display a video from the default camera to the video player:
+
    * in linux:
    ```
 gst-launch-1.0 v4l2src ! autovideosink 
@@ -15,7 +16,8 @@ gst-launch-1.0 v4l2src ! autovideosink
 gst-launch-1.0 autovideosrc ! autovideosink
    ```
 
-####Commands to save recorded videos:
+#### Commands to save recorded videos:
+
 * Sample command to record _test_ video to a file
    * in both linux and Windows
    ```
@@ -26,6 +28,7 @@ gst-launch-1.0 autovideosrc ! autovideosink
 
 
 * Sample command to record video from a specified camera to a specified file video 
+
    * in both linux and Windows
    ```
     gst-launch-1.0 -e -v autovideosrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
@@ -33,10 +36,12 @@ gst-launch-1.0 autovideosrc ! autovideosink
    (You should find your recorded video in your bin. Keep in mind that this does not record audio.)
 
 
-####Commands to playback video or images from file
+#### Commands to playback video or images from file
+
 * Sample command to play a specified file to the video player
    ```
     gst-launch-1.0 filesrc location=output.avi ! decodebin ! videoconvert ! autovideosink
+    gst-launch-1.0 filesrc location=~/Desktop/gearfunctiontest.avi ! decodebin ! videoconvert ! xvimagesink
    ```
 
    (This will display your recorded video file output.avi)
