@@ -7,11 +7,13 @@
 * Sample command to display a video from the default camera to the video player:
 
    * in linux:
+
    ```
 gst-launch-1.0 v4l2src ! autovideosink 
    ```
 
    * in Windows
+
    ``` 
 gst-launch-1.0 autovideosrc ! autovideosink
    ```
@@ -20,6 +22,7 @@ gst-launch-1.0 autovideosrc ! autovideosink
 
 * Sample command to record _test_ video to a file
    * in both linux and Windows
+
    ```
        gst-launch-1.0 -e -v videotestsrc ! videoconvert ! jpegenc ! avimux! filesink location=output.avi
    ```
