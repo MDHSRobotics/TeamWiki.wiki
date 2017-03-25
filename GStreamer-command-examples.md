@@ -9,7 +9,7 @@
    * in linux:
 
    ```
-gst-launch-1.0 v4l2src ! autovideosink 
+      gst-launch-1.0 v4l2src ! autovideosink 
    ```
 
    * in Windows
