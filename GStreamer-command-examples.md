@@ -92,3 +92,9 @@
    ```
       gst-launch-1.0 --gst-plugin-path=. nvcamerasrc ! 'video/x-raw(memory:NVMM), width=(int)640, height=(int)480,format=(string)NV12, framerate=(fraction)24/1' ! nvvidconv flip-method=2 ! 'video/x-raw, format=(string)BGRx' ! arfilter filter=steamAR ! videoconvert ! 'video/x-raw, format=(string)I420' ! xvimagesink
    ```
+
+#### Command to convert a video file to a series of images
+
+   ```
+gst-launch-1.0 filesrc location=~/Desktop/gearfunctiontest.avi ! decodebin ! queue ! videoconvert ! pngenc ! multifilesink location=~/Desktop/Pics/gear%d.png
+   ```
