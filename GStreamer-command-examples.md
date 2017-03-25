@@ -80,6 +80,8 @@
 
    ```
       gst-launch-1.0 --gst-plugin-path=. lidarsrc device=/dev/ttyUSB0 simulate=true ! lidarimg ! video/x-raw, format=GRAY8, framerate=5/1, widht=640, height=480  ! videoconvert ! xvimagesink
+
+gst-launch-1.0 --gst-plugin-path=/usr/local/msee filesrc location=~/Desktop/gearfunctiontest.avi ! decodebin ! videoconvert ! arfilter filter=gearAR ! video/x-raw,format=BGR ! videoconvert ! xvimagesink 
    ```
 
 ##### Camera playback on the Tegra TX1
@@ -98,3 +100,4 @@
    ```
 gst-launch-1.0 filesrc location=~/Desktop/gearfunctiontest.avi ! decodebin ! queue ! videoconvert ! pngenc ! multifilesink location=~/Desktop/Pics/gear%d.png
    ```
+
