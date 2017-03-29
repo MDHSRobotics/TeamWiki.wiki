@@ -105,3 +105,10 @@
 gst-launch-1.0 filesrc location=~/Desktop/gearfunctiontest.avi ! decodebin ! queue ! videoconvert ! pngenc ! multifilesink location=~/Desktop/Pics/gear%d.png
    ```
 
+### Image Freeze by gstreamer
+
+   ```
+gst-launch-1.0 -v -e filesrc location=~/Desktop/Pics/gear190.png ! decodebin ! imagefreeze ! videoconvert ! xvimagesink
+
+  ````
+
