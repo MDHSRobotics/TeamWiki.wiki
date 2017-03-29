@@ -112,3 +112,9 @@ gst-launch-1.0 -v -e filesrc location=~/Desktop/Pics/gear190.png ! decodebin ! i
 
   ````
 
+### Augmented Reality filter on Image
+
+ ```
+gst-launch-1.0 --gst-plugin-path=/usr/local/msee -v -e filesrc location=~/Desktop/Pics/gear190.png ! decodebin ! imagefreeze ! videoconvert ! arfilter filter=gearAR ! video/x-raw,format=BGR ! videoconvert ! xvimagesink
+
+ ```
