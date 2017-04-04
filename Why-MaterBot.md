@@ -1,8 +1,8 @@
 [Home](Home) / [References](References)
 
-#Why MaterBot?
+# Why MaterBot?
 
-###Purpose
+### Purpose
 
 WPILib provides a base robot framework, however this framework is very basic. The purpose of this project is to built upon the foundation provided by WPILib and add additional features that can be used from season to season.
 
