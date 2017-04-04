@@ -61,5 +61,5 @@ DNSSD is used to detect the presence of RoboRio and to announce HolySee as a vid
    ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Startup%20Sequence.png)
 
 
-#### see [CV Development](CV Development) for details regarding developing required custom components.
+#### see [CV Development](CVDevelopment) for details regarding developing required custom components.
 
