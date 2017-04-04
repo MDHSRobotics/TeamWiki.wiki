@@ -1,16 +1,16 @@
 [Home](Home) / [References](References)
 
-#Robot Vision Concepts
+# Robot Vision Concepts
 
-###Objective
+### Objective
 The objective of this document is to lay out basic Robot Vision concepts.  
 
-###Introduction
+### Introduction
 Robot Vision is a tool that can significantly increase the capabilities of a robot.  At its core, robot vision is about using cameras as sensors that enables a robot to perceive more about its environment.  Cameras can be used to identify objects, track objects, calculate distances, identify freinds / foes, etc.  
 
 There are essentially two flavors of robot vision:  Computer Vision proper and Augmented Reality.  Computer Vision is about processing the video feeds, and sending information to the robot that the robot can act upon in order to achieve a task, e.g. target is 20 ft away, bearing 20 degrees.  Augmented Reality is more focus on sending information for the operator often overlaying information over a live video feed.  This can greatly enhance operator capabilities.  Both are very useful.
 
-###Conceptual System Architecture 
+### Conceptual System Architecture 
 The key components of any robot vision system are:
 * __Camera__ Device that captures images
 * __Frame Grabber__ Component that grabs an image frame from a camera 
@@ -30,7 +30,7 @@ __Processing Power__ - On board computing power is limited, on board processing 
 
 Given these constraints, a topology that minimizes the number video streams and minimizes the number of processes that need to run on the on board processors should be favored.  Minimizing the components and processes will also help to minimize latency, along with careful selection of encoding format, resolution, video quality and processing tasks.
 
-###Products
+### Products
 There are several good products that can be used:
 * [OpenCV](http://opencv.org/) - excellent and well documented computer vision library
 * [mjpg-streamer](https://github.com/robotpy/mjpg-streamer) - a lightweight encoding and streaming server
@@ -38,13 +38,13 @@ There are several good products that can be used:
 * [FFServer](http://ffmpeg.org/ffserver.html) - A streaming server able to support multiple concurrent feeds, streams and clients
 * [gstreamer](https://gstreamer.freedesktop.org/) - an advanced library for building media handling components.
 
-###Streaming video
+### Streaming video
 * [the many ways to stream video using rtp and rtsp](https://cardinalpeak.com/blog/the-many-ways-to-stream-video-using-rtp-and-rtsp/) explains the preferred approach to stream live video
 * several online sources explain that UDP results in lower transmission latency than other protocols
 * The [FMS whitepaper](https://wpilib.screenstepslive.com/s/4485/m/24193/l/291972) describes the bandwidth allocation limit per team and video streaming bandwidth requirements.
 
 
-###Simple Option
+### Simple Option
 A simple option, used by team 0116 and some other teams in Blue Alliance is to use mjpg-streamer. 
 
 ![mjpeg-streamer option](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/mjpg-streamer%20option.png)
@@ -53,7 +53,7 @@ In this option, mjpeg-streamer is configured to use the opencv input plug-in.  T
 
 This option works well when the image processing is performed on the same machine as the robot code (e.g. on the roboRio) and uses standard cameras, like a usb or ip camera.  This option does not allow for non-standard video capture drivers, like the Zed drivers.  If the image processing is performed on a separate machine (e.g. on a beagle board, Tegra, etc.) then one needs to solve for the discovery and communication between the processes running on separate machines.
 
-###Custom Option
+### Custom Option
 An ideal solution would enable additional features, such as
 
 * discovery of the robot 
@@ -65,7 +65,7 @@ These can more easily be implemented in a custom option.  The existing configura
 
 ![Custom Robot Vision](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/custom%20option.png)
 
-#####Things to think about
+##### Things to think about
 * [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
 * [RobotPy opkg feed](http://www.tortall.net/~robotpy/feeds/2016) which contains an opencv31 build that can be deployed to the RoboRio
 * [Negligible latency using OpenCV and UDP](https://github.com/chenxiaoqino/udp-image-streaming)
