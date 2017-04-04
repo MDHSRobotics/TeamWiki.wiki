@@ -4,7 +4,7 @@
 
 This page is intended to guide team members in the development of CV components.  It is assumed that the following resources have been reviewed and are well understood:
 * [Robot Vision Concepts](Robot Vision Concepts)
-* [Understanding HolySee](Understanding HolySee)
+* [Understanding HolySee](Understanding-HolySee)
 
 ## Developing components in isolation
 It is often very desirable to develop components in isolation before they are integrated into a more complex solution.  In order to facilitate CV development, isolated development environments, such as those detailed below can be used:
