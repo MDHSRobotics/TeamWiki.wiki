@@ -1,8 +1,8 @@
 [Home](Home) / [References](References)
 
-#Understanding MDConsole
+# Understanding MDConsole
 
-###Introduction
+### Introduction
 
 The MDConsole is a feature that was added in the 2015-2016 season. 
 ![MDConsole](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/MDConsole.png)
@@ -15,9 +15,9 @@ MDConsole provides a better alternative. It uses websockets to communicate to th
 * __customizeable UI__ - The UI can be customized beyond what is achievable in the Smart Dashboard. The full spectrum of HTML5 capabilites can be leveraged, enabling advanced visualization and custom experiences tailored to enhance operator control
 * __Extensible Operator Interface__ - The console can be used as an extension of the operator interface, enabling it to send commands to the robot and control its systems
 
-###[MDConsole project](https://github.com/MDHSRobotics/MDConsole)
+### [MDConsole project](https://github.com/MDHSRobotics/MDConsole)
 
-###How does RoboRio and MDConsole Communicate?
+### How does RoboRio and MDConsole Communicate?
 The communication between MDConsole and the RoboRio robot is facilitated via websockets.  MaterBot comes with a websocket subsystem (see [Understanding MaterBot](Understanding MaterBot)), that acts as the socket server for any clients that want to communicate to it.  MDConsole opens a websocket with the robot to initiate a communication link.  Once the communication link is established, both robot and console can send each other messages.
 
 
@@ -25,7 +25,7 @@ The communication between MDConsole and the RoboRio robot is facilitated via web
 
 generated using [sequencediagram.org](http://sequencediagram.org/) | [source](https://github.com/MDHSRobotics/TeamWiki/blob/master/documents/WebSocketConnectionSequenceDiagram.txt)
 
-###Features
+### Features
 * __Configuration Driven__ - What MDConsole is driven by the robot configuration.  No separate configuration is needed.  See [Understanding MaterBot](Understanding MaterBot) for information on how to configure a robot.
 * __Subystems View__ - MDConsole displays robot subsystems in a series of UI cards.  Each sybsystem card displays sensor readings associated with the subsystem and exposes subsystem settings that can be configured via the UI. 
    ![Subsystem Card](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/SubsystemCard.png) 
