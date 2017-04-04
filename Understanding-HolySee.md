@@ -1,10 +1,10 @@
 [Home](Home) / [References](References)
 
-#Understanding HolySee
+# Understanding HolySee
 
 HolySee is Team4141's framework for vision processing.  It is designed to run on a separate co-processor, such as the Tegra TX1. 
 
-##Block Architecture
+## Block Architecture
 ![HolySee Block Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Block%20Arch.png)
 
 The framework consists of 3 main components:
@@ -23,7 +23,7 @@ The framework consists of 3 main components:
    * ISee provides the operator with a video streamer viewer to view the selected feed
 
 
-##Design Goals
+## Design Goals
 * Support multiple video sources
 * Enabling video processing of each video source using OpenCV
 * Enable the operator to see raw video source
@@ -32,7 +32,7 @@ The framework consists of 3 main components:
 * Enable video system to send messages to RoboRio
 * Enable RoboRio to configure and control video system
 
-##Streaming Pipeline Architecture
+## Streaming Pipeline Architecture
 Core to the image processing solution is a high performance streaming pipeline and image processing functions.  __Gstreamer__ was selected for the streaming pipeline library because it provided a large collection of ready made high performance components that could be reused.  as a set of libraries because they are high performance and have been widely adopted.  __OpenCV__ was selected for the image processing because they provided a variety of tools that facilitate image processing development and leverage GPU acceleration.  In addition, GRIP, a tool provided by FRC to facilitate image processing filter design and tuning, generates OpenCV code to implement designed filters.  In order to manage the bandwidth consumption, only 1 video feed at a time is selected to be streamed to the operator console.
 
 The CV pipeline is a configurable pipeline that enables multiple devices to be connected into the system. Currently cameras and LIDAR devices are supported. Each device can be configured into the pipeline with a few options:
@@ -55,7 +55,7 @@ In the following example, a lidar and a camera are both connected in the system.
 
 ![CV Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV_Pipeline.png)
 
-##Establishing connection with robot
+## Establishing connection with robot
 DNSSD is used to detect the presence of RoboRio and to announce HolySee as a video system to RoboRio.  HolySee initiates a connection to the robot.  After a connection is established, the sequence diagram below describes key interactions:
 
    ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Startup%20Sequence.png)
