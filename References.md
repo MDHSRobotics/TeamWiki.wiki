@@ -6,6 +6,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ### Mechanical
 ### Programming
 ### Electrical
+* [Diagram](Diagram)
 ### Business
 
 ### Researched Information
