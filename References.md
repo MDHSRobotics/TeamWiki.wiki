@@ -8,7 +8,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Chain](https://github.com/MDHSRobotics/TeamWiki/wiki/Chain)
 ### Programming
 ### Electrical
-* [Diagram](Diagram)
+* [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
 * [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
 ### Business
 
