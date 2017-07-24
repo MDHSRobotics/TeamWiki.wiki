@@ -14,4 +14,5 @@ The VRM is an independent module that is powered by 12 volts. The device is wire
 
 ### 5. Motor Controllers
  + **Talon**
+    
     The Talon Motor Controller from Cross the Road Electronics is a variable speed motor controller for use in FRC. The Talon is controlled over the PWM interface. The Talon should be connected to a PWM output of the roboRIO and powered from the Power Distribution Panel.
