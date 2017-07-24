@@ -8,20 +8,20 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Pros and Cons of Each Wheel type](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-each-wheel-type)
 * [Types of Drive Trains Advantages/Disadvantages](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-Different-Drive-configurations)
 * [Mechanical Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Mechanical-Components)
+* [Torque vs. Speed Tradeoffs](Torque-vs.-Speed-Tradeoffs) (Ralph Gastelum)
 * [Best Practices](https://github.com/MDHSRobotics/TeamWiki/wiki/Best-Practices)
 ### Programming
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
 * [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
+* [Pneumatic Actuators](Pneumatic-Actuators) (Matt Sanchez)
 ### Business
 
 ### Researched Information
 * [Closed Loop vs. Open Loop Motion Control](Closed-Loop-vs.-Open-Loop-Motion-Control)
-* [PID Control Loop](https://github.com/MDHSRobotics/TeamWiki/wiki/PID%20Control%20Loop)
-* [Gears and Gear Ratio](Gears-and-Gear-Ratio) (Nolan Clapp)
-* [Torque vs. Speed Tradeoffs](Torque-vs.-Speed-Tradeoffs) (Ralph Gastelum)
+* [PID Control Loop](https://github.com/MDHSRobotics/TeamWiki/wiki/PID%20Control%20Loop
+
 * [Pros and Cons of each wheel type](Pros-Cons-of-each-wheel-type) (Pearl)
-* [Pros/Cons of different drive systems (tank, mecanum, independent, etc.)](Pros-Cons-of-Different-Drive-configurations) (Amy Viers)
 * [Gyro Sensors](Gyro-Sensors) (Stacy Phan)
 * [Limit Switch Sensors](Limit-Switch-Sensors) (Josh Mock)
 * [Rotary Encoders](Rotary-Encoders) (Kevin)
@@ -30,7 +30,6 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Hall Effect Sensors](Hall-Effect-Sensors)
 * [Pressure Sensors](Pressure-Sensors)
 * [Robot Vision Systems](Robot-Vision-Systems)
-* [Pneumatic Actuators](Pneumatic-Actuators) (Matt Sanchez)
 * [Talon SRX](Talon-SRX) (Daniel)
 * [Pneumatics](Pneumatics) (Dab)
 * [Victor SP](Victor-SP) (Kevin)
