@@ -17,21 +17,23 @@ The VRM is an independent module that is powered by 12 volts. The device is wire
     
     The Talon Motor Controller is a variable speed motor controller and it is controlled over the PWM interface. The Talon should be connected to a PWM output of the roboRIO and powered from the Power Distribution Panel.
 
-+**Talon SRX**
++ **Talon SRX**
 
     The Talon SRX motor controller is a CAN-enabled "smart motor controller" and it can be controlled over the CAN bus or PWM interface. When using the CAN bus control, this device can take inputs from limit switches and potentiometers, encoders, or similar sensors in order to perform advanced control such as limiting or PID(F) closed loop control on the device.
 
-+**Victor SP**
++ **Victor SP**
 
     The Victor SP motor controller is a PWM motor controller and it has two modes, Brake and Coast, that can be switched by pushing the B/C CAL button at any time.
 
 ### 6. Circuit Breaker
 
-+**120A Circuit Breaker**
++ **120A Circuit Breaker**
 
     The 120A Main Circuit Breaker serves two roles on the robot: the main robot power switch and a protection device for downstream robot wiring and components. The 120A circuit breaker is wired to the positive terminals of the robot battery and Power Distribution boards.
 
-+**Snap Action Circuit Breaker**
++ **Snap Action Circuit Breaker**
 
     The Snap Action circuit breakers, MX5-A40 and VB3 series, are used with the Power Distribution Panel to limit current to branch circuits. The MX5-A40 40A MAXI style circuit breaker is used with the larger channels on the Power Distribution Panel to power loads which draw current up to 40A continuous. The VB3 series are used with the smaller channels on the PDP to power circuits drawing current of 30A or less continuous.
 
+7. Bridge/Access Point
+Either the OpenMesh OM5P-AN or OpenMesh OM5P-AC wireless radio is used as the robot radio to provide wireless communication functionality to the robot. The device can be configured as an Access Point for direct connection of a laptop for use at home. It can also be configured as a bridge for use on the field. The robot radio should be powered by one of the 12V outputs on the VRM and connected to the roboRIO controller over Ethernet.
