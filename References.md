@@ -6,6 +6,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ### Mechanical
 * [Base Building Procedures](https://github.com/MDHSRobotics/TeamWiki/wiki/Standard-Base-Building-Procudures)
 * [Pros and Cons of Each Wheel type](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-each-wheel-type)
+* [Types of Drive Trains Advantages/Disadvantages](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-Different-Drive-configurations)
 * [Mechanical Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Mechanical-Components)
 * [Best Practices](https://github.com/MDHSRobotics/TeamWiki/wiki/Best-Practices)
 ### Programming
