@@ -1,2 +1,2 @@
 * [Chain](https://github.com/MDHSRobotics/TeamWiki/wiki/Chain)
-* [Chain](https://github.com/MDHSRobotics/TeamWiki/wiki/Gears-and-Ratios)
+* [Gears and Gear ratios](https://github.com/MDHSRobotics/TeamWiki/wiki/Gears-and-Ratios)
