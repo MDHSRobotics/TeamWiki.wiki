@@ -1,1 +1,1 @@
-- [Chain]
+* [Chain](https://github.com/MDHSRobotics/TeamWiki/wiki/Chain)
