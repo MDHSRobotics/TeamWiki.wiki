@@ -9,4 +9,4 @@
 *Design 5 4 
 *Weight 4 2 
 
-/*original document (http://www.ndsubisonrobotics.org/uploads/5/9/8/8/59888285/frc_drivetrains.pdf)
+ *original document (http://www.ndsubisonrobotics.org/uploads/5/9/8/8/59888285/frc_drivetrains.pdf)
