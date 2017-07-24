@@ -9,6 +9,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ### Programming
 ### Electrical
 * [Diagram](Diagram)
+* [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
 ### Business
 
 ### Researched Information
