@@ -1,6 +1,6 @@
 # Chain 
 ### #25 Chain Vs. #35 Chain  
--25 chain is easier to work with but 35 chain is stronger.
+- 25 chain is easier to work with but 35 chain is stronger.
 - Decide what sprockets and hubs you need to use and match the sprockets with the chain 
 #### Working with #25 chain
 - Keep all links that you are using separate from the area you are working in order to keep track of all half links.
