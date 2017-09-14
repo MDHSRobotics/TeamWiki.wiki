@@ -4,9 +4,8 @@
 
 ## Schedule:
 
-Tuesdays and Thursdays- 3:00-8:00 (Maybe adding Wednesdays and/or Fridays)
-
-Saturdays- 9:00-5:00
+Off-season:
+Tuesdays and Thursdays- 5:00-8:00
 
 ## Information
 
