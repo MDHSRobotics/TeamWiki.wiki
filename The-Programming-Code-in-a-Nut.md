@@ -6,6 +6,9 @@ https://leanpub.com/aprimeronjava/read#leanpub-auto-defining-classes-and-objects
 ## Java Textbook
 https://goo.gl/uGjnaF
 
+## Power Point 
+https://docs.google.com/presentation/d/1o0B3qyzCvl5m8NQ2ovP3To7KY11LUtqTkxrluyFa6pU/edit?usp=sharing
+
 ## Compile Code Online 
 https://www.compilejava.net/
 
