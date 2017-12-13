@@ -11,6 +11,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Torque vs. Speed Tradeoffs](Torque-vs.-Speed-Tradeoffs) (Ralph Gastelum)
 * [Best Practices](https://github.com/MDHSRobotics/TeamWiki/wiki/Best-Practices)
 ### CAD/3D-Printing
+* [Filament Printing Temperatures](https://github.com/MDHSRobotics/TeamWiki/wiki/3D-Printing-Filaments-Temperature)
 ### Programming
 * [The Programming Code in a Nut](https://github.com/MDHSRobotics/TeamWiki/wiki/The-Programming-Code-in-a-Nut)
 ### Electrical
