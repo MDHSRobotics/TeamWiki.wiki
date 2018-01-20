@@ -14,9 +14,9 @@
 * Ninjaflex (Polyurethane Thermoplastic Elastomer)
 1. Hot End 210-240 start at 220
 2. Bed 60
-* Iglidur |180-PF 
-1. Hot End 220
-2. Bed 95
+* Iglidur |180-PF (Tribo filament) 
+1. Hot End 220 (250-260)
+2. Bed 95 (90-110)
 
 
 List created by Rafael Gastelum if you have any questions please email gastelumr.19@stu.materdei.org or tjan.tr.a@students.materdei.org
