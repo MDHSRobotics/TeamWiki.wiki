@@ -22,7 +22,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 
 ### Researched Information
 * [Closed Loop vs. Open Loop Motion Control](Closed-Loop-vs.-Open-Loop-Motion-Control)
-* [PID Control Loop](https://github.com/MDHSRobotics/TeamWiki/wiki/PID%20Control%20Loop
+* [PID Control Loop](https://github.com/MDHSRobotics/TeamWiki/wiki/PID%20Control%20Loop)
 
 * [Pros and Cons of each wheel type](Pros-Cons-of-each-wheel-type) (Pearl)
 * [Gyro Sensors](Gyro-Sensors) (Stacy Phan)
