@@ -32,7 +32,7 @@ After navigating to the local directory of the repository, the typical sequence 
     `git push`
 
 ### HOW TO PULL A SPECIFIC BRANCH
-+ `git clone` pulls master
++ `git checkout branchname` switches to branch branchname
 + `git clone -b branchname` pulls branch branchname
 
 
