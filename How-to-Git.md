@@ -33,7 +33,7 @@ After navigating to the local directory of the repository, the typical sequence 
 
 ### HOW TO PULL A SPECIFIC BRANCH
 + `git clone` pulls master
-+ to pull a branch: `git clone -b` branchname
++ `git clone -b branchname` pulls branch branchname
 
 
 ### Other Stuff
