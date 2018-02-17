@@ -31,6 +31,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   pushing changed to the remote repository
     `git push`
 
+
 ### Other Stuff
 +   [Signing up for a GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 +   [Get a Git client](https://help.github.com/desktop/guides/getting-started/installing-github-desktop/)
