@@ -12,8 +12,10 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Best Practices](https://github.com/MDHSRobotics/TeamWiki/wiki/Best-Practices)
 ### CAD/3D-Printing
 * [Filament Printing Temperatures](https://github.com/MDHSRobotics/TeamWiki/wiki/3D-Printing-Filaments-Temperature)
+
 ### Programming
-* [The Programming Code in a Nut](https://github.com/MDHSRobotics/TeamWiki/wiki/The-Programming-Code-in-a-Nut)
+* [FRC Manual Programming](https://google.com)
+
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
 * [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
