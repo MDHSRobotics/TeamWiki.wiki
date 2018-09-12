@@ -14,7 +14,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Filament Printing Temperatures](https://github.com/MDHSRobotics/TeamWiki/wiki/3D-Printing-Filaments-Temperature)
 
 ### Programming
-* [FRC Manual Programming](https://google.com)
+* [FRC Manual Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
 
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
