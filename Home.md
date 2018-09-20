@@ -5,7 +5,9 @@
 ## Schedule:
 
 Off-season:
-Tuesdays and Thursdays- 5:00-8:00
+Tuesdays and Thursdays - 3:00-6:00
+Season:
+Tuesdays, Thursdays  - to be decided
 
 ## Information
 
