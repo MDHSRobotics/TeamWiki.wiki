@@ -10,7 +10,7 @@
 * [How to Program the RoboRio](How-to-Program-the-RoboRio)   
 * [How to Use Arduino to Extend RoboRio](How-to-Use-Arduino-to-Extend-RoboRio)
 * [How to SSH and SFTP into the RoboRio](How-to-SSH-and-SFTP-into-the-RoboRio)
-* [How to use the Debugger in Eclipse] 
+* [How to use the Debugger in Eclipse] (
 
 ### Other Tutorials
 * [How to enable a user account to use USB in Linux](How-to-enable-a-user-account-to-use-USB-in-Linux)
