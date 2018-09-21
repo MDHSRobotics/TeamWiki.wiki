@@ -1,4 +1,4 @@
-Required Programs
+## Required Programs
 - Eclipse + FRC Plugins
 - Git
 - FRC Update Suite/Driver Station
