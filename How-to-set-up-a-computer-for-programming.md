@@ -1,7 +1,8 @@
 ## Required Programs
-- Eclipse
+- Eclipse + FRC Plugins
 - Git
-- FRC Driver Station
+- FRC Update Suite/Driver Station
+- CTRE Toolsuite
 
 ## Installing
-All of the required programs (except Git) can be found [here](http://wpilib.screenstepslive.com/s/currentCS/m/getting_started)
+Eclipse, the FRC Plugins, and FRC Update suite can be found [here.](http://wpilib.screenstepslive.com/s/currentCS/m/getting_started)
