@@ -11,7 +11,6 @@
 * [How to Use Arduino to Extend RoboRio](How-to-Use-Arduino-to-Extend-RoboRio)
 * [How to SSH and SFTP into the RoboRio](How-to-SSH-and-SFTP-into-the-RoboRio)
 * [Commands For Debugger in Eclipse]
-* [How to set up a computer for programming]
 (https://github.com/MDHSRobotics/TeamWiki/blob/master/Debugging%20a%20robot%20program%20-%20Summary.pdf)
 
 ### Other Tutorials
