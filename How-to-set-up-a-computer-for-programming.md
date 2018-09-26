@@ -1,5 +1,5 @@
 ## Required Programs
-![](TeamWiki/images/Page 1.jpg )
+
 - Eclipse + FRC Plugins
 - Git
 - FRC Update Suite/Driver Station
