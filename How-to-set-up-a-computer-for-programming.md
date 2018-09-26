@@ -1,5 +1,5 @@
 ## Required Programs
-![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/FRC%20Setup%20Instructions.pdf)
+![](TeamWiki/images/Page 1.jpg )
 - Eclipse + FRC Plugins
 - Git
 - FRC Update Suite/Driver Station
