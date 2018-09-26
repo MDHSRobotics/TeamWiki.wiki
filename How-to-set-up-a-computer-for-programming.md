@@ -9,3 +9,7 @@
 Eclipse, the FRC Plugins, and FRC Update suite can be found [here.](http://wpilib.screenstepslive.com/s/currentCS/m/getting_started)
 ![Image](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Page%201.jpg)
 
+The CTRE Toolsuite can be found [here.]
+(https://github.com/CrossTheRoadElec/Phoenix-Documentation)
+
+
