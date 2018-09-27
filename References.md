@@ -6,6 +6,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ### Gyro 
 * [ADIS 16448 IMU MXP Board for FRC](https://ez.analog.com/b/engineering-mind/posts/adis16448-imu-mxp-board-for-first-robotics)
 * [ADIS and FRC](http://www.analog.com/en/landing-pages/001/first.html)
+* [2017 Steamworks Manual](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
 ### Mechanical
 * [Base Building Procedures](https://github.com/MDHSRobotics/TeamWiki/wiki/Standard-Base-Building-Procudures)
 * [Pros and Cons of Each Wheel type](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-each-wheel-type)
