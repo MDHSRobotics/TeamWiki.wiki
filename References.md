@@ -4,7 +4,8 @@
 
 Students are assigned specific topics to research and import into the GitHub to further assist the rest of the class. To post information, click the link on your topic and click on the Edit button at the top-right and post information. Make sure to cite any sources with the URL. [Here](ExampleInfo) is an example of a neatly formatted document.
 ### Gyro 
-* [Gyro - ADIS 16448 IMU MXP Board for FRC] (https://ez.analog.com/b/engineering-mind/posts/adis16448-imu-mxp-board-for-first-robotics)
+* ADIS 16448 IMU MXP Board for FRC https://ez.analog.com/b/engineering-mind/posts/adis16448-imu-mxp-board-for-first-robotics
+* ADIS and FRC (http://www.analog.com/en/landing-pages/001/first.html)
 ### Mechanical
 * [Base Building Procedures](https://github.com/MDHSRobotics/TeamWiki/wiki/Standard-Base-Building-Procudures)
 * [Pros and Cons of Each Wheel type](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-each-wheel-type)
@@ -14,11 +15,6 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Best Practices](https://github.com/MDHSRobotics/TeamWiki/wiki/Best-Practices)
 ### CAD/3D-Printing
 * [Filament Printing Temperatures](https://github.com/MDHSRobotics/TeamWiki/wiki/3D-Printing-Filaments-Temperature)
-
-### CTRE
-* [Technical Resources](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
-* [Phoenix Framework Document](https://github.com/CrossTheRoadElec/Phoenix-Documentation#installing-phoenix-framework-onto-your-frc-robot)
-* [Phoenix Java Docs](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
 
 ### Programming
 * [FRC Manual Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
