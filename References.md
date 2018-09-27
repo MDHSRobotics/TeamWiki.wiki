@@ -22,6 +22,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Control System](http://wpilib.screenstepslive.com/s/4485)
 * [FRC Robot Builder](http://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
 * [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
+* [FRC WPI Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
 * [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
