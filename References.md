@@ -18,6 +18,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Robot Builder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
 * [FRC Control System](http://wpilib.screenstepslive.com/s/4485)
 * [FRC Robot Builder](http://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
+*[FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
 * [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
