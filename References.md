@@ -24,6 +24,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Phoenix Example Program](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages)
 * [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
 * [Talon SRX Software Reference Manual](https://github.com/CrossTheRoadElec/Phoenix-Documentation/raw/master/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual.pdf)
+
 ### Programming
 * [FRC Manual Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
 * [FRC Robot Builder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
@@ -31,6 +32,8 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Robot Builder](http://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
 * [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
 * [FRC WPI Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+* [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/Joystick%20Mappings.pdf)
+
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
 * [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
