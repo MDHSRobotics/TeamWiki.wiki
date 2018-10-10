@@ -2,18 +2,19 @@
 
 # How to Git
 
-### Understanding the GIT Flow(https://github.com/MDHSRobotics/TeamWiki/blob/master/GIT%20flow.png)
+### [UNDERSTANDING THE GIT FLOW](https://github.com/MDHSRobotics/TeamWiki/blob/master/GIT%20flow.png)
 
-
-### HOW TO GET A REPOSITORY (GIT FETCH)
+# 
+### HOW TO GET CODE(GIT FETCH)
 After navigating to the local directory of the repository, the typical sequence of commands:
-+   get latest from the remote reposiory `git fetch`
++   get latest from the remote repository `git fetch`
 +   check out the local repository `git checkout`
 +   do some work, e.g. add, edit or remove files as needed
 +   "when you don't want to commit changes but want to fetch and pull" code  
     `git reset --hard origin/master`
 
-### HOW TO COMMIT CHANGES (GIT PUSH)
+### HOW TO COMMIT CHANGES TO CODE(GIT PUSH)
+(note: be aware what branch you are committing to. for more info click [here]) 
 +   add changes to local repository `git add .`
 +   commit changes 
    
