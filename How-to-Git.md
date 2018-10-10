@@ -4,7 +4,6 @@
 
 ### Understanding the GIT Flow
 
-![GIT Flow](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/GIT%20flow.png)
 
 ### HOW TO GIT FETCH
 After navigating to the local directory of the repository, the typical sequence of commands:
