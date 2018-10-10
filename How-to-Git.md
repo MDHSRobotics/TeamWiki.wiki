@@ -4,7 +4,11 @@
 
 ### [UNDERSTANDING THE GIT FLOW](https://github.com/MDHSRobotics/TeamWiki/blob/master/GIT%20flow.png)
 
-# 
+### HOW TO CLONE A REPOSITORY
+1. First go to the project you want to clone in GitHub and make sure its the master branch.  From there copy the link of the project on the side.
+
+2. 
+
 ### HOW TO GET CODE(GIT FETCH)
 After navigating to the local directory of the repository, the typical sequence of commands:
 +   get latest from the remote repository `git fetch`
