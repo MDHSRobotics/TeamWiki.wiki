@@ -24,7 +24,7 @@ You must open on your computer:
 
 You can edit the code however you want.  After, make you upload your branch to GitHub.
 
-+ `git push origin branchname` to finalize/commit changes in GitHub
++ `git push origin branchname` to finalize changes in GitHub
 
 
 2. Next use this command to switch in between branches.
@@ -37,4 +37,6 @@ You can edit the code however you want.  After, make you upload your branch to G
 + `git clone -b branchname` pulls branch branchname
 
 
+4. To make anymore commits
 
++ `git commit -m branchname`
