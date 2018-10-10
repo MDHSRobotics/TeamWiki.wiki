@@ -32,8 +32,6 @@ After navigating to the local directory of the repository, the typical sequence 
     `git push`
 
 ### How to use the Github Branch System
-+ `git checkout branchname` switches to branch branchname
-+ `git clone -b branchname` pulls branch branchname
 
 
 ### Other Stuff
