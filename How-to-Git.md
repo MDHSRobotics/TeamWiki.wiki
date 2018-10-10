@@ -2,7 +2,7 @@
 
 # How to Git
 
-### Understanding the GIT Flow
+### Understanding the GIT Flow(https://github.com/MDHSRobotics/TeamWiki/blob/master/GIT%20flow.png)
 
 
 ### HOW TO GET A REPOSITORY (GIT FETCH)
