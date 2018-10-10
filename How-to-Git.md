@@ -31,7 +31,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   pushing changed to the remote repository
     `git push`
 
-### How to use the Github Branch System
+### HOW TO USE THE BRANCH SYSTEM
 
 
 ### Other Stuff
