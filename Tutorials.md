@@ -3,8 +3,8 @@
 # Tutorials
 
 ### Basic Beginning Information
-* [How to Wiki](How-to-Wiki)  
-* [How to Git](How-to-Git)  
+* [How to Edit the Wiki](How-to-Wiki)  
+* [How to Git](How-to-Git) (using command prompt to clone projects)
 
 ### Programming/RoboRio
 * [How to Program the RoboRio](How-to-Program-the-RoboRio)   
