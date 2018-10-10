@@ -5,7 +5,7 @@
 ### Understanding the GIT Flow
 
 
-### HOW TO GIT FETCH
+### HOW TO GET A REPOSITORY (GIT FETCH)
 After navigating to the local directory of the repository, the typical sequence of commands:
 +   get latest from the remote reposiory `git fetch`
 +   check out the local repository `git checkout`
@@ -13,7 +13,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   "when you don't want to commit changes but want to fetch and pull" code  
     `git reset --hard origin/master`
 
-### HOW TO GIT PUSH
+### HOW TO COMMIT CHANGES (GIT PUSH)
 +   add changes to local repository `git add .`
 +   commit changes 
    
