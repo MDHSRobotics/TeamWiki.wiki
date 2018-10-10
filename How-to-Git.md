@@ -31,7 +31,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   pushing changed to the remote repository
     `git push`
 
-### HOW TO PULL A SPECIFIC BRANCH
+### How to use the Github Branch System
 + `git checkout branchname` switches to branch branchname
 + `git clone -b branchname` pulls branch branchname
 
