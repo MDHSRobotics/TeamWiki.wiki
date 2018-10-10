@@ -4,7 +4,7 @@
 
 ### Basic Beginning Information
 * [How to Edit the Wiki](How-to-Wiki)  
-* [How to Git](How-to-Git) (using command prompt to clone projects)
+* [How to Git](How-to-Git)
 
 ### Programming/RoboRio
 * [How to Program the RoboRio](How-to-Program-the-RoboRio)   
