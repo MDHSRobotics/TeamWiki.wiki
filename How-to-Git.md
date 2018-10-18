@@ -39,7 +39,7 @@ After navigating to the local directory of the repository, the typical sequence 
 +   pushing changed to the remote repository
     `git push`
 
-### HOW TO USE THE BRANCH SYSTEM
+### [HOW TO USE THE BRANCH SYSTEM (Extensive Tutorial)](https://github.com/MDHSRobotics/TeamWiki/wiki/How-to-use-the-GitHub-Branch-System)
 
 
 ### Other Stuff
