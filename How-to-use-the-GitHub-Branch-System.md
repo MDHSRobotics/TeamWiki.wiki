@@ -22,7 +22,7 @@ You must open on your computer:
 
 + `git checkout -b branchname` creates a new branch (remember to check what branch from which you are branching off.  If you want to make a different variation of the master, make sure the branch is the master version in git bash.  You can also name this branch whatever you want)
 
-You can edit the code however you want.  After, make you upload your branch to GitHub.
+You can edit the code however you want.  After, make you upload your branch to GitHub. You should know your login before performing this step.
 
 + `git push origin branchname` to finalize changes in GitHub
 
@@ -37,6 +37,6 @@ You can edit the code however you want.  After, make you upload your branch to G
 + `git clone -b branchname` pulls branch branchname
 
 
-4. To make anymore commits
+4. To make anymore commits (do this before pushing code)
 
-+ `git commit -m branchname`
++ `git commit branchname`
