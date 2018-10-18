@@ -2,7 +2,7 @@
 1. While in Eclipse, check the end of your program for something like this.  TestingProgram [TestingProgram master]
 The first "TestingProgram" is the name of the current project.  The second "TestingProgram" is the name of the project on GitHub.  The "master" is the branch.
 2. When you first create a project, there is only one version of it.  However, if you want someone to work on it without messing up the original, then you would create a branch.  At this point, there would be the master (the main code) and a variation (lets call this 1A).  This can continue from the master code.  Meaning there can be a 2A, 3A, etc.  This can also spread out from 1A, meaning there can potentially be 1B, 1C, etc.  
-3.  This can get confusing, so when working on a project, it's important that you pay attention to what branch you are editing.  The tutorial below will provide all that you need.  (since Phi wrote it)
+3.  This can get confusing, so when working on a project, it's important that you pay attention to what branch you are editing.  The tutorial below will provide all that you need.
 
 ## Before creating a new branch
 You must open on your computer:
