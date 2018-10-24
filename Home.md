@@ -8,9 +8,9 @@
 
 ## Information
 
-### [Repositories](https://github.com/MDHSRobotics)
+### [GitHub Repositories](https://github.com/MDHSRobotics)
 
-### [References](References)
+### [Reference Material](References)
 
 ### [Tools](Tools)
 
