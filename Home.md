@@ -14,6 +14,9 @@
 
 ### [Tools](Tools)
 
-### [Trello](https://trello.com/monarchrobotics/home)
+## Links
 
 ### [GitHub Repositories](https://github.com/MDHSRobotics)
+
+### [Trello](https://trello.com/monarchrobotics/home)
+
