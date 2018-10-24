@@ -1,10 +1,10 @@
 # MDHS Robotics Team Wiki
 
-## Schedule:
+## Schedule
 
-| **Off Season** |Tuesdays and Thursdays - 3:00-6:00| 
+| **Off Season** |Tuesdays, Thursdays: 3:00 - 6:00| 
 |:---: | :--- |
-| **Season** |**Tuesdays, Thursdays - to be decided**|
+| **Season** |**Tuesdays, Thursdays: to be decided**|
 
 ## Information
 
