@@ -12,11 +12,11 @@
 
 ### [Tutorials](Tutorials)
 
-### [Tools](Tools)
-
 ## Links
 
 ### [GitHub Repositories](https://github.com/MDHSRobotics)
+
+### [Tools](Tools)
 
 ### [Trello](https://trello.com/monarchrobotics/home)
 
