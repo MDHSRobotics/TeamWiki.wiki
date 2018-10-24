@@ -15,7 +15,7 @@ In order to make the Team Wiki easy to use and navigate, the following practices
 
    +    example, this page:   
 
-      `[Wiki Best Practices](Wiki Best Practices)`
+      `[Wiki Best Practices](Wiki-Best-Practices)`
 
    +    example, 2016 FRC Control System:  
 
