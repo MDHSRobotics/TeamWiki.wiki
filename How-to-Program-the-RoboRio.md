@@ -27,7 +27,7 @@ Create a document in the project created for the robot detailing the subsystems 
 ## Implement Robot
 To implement your robot, you will likely have to implement custom subsystems and commands specific to your purpose.  
 
-###Implementing a custom Subsystem
+### Implementing a custom Subsystem
 To implement a custom subsystem, create a class that extends MDSubsystem.  Below is an example:
 
 ```java
@@ -73,7 +73,7 @@ After your class is implemented, add it to the robot and configure it in the con
 		);
 ```
 
-###Implementing a custom Command
+### Implementing a custom Command
 To implement a custom command create a class that extends MDCommand.  Below is an example:
 
 ```java
