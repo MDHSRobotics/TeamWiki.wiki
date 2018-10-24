@@ -39,4 +39,4 @@ In order to make the Team Wiki easy to use and navigate, the following practices
    + Navigation works as expected
    + Markdown works as expected
 
-[New Page](My New Page)
+[New Page](My-New-Page)
