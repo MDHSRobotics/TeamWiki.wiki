@@ -32,6 +32,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Robot Builder](http://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
 * [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
 * [FRC WPI Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+* [Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/Subsystems%20and%20Commands.pdf)
 * [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/Joystick%20Mappings.pdf)
 
 ### Electrical
