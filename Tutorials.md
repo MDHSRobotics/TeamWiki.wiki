@@ -32,7 +32,6 @@
 * [Installing Codelite IDE on a Ubuntu version 16.04](Installing-Codelite-IDE-on-a-Ubuntu-version-16.04)
 * [Rebuilding the Tegra kernel to support CP201x driver](Rebuilding-the-Tegra-kernel-to-support-CP201x-driver)
 * [Installing and Updating National Instruments Software](http://wpilib.screenstepslive.com/s/4485/m/13810/l/599669-installing-the-frc-2017-update-suite-all-languages)
-* [How to Install a Virus](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ### Candidate Tutorials
 
 * How to plan and manage teams using Trello 
