@@ -11,6 +11,7 @@ You must open on your computer:
 + Command Prompt
 
 ## The Tutorial
+[click here to learn how to compare commits](https://github.com/MDHSRobotics/TeamWiki/blob/master/Tutorial%20-%20Git%20in%20Eclipse%20-%20Comparing%20Commits.pdf)
 1. Use the previous tutorial to clone the project into eclipse then check the tag at the end to see what version you want to edit.  Considering that the branch is the master/main branch [example](https://github.com/MDHSRobotics/TeamWiki/blob/master/master%20snippet.JPG)
 2. In Eclipse when you look at the Project Explorer, you should see something along the lines of TestingProgram [TestingProgram master].  Check above for explanation on the naming.
 3. You can then make changes to the code however you want.
