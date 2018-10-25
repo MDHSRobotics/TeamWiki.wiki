@@ -22,7 +22,7 @@ After navigating to the local directory of the repository, the typical sequence 
     `git reset --hard origin/master`
 
 ### HOW TO COMMIT CHANGES TO CODE(GIT PUSH)
-[click here to learn how to compare commits](https://github.com/MDHSRobotics/TeamWiki/blob/master/Tutorial%20-%20Git%20in%20Eclipse%20-%20Comparing%20Commits.pdf)
+
 (note: be aware what branch you are committing to. for more info click [here](https://github.com/MDHSRobotics/TeamWiki/blob/master/Tutorial%20-%20Git%20in%20Eclipse%20-%20Committing%20Changes.pdf)) 
 +   add changes to local repository `git add .`
 +   commit changes 
