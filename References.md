@@ -34,6 +34,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC WPI Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/Subsystems%20and%20Commands.pdf)
 * [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/Joystick%20Mappings.pdf)
+* [Git Cheat Sheet](https://github.com/MDHSRobotics/TeamWiki/blob/master/git-cheat-sheet.pdf) 
 
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
