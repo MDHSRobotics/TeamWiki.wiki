@@ -17,7 +17,7 @@
 After navigating to the local directory of the repository, the typical sequence of commands:
 +   get latest from the remote repository `git fetch`
 +   check out the local repository `git checkout`
-+   do some work, e.g. add, edit or remove files as needed
++   do some work, e.g. add, edit or remove files as needed.  "Stash" to hold onto any changes you might want to use in the future.
 +   "when you don't want to commit changes but want to fetch and pull" code  
     `git reset --hard origin/master`
 
