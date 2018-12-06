@@ -10,7 +10,7 @@ You must open on your computer:
 + Git Bash
 + Command Prompt
 
-## The Tutorial
+## The Tutorial Part 1
 * [click here to learn how to compare commits](https://github.com/MDHSRobotics/TeamWiki/blob/master/Tutorial%20-%20Git%20in%20Eclipse%20-%20Comparing%20Commits.pdf)
 * [click here to learn how to delete a branch](https://github.com/MDHSRobotics/TeamWiki)
 * [importing a Project]
@@ -21,7 +21,7 @@ You must open on your computer:
 4. Next open up 'git bash' and 'command prompt' and on both navigate to the folder where your projects are (the folder where TestingProgram resides).
 5. From here you can commit normally to the main branch, but beware that the rest of the code in the other branches will be affected.
 
-## Tutorial Part 2
+## The Tutorial Part 2
 1. Now that the master branch is changed to your liking, say that you want to create a branch.  For our example, say the name of the new branch is called "TestingProgramV1." Use git bash to create the branch.
 
 + `git checkout -b branchname` creates a new branch (remember to check what branch from which you are branching off.  If you want to make a different variation of the master, make sure the branch is the master version in git bash.  You can also name this branch whatever you want)
