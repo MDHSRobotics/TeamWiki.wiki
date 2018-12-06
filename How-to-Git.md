@@ -2,7 +2,7 @@
 
 # How to Git
 
-### [UNDERSTANDING THE GIT FLOW](https://github.com/MDHSRobotics/TeamWiki/blob/master/GIT%20flow.png)
+### [GIT FLOW DIAGRAM](https://github.com/MDHSRobotics/TeamWiki/blob/master/GIT%20flow.png)
 
 ### HOW TO CLONE A REPOSITORY
 1. First go to the project you want to clone in GitHub and make sure its the master branch.  From there copy the link of the project on the side.
