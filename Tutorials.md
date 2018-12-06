@@ -3,13 +3,13 @@
 # Tutorials
 
 ### Basic Beginning Information
-* [How to Edit the Wiki](How-to-Wiki)  
 * [How to Git](How-to-Git)
+* [How to Edit the Wiki](How-to-Wiki)  
+* [How to set up a computer for programming](https://github.com/MDHSRobotics/TeamWiki/wiki/How-to-set-up-a-computer-for-programming)
 
 ### Programming/RoboRio
 * [How to Program the RoboRio](How-to-Program-the-RoboRio)   
 * [How to Use Arduino to Extend RoboRio](How-to-Use-Arduino-to-Extend-RoboRio)
-* [How to set up a computer for programming](https://github.com/MDHSRobotics/TeamWiki/wiki/How-to-set-up-a-computer-for-programming)
 * [How to SSH and SFTP into the RoboRio](How-to-SSH-and-SFTP-into-the-RoboRio)
 * [Commands For Debugger in Eclipse](https://github.com/MDHSRobotics/TeamWiki/blob/master/Debugging%20a%20robot%20program%20-%20Summary.pdf)
 
