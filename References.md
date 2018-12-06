@@ -12,7 +12,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Pros and Cons of Each Wheel type](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-each-wheel-type)
 * [Types of Drive Trains Advantages/Disadvantages](https://github.com/MDHSRobotics/TeamWiki/wiki/Pros-Cons-of-Different-Drive-configurations)
 * [Mechanical Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Mechanical-Components)
-* [Torque vs. Speed Tradeoffs](Torque-vs.-Speed-Tradeoffs) (Ralph Gastelum)
+* [Torque vs. Speed Tradeoffs](Torque-vs.-Speed-Tradeoffs)
 * [Best Practices](https://github.com/MDHSRobotics/TeamWiki/wiki/Best-Practices)
 ### CAD/3D-Printing
 * [Filament Printing Temperatures](https://github.com/MDHSRobotics/TeamWiki/wiki/3D-Printing-Filaments-Temperature)
@@ -40,12 +40,13 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
 * [Pneumatics](https://github.com/MDHSRobotics/TeamWiki/wiki/Pneumatics)
 * [Pneumatic Actuators](Pneumatic-Actuators) (Matt Sanchez)
+
 ### Business
+* Funding Source Website
 
 ### Researched Information
 * [Closed Loop vs. Open Loop Motion Control](Closed-Loop-vs.-Open-Loop-Motion-Control)
 * [PID Control Loop](https://github.com/MDHSRobotics/TeamWiki/wiki/PID%20Control%20Loop)
-
 * [Pros and Cons of each wheel type](Pros-Cons-of-each-wheel-type) (Pearl)
 * [Gyro Sensors](Gyro-Sensors) (Stacy Phan)
 * [Limit Switch Sensors](Limit-Switch-Sensors) (Josh Mock)
