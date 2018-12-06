@@ -9,11 +9,11 @@
 
 2. From there open your command prompt then navigate to the directory where your projects are kept.  Usually a folder called repository.  
 
-3. From there type the command "git clone [url]".  Fill in GitHub username and password if required.
+3. From there type the command `git clone [url]`.  Fill in GitHub username and password if required.
 
 4. Done.  The project should be in your directory now.  To import, open eclipse, click file at the top, click import, click "existing projects into workspace", then select your project, then import.
 
-### HOW TO GET CODE(GIT FETCH)
+### HOW TO GET CODE (GIT FETCH)
 After navigating to the local directory of the repository, the typical sequence of commands:
 +   get latest from the remote repository `git fetch`
 +   check out the local repository `git checkout`
