@@ -14,7 +14,7 @@
 * [Commands For Debugger in Eclipse](https://github.com/MDHSRobotics/TeamWiki/blob/master/Debugging%20a%20robot%20program%20-%20Summary.pdf)
 
 
-### Other Tutorials
+### Special Purpose Tutorials
 * [How to enable a user account to use USB in Linux](How-to-enable-a-user-account-to-use-USB-in-Linux)
 * [OpenCV Tutorial](http://opencv-java-tutorials.readthedocs.io/en/latest/index.html)
 * [How to use JNI to call a native DLL from a Java program](How-to-use-JNI-to-call-a-native-DLL-from-a-Java-program)
@@ -32,11 +32,13 @@
 * [Installing Codelite IDE on a Ubuntu version 16.04](Installing-Codelite-IDE-on-a-Ubuntu-version-16.04)
 * [Rebuilding the Tegra kernel to support CP201x driver](Rebuilding-the-Tegra-kernel-to-support-CP201x-driver)
 * [Installing and Updating National Instruments Software](http://wpilib.screenstepslive.com/s/4485/m/13810/l/599669-installing-the-frc-2017-update-suite-all-languages)
+
 ### Candidate Tutorials
+
+* How to tailor the MDConsole to your robot (High Priority)
 
 * How to plan and manage teams using Trello 
 * How to post questions on Chief Delphi
-* How to tailor the MDConsole to your robot
 * How to analyze telemetry information
 * How to use a PID Controller to have better control over actuators and motors
 
