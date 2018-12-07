@@ -10,6 +10,7 @@
 ***
 
 # Kickoff Documentation 
+* [Click Here](https://github.com/MDHSRobotics/TeamWiki/wiki/Kickoff-Documentation)
 
 ***
 
