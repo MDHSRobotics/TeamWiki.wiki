@@ -8,17 +8,17 @@
 
 ## Information
 
-### [Reference Material](References)
+#### [Reference Material](References)
 
-### [Tutorials](Tutorials)
+#### [Tutorials](Tutorials)
 
 ## Links
 
-### [GitHub Repositories](https://github.com/MDHSRobotics)
+#### [GitHub Repositories](https://github.com/MDHSRobotics)
 
-### [Trello](https://trello.com/monarchrobotics/home)
+#### [Trello](https://trello.com/monarchrobotics/home)
 
-### [Tools](Tools)
+#### [Tools](Tools)
 
 
 
