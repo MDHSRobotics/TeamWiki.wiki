@@ -1,24 +1,24 @@
 # MDHS Robotics Team Wiki
 
-## Schedule
+# Schedule
 
 | **Off Season** |Tuesdays, Thursdays: 3:00 - 6:00| 
 |:---: | :--- |
 | **Season** |**Tuesdays, Thursdays: to be decided**|
 
-## Information
+# Information
 
-#### [Reference Material](References)
+### [Reference Material](References)
 
-#### [Tutorials](Tutorials)
+### [Tutorials](Tutorials)
 
-## Links
+# Links
 
-#### [GitHub Repositories](https://github.com/MDHSRobotics)
+### [GitHub Repositories](https://github.com/MDHSRobotics)
 
-#### [Trello](https://trello.com/monarchrobotics/home)
+### [Trello](https://trello.com/monarchrobotics/home)
 
-#### [Tools](Tools)
+### [Tools](Tools)
 
 
 
