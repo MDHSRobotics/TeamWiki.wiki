@@ -10,22 +10,17 @@
 ***
 
 # Kickoff Documentation 
-* [Click Here](https://github.com/MDHSRobotics/TeamWiki/wiki/Kickoff-Documentation)
+### [Click Here](https://github.com/MDHSRobotics/TeamWiki/wiki/Kickoff-Documentation)
 
 ***
 
 # Information
-
 ### [Reference Material](References)
-
 ### [Tutorials](Tutorials)
 
 # Links
-
 ### [GitHub Repositories](https://github.com/MDHSRobotics)
-
 ### [Trello](https://trello.com/monarchrobotics/home)
-
 ### [Tools](Tools)
 
 
