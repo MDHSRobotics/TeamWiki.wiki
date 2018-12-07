@@ -62,11 +62,6 @@ Students are assigned specific topics to research and import into the GitHub to 
 
 # Other Information
 
-### Kickoff Documentation
-
-* [Game Manual](https://firstfrc.blob.core.windows.net/frc2017/Manual/2017FRCGameSeasonManual.pdf)
-* [FIRST Steamworks Resource Library](http://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
-
 ### Team Documentation
 
 * [Introduction to Programming - Part 1](Introduction-to-Programming---Part-1)
