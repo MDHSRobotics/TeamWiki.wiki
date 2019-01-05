@@ -5,7 +5,7 @@
 | **Off Season** |Tuesdays, Thursdays: 3:00 - 6:00| 
 |:---: | :--- |
 | **Season** |**Tuesdays, Thursdays: 3:00 - 7:00**|
-|**       ** |**Saturdays: 9:00 - 1:00**|
+|**Season** |**Saturdays: 9:00 - 1:00**|
 
 
 ***
