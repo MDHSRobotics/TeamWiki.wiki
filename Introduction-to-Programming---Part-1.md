@@ -5,7 +5,7 @@
 ###Objective
 The objective of this document is to help orient those who are new to programming by introducing basic concepts and tools necessary for programming a FRC robot.
 
-### 1. Control System Kick-off [(.ppt)](https://github.com/MDHSRobotics/TeamWiki/blob/master/competitions/2017 FRC/MD%20Robotics%202016%20Control%20System%20Kick%20Off%20Fall%202016.pptx)|[(HTML slides)](Control System Kick-off - Fall 2016)
+### 1. Control System Kick-off [(.ppt)](https://github.com/MDHSRobotics/TeamWiki/blob/master/competitions/2017%20FRC/MD%20Robotics%202016%20Control%20System%20Kick%20Off%20Fall%202016.pptx)|[(HTML slides)](Control System Kick-off - Fall 2016)
 ### 2. What is programming?
    * [Why Learn To Code?](https://youtu.be/nKIu9yen5nc)
    * [What is Computer Programming?](https://www.brainpop.com/technology/computerscience/computerprogramming/)
