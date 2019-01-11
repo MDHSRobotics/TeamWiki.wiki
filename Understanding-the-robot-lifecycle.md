@@ -2,7 +2,7 @@
 
 #Understanding the robot lifecycle
 
-![Robot Lifecycle State Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/robot%20licycle.png)
+![Robot Lifecycle State Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/robot%20licycle.png)
 The robot goes through the following lifecycle prescribed by the FRC framework.  When the robot powers up, it executes the code in the robotInit() method.  This is where the initial robot initialization should be placed.  In our framework, the code in the configureRobot() and configureOI() methods is called when the robot is in this state.
 
 The robot has 4 main states:
