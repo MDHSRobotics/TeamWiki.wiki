@@ -6,7 +6,7 @@
 While the FRC Java framework is very good and very flexible, the flexibility and limitless options can make learning and understanding the framework very difficult.  The concepts communicated in this document are best practices learned from the experience of a couple of seasons that will hopefully simplify and better organize the control system components and accelerate the process of learning how to develop a robot control system.  In some cases, these may contradict some of the examples provided by FRC or Chief Delphi.  As is often the case in software development, there is not necessarily only 1 right way to do things.  Contradicting sources may simply be showing an equally effective alternative approach to achieve a task.  
 
 ###Reference
-[FRC Control System](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/2016_CS_Layout.jpg)
+[FRC Control System](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/2016_CS_Layout.jpg)
 
 ###Overview
 __Robot__ - Robot is the highest level entity in the control system.  A robot can have the following:
