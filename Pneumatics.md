@@ -14,7 +14,7 @@ By opening up the circuit board (please use the manual and know how to put it ba
 
 
 ## Example Wiring from 2017 Season
-![](https://raw.githubusercontent.com/MDHSRobotics/TeamWiki/master/images/2017%20pneumatics.png)
+![](https://raw.githubusercontent.com/MDHSRobotics/TeamWiki/master/diagrams/2017%20pneumatics.png)
 
 
 
@@ -31,17 +31,17 @@ https://stcvalve.com/STC-DOWNLOAD/SOP-2V025.pdf
 ![Picture 1](IMG_0530.JPG)
 
 
-![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsAirtank.jpeg)
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/photos/PneumaticsAirtank.jpeg)
 
-![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsTopview.jpeg)
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/photos/PneumaticsTopview.jpeg)
 
-![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsSolenoid.jpeg)
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/photos/PneumaticsSolenoid.jpeg)
 
-![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsCompressor.jpeg)
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/photos/PneumaticsCompressor.jpeg)
 
-![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsBoard.jpeg)
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/photos/PneumaticsBoard.jpeg)
 
-![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/PneumaticsAll.jpeg)
+![](https://github.com/MDHSRobotics/TeamWiki/blob/master/photos/PneumaticsAll.jpeg)
 
 ## Overview
 
