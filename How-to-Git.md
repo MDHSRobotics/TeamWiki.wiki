@@ -2,7 +2,7 @@
 
 # How to Git
 
-### [GIT FLOW DIAGRAM](https://github.com/MDHSRobotics/TeamWiki/blob/reference/GIT%20flow.png)
+### [GIT FLOW DIAGRAM](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/GIT%20flow.png)
 
 ### HOW TO CLONE A REPOSITORY
 1. First go to the project you want to clone in GitHub and make sure its the master branch.  From there copy the link of the project on the side.
@@ -23,7 +23,7 @@ After navigating to the local directory of the repository, the typical sequence 
 
 ### HOW TO COMMIT CHANGES TO CODE(GIT PUSH)
 
-(note: be aware what branch you are committing to. for more info click [here](https://github.com/MDHSRobotics/TeamWiki/blob/training/Tutorial%20-%20Git%20in%20Eclipse%20-%20Committing%20Changes.pdf)) 
+(note: be aware what branch you are committing to. for more info click [here](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Tutorial%20-%20Git%20in%20Eclipse%20-%20Committing%20Changes.pdf)) 
 +   add changes to local repository `git add .`
 +   commit changes 
    
