@@ -15,7 +15,7 @@ FRC already uses service discover.  This is what enables the [driver station](ht
 In both of these cases, one of the challenges is determining the communication settings of the robot in order to connect to it due to DHCP.  Service Discovery can address this challenge by letting the various additions to the robot discover each other and automatically configure themselves to connect to one another. 
 
 ###Overview
-![Service Discovery Overview Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Service%20Discovery.png)
+![Service Discovery Overview Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/Service%20Discovery.png)
 
 ###Sequence Diagram
 ![Service Discovery Sequence Diagram](https://github.com/MDHSRobotics/TeamWiki/blob/4e9ba750562e40318451caddc89acfee33fdef7c/images/Service%20Discovery%20Sequence%20Diagram.png)
