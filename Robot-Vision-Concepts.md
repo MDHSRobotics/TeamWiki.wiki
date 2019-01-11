@@ -19,7 +19,7 @@ The key components of any robot vision system are:
 * __Streaming Server__ Component that transmits video streams to a viewer and/or other components
 * __Viewer__ Component that is used to decode and display the content of a video stream on a screen
 
-![RobotVision Conceptual Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/RobotVision%20Conceptual%20Architecture.png)
+![RobotVision Conceptual Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/RobotVision%20Conceptual%20Architecture.png)
 
 Image processing and encoding can be performed either on the robot or on the driver station.  There are many possible topologies, see [](). 
 
@@ -47,7 +47,7 @@ There are several good products that can be used:
 ### Simple Option
 A simple option, used by team 0116 and some other teams in Blue Alliance is to use mjpg-streamer. 
 
-![mjpeg-streamer option](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/mjpg-streamer%20option.png)
+![mjpeg-streamer option](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/mjpg-streamer%20option.png)
 
 In this option, mjpeg-streamer is configured to use the opencv input plug-in.  The opencv input plug in allows the addition of a opencv fileter to implement image processing code.  Possible uses of this code are to implement augmented reality and overlay information that can be useful to the operator, transform to another view, like edge detection and feed into another process or possibly send information to the robot.  The output can be configured to stream the output in a few formats or capture the output to file. 
 
@@ -63,7 +63,7 @@ An ideal solution would enable additional features, such as
 
 These can more easily be implemented in a custom option.  The existing configuration and web sockets framework can be used to configure the robot process and solve the inter-process communications.  The console can be used to adjust image capture, processing and streaming settings.
 
-![Custom Robot Vision](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/custom%20option.png)
+![Custom Robot Vision](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/custom%20option.png)
 
 ##### Things to think about
 * [RobotPy opencv31 build for RoboRio announcement](https://robotpy.github.io/2016/01/09/RobotPy-2016-now-available/) 
