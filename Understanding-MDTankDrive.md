@@ -6,7 +6,7 @@ MDTankDrive is a custom tank drive implementation that was implemented in the 20
 
 The implementation is based on the [Tunable Linear Interpolated Drive](https://www.chiefdelphi.com/media/papers/2661?langid=2) Chief Delphi post
 
-* [Slideshow](https://github.com/MDHSRobotics/TeamWiki/blob/master/documents/arcade_interpolation_derivation_2012-08-17.pdf) explaining the derivation of the interpolation algorithm
+* [Slideshow](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/arcade_interpolation_derivation_2012-08-17.pdf) explaining the derivation of the interpolation algorithm
 
 * Implementation Pseudocode from [Tunable Linear Interpolated Drive](https://www.chiefdelphi.com/media/papers/2661?langid=2) Chief Delphi post
    ```java
@@ -67,8 +67,8 @@ end;
    ```
 
 ###Target Countours
-![Countour map for a=0.5, b=0.5](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/arcade%20contour%20map%20a%3D0.5%20b%3D0.5.png)
-![Countour map for a=0.25, b=0.4](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/arcade%20contour%20map%20a%3D0.25%20b%3D0.40.png)
+![Countour map for a=0.5, b=0.5](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/arcade%20contour%20map%20a%3D0.5%20b%3D0.5.png)
+![Countour map for a=0.25, b=0.4](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/arcade%20contour%20map%20a%3D0.25%20b%3D0.40.png)
 
 ###Calculated Countours
 
