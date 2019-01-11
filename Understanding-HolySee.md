@@ -5,7 +5,7 @@
 HolySee is Team4141's framework for vision processing.  It is designed to run on a separate co-processor, such as the Tegra TX1. 
 
 ## Block Architecture
-![HolySee Block Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Block%20Arch.png)
+![HolySee Block Architecture](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/CV%20Block%20Arch.png)
 
 The framework consists of 3 main components:
 
@@ -37,14 +37,14 @@ Core to the image processing solution is a high performance streaming pipeline a
 
 The CV pipeline is a configurable pipeline that enables multiple devices to be connected into the system. Currently cameras and LIDAR devices are supported. Each device can be configured into the pipeline with a few options:
 
-![camera segment](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Video_CV_Segment.png)
+![camera segment](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/Video_CV_Segment.png)
 note: highlighed components denotes custom components which are differentiated from gstreamer components.
 
    * __Cameras__ can be configured to have a raw video feed available for the operator to view
    * __Cameras__ can be configured to have an augmented reality view
    * __Cameras__ can be configured to have a custom appsink which can enable the computer vision system to interact directly with the robot
 
-![lidar segment](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/Lidar_CV_Segment.png)
+![lidar segment](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/Lidar_CV_Segment.png)
 note: highlighed components denotes custom components which are differentiated from gstreamer components.
 
    * __Lidars__ can be configured to have an augmented reality view
@@ -53,12 +53,12 @@ note: highlighed components denotes custom components which are differentiated f
 
 In the following example, a lidar and a camera are both connected in the system.  Each device is configured with each of the above features enabled.
 
-![CV Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV_Pipeline.png)
+![CV Pipeline](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/CV_Pipeline.png)
 
 ## Establishing connection with robot
 DNSSD is used to detect the presence of RoboRio and to announce HolySee as a video system to RoboRio.  HolySee initiates a connection to the robot.  After a connection is established, the sequence diagram below describes key interactions:
 
-   ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/images/CV%20Startup%20Sequence.png)
+   ![](https://github.com/MDHSRobotics/TeamWiki/blob/master/diagrams/CV%20Startup%20Sequence.png)
 
 
 #### see [CV Development](CVDevelopment) for details regarding developing required custom components.
