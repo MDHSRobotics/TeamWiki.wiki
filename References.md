@@ -34,9 +34,8 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Shuffleboard](http://wpilib.screenstepslive.com/s/currentCS/m/shuffleboard)
 * [FRC SmartDashboard](http://wpilib.screenstepslive.com/s/currentCS/m/smartdashboard)
 * [FRC Vision Processing](http://wpilib.screenstepslive.com/s/currentCS/m/vision)
-*
-
 * [FRC Robot Builder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
+*
 * [FRC Control System](http://wpilib.screenstepslive.com/s/4485)
 * [Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Subsystems%20and%20Commands.pdf)
 * [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/Joystick%20Mappings.pdf)
