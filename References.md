@@ -30,11 +30,12 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Driver Station](http://wpilib.screenstepslive.com/s/currentCS/m/driver_station)
 * [FRC Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
+* [FRC WPI Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
 * [FRC Shuffleboard](http://wpilib.screenstepslive.com/s/currentCS/m/shuffleboard)
 * [FRC SmartDashboard](http://wpilib.screenstepslive.com/s/currentCS/m/smartdashboard)
 * [FRC Vision Processing](http://wpilib.screenstepslive.com/s/currentCS/m/vision)
 *
-* [FRC Manual Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
+
 * [FRC Robot Builder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
 * [FRC Control System](http://wpilib.screenstepslive.com/s/4485)
 * [Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Subsystems%20and%20Commands.pdf)
