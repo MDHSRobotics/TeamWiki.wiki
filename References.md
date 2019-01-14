@@ -27,7 +27,6 @@ Students are assigned specific topics to research and import into the GitHub to 
 *
 *
 * [Phoenix Framework Document](https://github.com/CrossTheRoadElec/Phoenix-Documentation#installing-phoenix-framework-onto-your-frc-robot)
-* [Phoenix Java Doc](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
 * [Talon SRX Software Reference Manual](https://github.com/CrossTheRoadElec/Phoenix-Documentation/raw/master/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual.pdf)
 
 ### Programming
