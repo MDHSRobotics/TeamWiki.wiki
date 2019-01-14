@@ -26,12 +26,17 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
 
 ### Programming
+* [FRC Control System](http://wpilib.screenstepslive.com/s/currentCS)
+* [FRC Driver Station](http://wpilib.screenstepslive.com/s/currentCS/m/driver_station)
+* [FRC Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+* [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
+* [FRC Shuffleboard](http://wpilib.screenstepslive.com/s/currentCS/m/shuffleboard)
+* [FRC SmartDashboard](http://wpilib.screenstepslive.com/s/currentCS/m/smartdashboard)
+* [FRC Vision Processing](http://wpilib.screenstepslive.com/s/currentCS/m/vision)
+*
 * [FRC Manual Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
 * [FRC Robot Builder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
 * [FRC Control System](http://wpilib.screenstepslive.com/s/4485)
-* [FRC Robot Builder](http://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
-* [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
-* [FRC WPI Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * [Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Subsystems%20and%20Commands.pdf)
 * [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/Joystick%20Mappings.pdf)
 * [Git Cheat Sheet](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/git-cheat-sheet.pdf) 
