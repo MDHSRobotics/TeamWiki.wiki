@@ -18,11 +18,16 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Filament Printing Temperatures](https://github.com/MDHSRobotics/TeamWiki/wiki/3D-Printing-Filaments-Temperature)
 
 ### CTRE
-* [Technical Resources](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
+* [Phoenix Java Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java)
+* [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html)
+* [Phoenix Documentation (PDF)](https://media.readthedocs.org/pdf/phoenix-documentation/latest/phoenix-documentation.pdf)
+* [Phoenix Java Doc](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
+* [Talon SRX](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
+* [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
+*
+*
 * [Phoenix Framework Document](https://github.com/CrossTheRoadElec/Phoenix-Documentation#installing-phoenix-framework-onto-your-frc-robot)
 * [Phoenix Java Doc](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
-* [Phoenix Example Program](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages)
-* [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
 * [Talon SRX Software Reference Manual](https://github.com/CrossTheRoadElec/Phoenix-Documentation/raw/master/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual.pdf)
 
 ### Programming
