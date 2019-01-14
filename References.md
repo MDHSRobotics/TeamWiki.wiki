@@ -3,6 +3,31 @@
 # References
 
 Students are assigned specific topics to research and import into the GitHub to further assist the rest of the class. To post information, click the link on your topic and click on the Edit button at the top-right and post information. Make sure to cite any sources with the URL. [Here](ExampleInfo) is an example of a neatly formatted document.
+
+### Programming
+* [FRC Control System](http://wpilib.screenstepslive.com/s/currentCS)
+* [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
+* [FRC WPI Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
+* [FRC Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+* [FRC Robot Builder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
+* [FRC Driver Station](http://wpilib.screenstepslive.com/s/currentCS/m/driver_station)
+* [FRC Shuffleboard](http://wpilib.screenstepslive.com/s/currentCS/m/shuffleboard)
+* [FRC SmartDashboard](http://wpilib.screenstepslive.com/s/currentCS/m/smartdashboard)
+* [FRC Vision Processing](http://wpilib.screenstepslive.com/s/currentCS/m/vision)
+* [FRC Network Tables](http://wpilib.screenstepslive.com/s/currentCS/m/75361)
+*
+* [Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Subsystems%20and%20Commands.pdf)
+* [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/Joystick%20Mappings.pdf)
+* [Git Cheat Sheet](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/git-cheat-sheet.pdf) 
+
+### CTRE
+* [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html)
+* [Phoenix Documentation (PDF)](https://media.readthedocs.org/pdf/phoenix-documentation/latest/phoenix-documentation.pdf)
+* [Phoenix Java Doc](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
+* [Phoenix Java Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java)
+* [Talon SRX Technical Resources](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
+* [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
+
 ### Gyro 
 * [ADIS 16448 IMU MXP Board for FRC](https://ez.analog.com/b/engineering-mind/posts/adis16448-imu-mxp-board-for-first-robotics)
 * [ADIS and FRC](http://www.analog.com/en/landing-pages/001/first.html)
@@ -16,29 +41,6 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Best Practices](https://github.com/MDHSRobotics/TeamWiki/wiki/Best-Practices)
 ### CAD/3D-Printing
 * [Filament Printing Temperatures](https://github.com/MDHSRobotics/TeamWiki/wiki/3D-Printing-Filaments-Temperature)
-
-### CTRE
-* [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html)
-* [Phoenix Documentation (PDF)](https://media.readthedocs.org/pdf/phoenix-documentation/latest/phoenix-documentation.pdf)
-* [Phoenix Java Doc](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
-* [Phoenix Java Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java)
-* [Talon SRX Technical Resources](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
-* [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
-
-### Programming
-* [FRC Control System](http://wpilib.screenstepslive.com/s/currentCS)
-* [FRC Java Programming](http://wpilib.screenstepslive.com/s/currentCS/m/java)
-* [FRC WPI Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
-* [FRC Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
-* [FRC Robot Builder](https://wpilib.screenstepslive.com/s/currentCS/m/robotbuilder)
-* [FRC Driver Station](http://wpilib.screenstepslive.com/s/currentCS/m/driver_station)
-* [FRC Shuffleboard](http://wpilib.screenstepslive.com/s/currentCS/m/shuffleboard)
-* [FRC SmartDashboard](http://wpilib.screenstepslive.com/s/currentCS/m/smartdashboard)
-* [FRC Vision Processing](http://wpilib.screenstepslive.com/s/currentCS/m/vision)
-*
-* [Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Subsystems%20and%20Commands.pdf)
-* [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/Joystick%20Mappings.pdf)
-* [Git Cheat Sheet](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/git-cheat-sheet.pdf) 
 
 ### Electrical
 * [Wiring and Components](https://github.com/MDHSRobotics/TeamWiki/wiki/Basic-Electrical-Components-and-Wiring-Diagram)
