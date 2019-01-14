@@ -17,6 +17,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Network Tables](http://wpilib.screenstepslive.com/s/currentCS/m/75361)
 * [FRC Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Subsystems%20and%20Commands.pdf)
 * [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
+* [OpenCV website](https://opencv.org/)
 * [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/Joystick%20Mappings.pdf)
 * [Git Cheat Sheet](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/git-cheat-sheet.pdf) 
 
