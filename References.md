@@ -24,9 +24,6 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Phoenix Java Doc](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
 * [Talon SRX](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
 * [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
-*
-*
-* [Talon SRX Software Reference Manual](https://github.com/CrossTheRoadElec/Phoenix-Documentation/raw/master/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual.pdf)
 
 ### Programming
 * [FRC Manual Programming](https://wpilib.screenstepslive.com/s/currentCS/m/java/c/88898)
