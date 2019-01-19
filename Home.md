@@ -16,7 +16,7 @@
 ***
 
 # Information
-### [Reference Material](References)
+### [References](References)
 ### [Tutorials](Tutorials)
 
 # Links
