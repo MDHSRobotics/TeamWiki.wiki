@@ -2,10 +2,15 @@
 
 ~~- Eclipse + FRC Plugins~~
 - Git
-- FRC Update Suite/Driver Station
+- FRC Update Suite/Driver Station (make sure its updated to current year)
 - CTRE Toolsuite
 - Visual Studios Code
 - Git Kraken
+
+## New Software
+As of FRC Deep Space 2019, we will be using Visual Studios in place of Eclipse.  Git Kraken is another software for viewing branches and pushing/pulling updated code.
+These can be downloaded by simply Googling them.  
+
 
 ## Installing
 Eclipse, the FRC Plugins, and FRC Update suite can be found [here.](http://wpilib.screenstepslive.com/s/currentCS/m/getting_started)
