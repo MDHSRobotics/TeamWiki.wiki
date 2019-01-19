@@ -11,7 +11,7 @@
 * [How to Program the RoboRio](How-to-Program-the-RoboRio)   
 * [How to Use Arduino to Extend RoboRio](How-to-Use-Arduino-to-Extend-RoboRio)
 * [How to SSH and SFTP into the RoboRio](How-to-SSH-and-SFTP-into-the-RoboRio)
-~~* [Commands For Debugger in Eclipse] (https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Debugging%20a%20robot%20program%20-%20Summary.pdf) ~~ obsolete
+* ~~[Commands For Debugger in Eclipse] (https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Debugging%20a%20robot%20program%20-%20Summary.pdf) ~~ obsolete
 
 
 ### Special Purpose Tutorials
