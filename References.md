@@ -54,7 +54,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ### Researched Information
 * [Closed Loop vs. Open Loop Motion Control](Closed-Loop-vs.-Open-Loop-Motion-Control)
 * [PID Control Loop](https://github.com/MDHSRobotics/TeamWiki/wiki/PID%20Control%20Loop)
-* [Pros and Cons of each wheel type](Pros-Cons-of-each-wheel-type) (Pearl)
+* [Differences between Mecanum vs. Tank Wheels](Pros-Cons-of-each-wheel-type)
 * [Gyro Sensors](Gyro-Sensors) (Stacy Phan)
 * [Limit Switch Sensors](Limit-Switch-Sensors) (Josh Mock)
 * [Rotary Encoders](Rotary-Encoders) (Kevin)
