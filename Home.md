@@ -7,15 +7,8 @@
 | **Season** |**Tuesdays, Thursdays: 3:00 - 7:00**|
 |**Season** |**Saturdays: 9:00 - 1:00**|
 
-
-***
-
-# Kickoff Documentation 
-### [Click Here](https://github.com/MDHSRobotics/TeamWiki/wiki/Kickoff-Documentation)
-
-***
-
 # Information
+### [2019 Kickoff Documentation](https://github.com/MDHSRobotics/TeamWiki/wiki/Kickoff-Documentation)
 ### [References](References)
 ### [Tutorials](Tutorials)
 
