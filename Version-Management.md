@@ -5,7 +5,7 @@ The following table lists the latest approved versions of software, tools, drive
 As of: February 2, 2019
 
 | Component     | Current Version| Release Date| How to Check | How to update |
-| ------------- |:--------------:|:-----------:|--------------|---------------|
+| ------------- |:--------------:|:-----------:|:--------------|:---------------|
 | RoboRio image | v13  | 1/17/19      | RoboRio Imaging Tool | RoboRio Imaging Tool |
 | FRC LabView Update | 2019.1.0 | 1/17/19 | Driver Station - Diagnostics tab | http://www.ni.com/download/first-robotics-software-2017/7904/en/|
 | WPILib      | 2019.2.1|  1/14/19      | ?? | https://github.com/wpilibsuite/allwpilib/releases |
