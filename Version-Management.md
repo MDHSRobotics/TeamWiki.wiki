@@ -1,8 +1,13 @@
-Latest versions of software, tools, drivers, etc.
+# Version Management
+
+The following table lists the latest versions of software, tools, drivers, etc. used by the MD Robotics team
+
+As of: February 2, 2019
 
 | Component     | Current Version| Release Date| How to Check | How to update |
 | ------------- |:--------------:|:-----------:|--------------|---------------|
-| RoboRio image | v13  | 1/17/19      | roboRio Imaging Tool | roboRio Imaging Tool |
+| RoboRio image | v13  | 1/17/19      | RoboRio Imaging Tool | RoboRio Imaging Tool |
 | FRC LabView Update | 2019.1.0 | 1/17/19 | ?? | http://www.ni.com/download/first-robotics-software-2017/7904/en/|
 | WPILib      | 2019.2.1|  1/14/19      | ?? | https://github.com/wpilibsuite/allwpilib/releases |
+| ADIS16448 RoboRio driver | 2019-r1 | 1/11/19 | ?? | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
 
