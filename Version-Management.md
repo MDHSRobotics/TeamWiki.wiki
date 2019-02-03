@@ -1,6 +1,6 @@
 # Version Management
 
-The following table lists the latest versions of software, tools, drivers, etc. used by the MD Robotics team
+The following table lists the latest approved versions of software, tools, drivers, etc. used by the MD Robotics team
 
 As of: February 2, 2019
 
@@ -10,4 +10,6 @@ As of: February 2, 2019
 | FRC LabView Update | 2019.1.0 | 1/17/19 | ?? | http://www.ni.com/download/first-robotics-software-2017/7904/en/|
 | WPILib      | 2019.2.1|  1/14/19      | ?? | https://github.com/wpilibsuite/allwpilib/releases |
 | ADIS16448 RoboRio driver | 2019-r1 | 1/11/19 | ?? | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
+| CTRE Phoenix Framework | v5.12.0.1 | 1/3/19 | ?? | http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources |
+| Talon SRX firmware | ?? | ?? | ?? | ?? |
 
