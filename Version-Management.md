@@ -11,5 +11,5 @@ As of: February 2, 2019
 | WPILib      | 2019.2.1|  1/14/19      | ?? | https://github.com/wpilibsuite/allwpilib/releases |
 | ADIS16448 RoboRio driver | 2019-r1 | 1/11/19 | ?? | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
 | CTRE Phoenix Framework | v5.12.0.1 | 1/3/19 | ?? | http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources |
-| Talon SRX firmware | ?? | ?? | ?? | ?? |
+| Talon SRX firmware | 4.15 CRF | ?? | Phoenix Tuner | https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources |
 
