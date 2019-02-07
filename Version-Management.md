@@ -10,6 +10,7 @@ As of: February 2, 2019
 | FRC LabView Update | 2019.1.0 | 1/17/19 | Driver Station / Diagnostics | http://www.ni.com/download/first-robotics-software-2017/7904/en/|
 | WPILib      | 2019.2.1|  1/14/19      | ?? | https://github.com/wpilibsuite/allwpilib/releases |
 | ADIS16448 RoboRio driver | 2019-r1 | 1/11/19 | ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
-| CTRE Phoenix Framework | v5.12.0.1 | 1/3/19 | ?? | http://www.ctr-electronics.com/hro.html#product_tabs_technical_resources |
-| Talon SRX firmware | 4.15 CRF | ?? | Phoenix Tuner | https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources |
+| CTRE Phoenix Framework | v15.3 | 2/1/19 | ?? | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
+| Talon SRX firmware | 4.15 CRF | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
+| CTRE Tuner | v1.2 | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
 
