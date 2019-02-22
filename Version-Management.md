@@ -8,9 +8,9 @@ As of: February 2, 2019
 | ------------- |:--------------:|:-----------:|:--------------|:---------------|
 | RoboRio image | v13  | 1/17/19      | RoboRio Imaging Tool -or- Driver Station / Diagnostics | RoboRio Imaging Tool |
 | FRC LabView Update | 2019.1.0 | 1/17/19 | Driver Station / Diagnostics | http://www.ni.com/download/first-robotics-software-2017/7904/en/|
-| WPILib      | 2019.3.2|  2/16/19      | ?? | https://github.com/wpilibsuite/allwpilib/releases |
+| WPILib      | 2019.3.2|  2/16/19      | Look in C:\Users\Public\ frcYYYY\vscode\ data\extensions | https://github.com/wpilibsuite/allwpilib/releases |
 | ADIS16448 RoboRio driver | 2019-r1 | 1/11/19 | ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
-| CTRE Phoenix Framework | v15.3 | 2/1/19 | Look in C:\Users\Public\frcYYYY\vscode\data\extensions | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
+| CTRE Phoenix Framework | v15.3 | 2/1/19 | ?? | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
 | Talon SRX firmware | 4.15 CRF | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
 | CTRE Tuner | v1.2 | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
 
