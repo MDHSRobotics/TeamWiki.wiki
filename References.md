@@ -33,6 +33,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [ADIS 16448 RoboRio Driver](https://github.com/juchong/ADIS16448-RoboRIO-Driver)
 * [ADIS 16448 IMU MXP Board for FRC](https://ez.analog.com/b/engineering-mind/posts/adis16448-imu-mxp-board-for-first-robotics)
 * [ADIS and FRC](http://www.analog.com/en/landing-pages/001/first.html)
+* [NavX](https://pdocs.kauailabs.com/navx-mxp/)
 
 ### Mechanical
 * [Base Building Procedures](https://github.com/MDHSRobotics/TeamWiki/wiki/Standard-Base-Building-Procudures)
