@@ -13,5 +13,5 @@ As of: February 2, 2019
 | ADIS16448 RoboRio driver | 2019-r1 | 1/11/19 | ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
 | CTRE Phoenix Framework | v5.14.1.2 | 3/8/19 | ?? | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
 | Talon SRX firmware | 4.15 CRF | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
-| CTRE Tuner | v1.2 | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
+| CTRE Tuner | v1.4.0 | 3/8/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
 
