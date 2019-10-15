@@ -13,7 +13,6 @@
 * [How to SSH and SFTP into the RoboRio](How-to-SSH-and-SFTP-into-the-RoboRio)
 * [Commands For Debugger in Eclipse](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Debugging%20a%20robot%20program%20-%20Summary.pdf)
 
-
 ### Special Purpose Tutorials
 * [How to enable a user account to use USB in Linux](How-to-enable-a-user-account-to-use-USB-in-Linux)
 * [OpenCV Tutorial](http://opencv-java-tutorials.readthedocs.io/en/latest/index.html)
@@ -42,4 +41,8 @@
 * How to analyze telemetry information
 * How to use a PID Controller to have better control over actuators and motors
 
-
+### Fix for DNS_PROBE_FINISHED_NXDOMAIN
+* [Open CMD]
+* [Type ipconfig /release and press enter]
+* [Type ipconfig /flushdns and press enter]
+* [Type ipconfig /renew and press enter]
