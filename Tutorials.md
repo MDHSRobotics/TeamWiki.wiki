@@ -42,7 +42,7 @@
 * How to use a PID Controller to have better control over actuators and motors
 
 ### Fix for DNS_PROBE_FINISHED_NXDOMAIN
-* [Open CMD]
-* [Type ipconfig /release and press enter]
-* [Type ipconfig /flushdns and press enter]
-* [Type ipconfig /renew and press enter]
+* Open CMD
+* Type ipconfig /release and press enter
+* Type ipconfig /flushdns and press enter
+* Type ipconfig /renew and press enter
