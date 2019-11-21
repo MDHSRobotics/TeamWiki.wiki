@@ -14,4 +14,4 @@ As of: February 2, 2019
 | CTRE Phoenix Framework | v5.15.0 | 7/15/19 | HERO Lifeboat / About | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
 | Talon SRX firmware | 4.15 CRF | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
 | CTRE Tuner | v1.4.0 | 3/8/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
-
+| PathFinder libraries | ?? | ?? | ?? | https://wpilib.screenstepslive.com/s/currentCS/m/84338/l/1014298-introduction-to-path-planning
