@@ -14,11 +14,9 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC SmartDashboard](https://docs.wpilib.org/en/latest/docs/software/wpilib-tools/smartdashboard/index.html)
 * [FRC Vision Processing](https://docs.wpilib.org/en/latest/docs/software/vision-processing/index.html)
 * [FRC Network Tables](https://docs.wpilib.org/en/latest/docs/software/networktables/index.html)
-* [FRC Subsystems & Commands Overview](https://github.com/MDHSRobotics/TeamWiki/blob/master/training/Subsystems%20and%20Commands.pdf)
 * [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
 * [OpenCV website](https://opencv.org/)
 * [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/Joystick%20Mappings.pdf)
-* [Git Cheat Sheet](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/git-cheat-sheet.pdf) 
 
 ### CTRE
 * [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html)
