@@ -8,7 +8,7 @@
 |**Season** |**Saturdays: 9:00 - 1:00**|
 
 # Information
-### [2020 Kickoff Documentation](https://github.com/MDHSRobotics/TeamWiki/wiki/Kickoff-Documentation)
+### [2020 Kickoff Documentation](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
 ### [References](References)
 ### [Tutorials](Tutorials)
 ### [Version Management](https://github.com/MDHSRobotics/TeamWiki/wiki/Version-Management)
