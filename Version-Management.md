@@ -7,8 +7,8 @@ As of: February 2, 2019
 | Component     | Current Version| Release Date| How to Check | How to update |
 | ------------- |:--------------:|:-----------:|:--------------|:---------------|
 | RoboRio image | v13  | 1/17/19      | RoboRio Imaging Tool -or- Driver Station / Diagnostics | RoboRio Imaging Tool |
-| FRC LabView Update | 2019.2.0 | 1/17/19 | Driver Station / Diagnostics | https://www.ni.com/en-us/support/downloads/drivers/download.labview-software-for-frc.html#330601|
-| WPILib      | 2019.4.1|  2/26/19      | Look in C:\Users\Public\ wpilib | https://github.com/wpilibsuite/allwpilib/releases |
+| FRC LabView Update | 2020 | 11/4/19 | Driver Station / Diagnostics | https://www.ni.com/en-us/support/downloads/drivers/download.labview-software-for-frc.html#330601|
+| WPILib      | 2020.1.2|  1/1/20      | Look in C:\Users\Public\ wpilib | https://github.com/wpilibsuite/allwpilib/releases |
 | NavX | 3.1.366 | 2/2/2019 | ?? | https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/ | 
 | ADIS16448 RoboRio driver | 2019-r1 | 1/11/19 | ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
 | CTRE Phoenix Framework | v5.15.0 | 7/15/19 | HERO Lifeboat / About | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
