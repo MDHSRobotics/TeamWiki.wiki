@@ -13,5 +13,5 @@ As of: Jan 10, 2020
 | ADIS16448 RoboRio driver | 2020 | ?? | ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver/tree/master/java |
 | CTRE Phoenix Framework | v5.17.3 | 1/4/20 | HERO Lifeboat / About | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
 | Talon SRX firmware | 4.15 CRF | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
-| CTRE Tuner | v1.5.5 | 1/20 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
-| PathFinder libraries | 2019.3.06 | ?? | ?? | https://wpilib.screenstepslive.com/s/currentCS/m/84338/l/1014298-introduction-to-path-planning
+| CTRE Tuner | v1.5.8 | 1/20 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
+| PathFinder libraries | 2020 | ?? | ?? | https://docs.wpilib.org/en/latest/docs/software/wpilib-tools/pathfinder/introduction.html
