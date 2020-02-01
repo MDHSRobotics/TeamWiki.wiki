@@ -2,7 +2,7 @@
 
 The following table lists the latest approved versions of software, tools, drivers, etc. used by the MD Robotics team
 
-As of: Jan 10, 2020
+As of: Feb 1, 2020
 
 | Component     | Current Version| Release Date| How to Check | How to update |
 | ------------- |:--------------:|:-----------:|:--------------|:---------------|
