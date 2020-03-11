@@ -6,7 +6,7 @@ As of: Feb 1, 2020
 
 | Component     | Current Version| Release Date| How to Check | How to update |
 | ------------- |:--------------:|:-----------:|:--------------|:---------------|
-| RoboRio image | v13  |1/17/19| RoboRio Imaging Tool -or- Driver Station / Diagnostics | RoboRio Imaging Tool |
+| RoboRio image | v10  |12/18/19| RoboRio Imaging Tool -or- Driver Station / Diagnostics | RoboRio Imaging Tool |
 | FRC LabView Update | 2020 | 12/18/19 | Driver Station / Diagnostics | https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html#333285|
 | WPILib|2020.2.2|1/16/20| Look in C:\Users\Public\ wpilib | https://github.com/wpilibsuite/allwpilib/releases |
 | NavX  3.1.4 | 1/8/2020 | C:\Users\Robot\navx-mxp | https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/ | 
