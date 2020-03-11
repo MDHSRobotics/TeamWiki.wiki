@@ -12,6 +12,6 @@ As of: Feb 1, 2020
 | NavX  3.1.4 | 1/8/2020 | C:\Users\Robot\navx-mxp | https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/ | 
 | ADIS16448 RoboRio driver | 2020 | 1/11/20| ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver |
 | CTRE Phoenix Framework | v20.2.3.0| 1/4/20 | HERO Lifeboat / About | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases (Note: Phoenix Framework installer also installs Talon firmware and Tuner) |
-| Talon SRX firmware | 4.15 CRF | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
+| Talon SRX firmware | 20.2 | 2/1/19 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases/tag/firm_srx_v20.2 |
 | CTRE Tuner | v1.5.8 | 1/20 | Phoenix Tuner | https://github.com/CrossTheRoadElec/Phoenix-Releases/releases |
 | Spark Max libraries | 2020 | 1.15.2| ?? | http://www.revrobotics.com/sparkmax-software/#java-api
