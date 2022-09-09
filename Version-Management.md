@@ -15,6 +15,6 @@ As of: Dec 18, 2021
 | Phoenix Tuner | v1.7.0.0 | 1/5/2022 | Phoenix Tuner -> Title Bar | https://store.ctr-electronics.com/software/ |
 | CTRE Device Firmware | 2022 | 1/5/2022 | Phoenix Tuner -> CAN Devices, each CTRE Device (Talon, PDP etc.) | https://store.ctr-electronics.com/software/ |
 | NavX IMU Library | 4.0.442 | 1/7/2022 | C:\Users\username\navx-mxp\ | https://pdocs.kauailabs.com/navx-mxp/software/roborio-libraries/java/ | 
+| SparkMax Library | 2022 | 1.1 | ?? | http://www.revrobotics.com/sparkmax-software/#java-api
 | **UNUSED BELOW** |
-| SparkMax Library | 2020 | 1.15.2| ?? | http://www.revrobotics.com/sparkmax-software/#java-api
-| ADIS16448 IMU Library| 2020 | 1/11/20| ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver |
+| ADIS16448 IMU Library| 2020 | 1/11/20 | ADIS16448.json in VSCode | https://github.com/juchong/ADIS16448-RoboRIO-Driver |
