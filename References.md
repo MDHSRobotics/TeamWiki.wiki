@@ -17,7 +17,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
 * [OpenCV website](https://opencv.org/)
 
-### Rev Robotics (SparkMax)
+### Rev Robotics (SparkMax & Neo)
 * [SparkMax User Manual](https://andymark-weblinc.netdna-ssl.com/media/W1siZiIsIjIwMjAvMDUvMTkvMTQvMDYvNDMvNDUyNGFkOTMtZjYwZi00ODgyLWFlNzQtNjAxMzU5MzQyMjBiL2FtLTQyNjEgU1BBUksgTUFYIC0gVXNlciBNYW51YWwuaHRtbCJdXQ/am-4261%20SPARK%20MAX%20-%20User%20Manual.html?sha=7c9ea7a1ed73eb42)
 * [Neo Brushless Motor](https://www.revrobotics.com/rev-21-1650/)
 
