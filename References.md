@@ -19,7 +19,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 
 ### Rev Robotics (SparkMax & Neo)
 * [SparkMax User Manual](https://andymark-weblinc.netdna-ssl.com/media/W1siZiIsIjIwMjAvMDUvMTkvMTQvMDYvNDMvNDUyNGFkOTMtZjYwZi00ODgyLWFlNzQtNjAxMzU5MzQyMjBiL2FtLTQyNjEgU1BBUksgTUFYIC0gVXNlciBNYW51YWwuaHRtbCJdXQ/am-4261%20SPARK%20MAX%20-%20User%20Manual.html?sha=7c9ea7a1ed73eb42)
-* [SparkMAX Quick Start Guide] (https://docs.revrobotics.com/sparkmax/gs-sm)
+* [SparkMAX Quick Start Guide](https://docs.revrobotics.com/sparkmax/gs-sm)
 * [Rev Hardware Client](https://docs.revrobotics.com/sparkmax/rev-hardware-client/getting-started-with-the-rev-hardware-client#installation-instructions)
 * [Status LED Patterns](https://docs.revrobotics.com/sparkmax/status-led)
 * [Software Resources](https://www.revrobotics.com/software/)
