@@ -20,7 +20,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ### CTRE
 * [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html)
 * [Phoenix Documentation (PDF)](https://media.readthedocs.org/pdf/phoenix-documentation/latest/phoenix-documentation.pdf)
-* [Phoenix Java Doc](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
+* [Phoenix Java Doc](https://api.ctr-electronics.com/phoenix/release/java/)
 * [Phoenix Java Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java)
 * [Talon SRX Technical Resources](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
 * [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
