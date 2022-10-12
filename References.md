@@ -4,7 +4,7 @@
 
 Students are assigned specific topics to research and import into the GitHub to further assist the rest of the class. To post information, click the link on your topic and click on the Edit button at the top-right and post information. Make sure to cite any sources with the URL. [Here](ExampleInfo) is an example of a neatly formatted document.
 
-### Programming
+### FRC Programming
 * [FRC Control System](https://docs.wpilib.org/en/latest/)
 * [FRC WPI Programming](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/index.html)
 * [FRC Java Docs](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/index.html)
