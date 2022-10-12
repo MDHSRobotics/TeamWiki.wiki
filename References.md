@@ -17,13 +17,18 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
 * [OpenCV website](https://opencv.org/)
 
-### CTRE
+### Rev Robotics (SparkMax)
+* [SparkMax User Manual](https://andymark-weblinc.netdna-ssl.com/media/W1siZiIsIjIwMjAvMDUvMTkvMTQvMDYvNDMvNDUyNGFkOTMtZjYwZi00ODgyLWFlNzQtNjAxMzU5MzQyMjBiL2FtLTQyNjEgU1BBUksgTUFYIC0gVXNlciBNYW51YWwuaHRtbCJdXQ/am-4261%20SPARK%20MAX%20-%20User%20Manual.html?sha=7c9ea7a1ed73eb42)
+* [Neo Brushless Motor](https://www.revrobotics.com/rev-21-1650/)
+
+
+
+### CTRE (Talon)
 * [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html)
 * [Phoenix Documentation (PDF)](https://media.readthedocs.org/pdf/phoenix-documentation/latest/phoenix-documentation.pdf)
 * [Phoenix Java Doc](https://api.ctr-electronics.com/phoenix/release/java/)
 * [Phoenix Java Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java)
-* [Talon SRX Technical Resources](https://www.ctr-electronics.com/talon-srx.html#product_tabs_technical_resources)
-* [Talon SRX User's Guide](http://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
+* [CTRE Software](https://store.ctr-electronics.com/software/)
 
 ### Gyro 
 * [ADIS 16448 RoboRio Driver](https://github.com/juchong/ADIS16448-RoboRIO-Driver)
