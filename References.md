@@ -16,7 +16,6 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [FRC Network Tables](https://docs.wpilib.org/en/latest/docs/software/networktables/index.html)
 * [VS Code User Interface](https://code.visualstudio.com/docs/getstarted/userinterface)
 * [OpenCV website](https://opencv.org/)
-* [Joystick Mappings](https://github.com/MDHSRobotics/TeamWiki/blob/master/reference/Joystick%20Mappings.pdf)
 
 ### CTRE
 * [Phoenix Documentation](https://phoenix-documentation.readthedocs.io/en/latest/index.html)
