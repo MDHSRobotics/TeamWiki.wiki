@@ -23,6 +23,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [Rev Hardware Client](https://docs.revrobotics.com/sparkmax/rev-hardware-client/getting-started-with-the-rev-hardware-client#installation-instructions)
 * [Status LED Patterns](https://docs.revrobotics.com/sparkmax/status-led)
 * [Software Resources](https://www.revrobotics.com/software/)
+* [Java Docs](https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html)
 * [Neo Brushless Motor](https://www.revrobotics.com/rev-21-1650/)
 
 ### CTRE (Talon)
