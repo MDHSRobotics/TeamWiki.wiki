@@ -7,7 +7,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 ### Programming
 * [FRC Control System](https://docs.wpilib.org/en/latest/)
 * [FRC WPI Programming](https://docs.wpilib.org/en/latest/docs/software/wpilib-overview/index.html)
-* [FRC Java Docs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+* [FRC Java Docs](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/index.html)
 * [FRC Creating Test Program](https://docs.wpilib.org/en/latest/docs/getting-started/running-a-benchtop/creating-benchtop-test-program-cpp-java.html)
 * [FRC Driver Station](https://docs.wpilib.org/en/latest/docs/software/driverstation/index.html)
 * [FRC Shuffleboard](https://docs.wpilib.org/en/latest/docs/software/wpilib-tools/shuffleboard/index.html)
