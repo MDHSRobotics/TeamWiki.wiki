@@ -1,8 +1,10 @@
 # Version Management
 
+FRC 3rd Party Library links -> https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html
+
 The following table lists the latest approved versions of software, tools, drivers, etc. used by the MD Robotics team
 
-As of: Dec 18, 2021
+As of: Jan 7, 2023
 
 | Component     | Current Version| Release Date| How to Check | How to update |
 | ------------- |:--------------:|:-----------:|:--------------|:---------------|
