@@ -39,6 +39,10 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [NavX](https://pdocs.kauailabs.com/navx-mxp/)
 
 ### Sensors
+* [Proximity Switches](https://docs.wpilib.org/en/stable/docs/hardware/sensors/proximity-switches.html)
+* [Ultrasonic Sensors](https://docs.wpilib.org/en/stable/docs/hardware/sensors/proximity-switches.html)
+* [LIDAR (light detection and ranging) Sensors](https://docs.wpilib.org/en/stable/docs/hardware/sensors/lidar.html)
+* [IR Rangefinder Sensors](https://docs.wpilib.org/en/stable/docs/hardware/sensors/triangulating-rangefinders.html)
 * [Rev Color Sensor](https://docs.revrobotics.com/color-sensor/application-examples)
 
 ### Vision
