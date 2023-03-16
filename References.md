@@ -39,7 +39,7 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [NavX](https://pdocs.kauailabs.com/navx-mxp/)
 
 ### Sensors
-* [Rev Color Sensor](https://github.com/MDHSRobotics/TeamWiki/wiki)
+* [Rev Color Sensor](https://docs.revrobotics.com/color-sensor/application-examples)
 
 ### Vision
 * [Limelight documentation](https://docs.limelightvision.io/en/latest/)
