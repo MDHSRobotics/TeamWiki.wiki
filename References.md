@@ -38,6 +38,9 @@ Students are assigned specific topics to research and import into the GitHub to 
 * [ADIS and FRC](http://www.analog.com/en/landing-pages/001/first.html)
 * [NavX](https://pdocs.kauailabs.com/navx-mxp/)
 
+### Sensors
+* [Rev Color Sensor](https://github.com/MDHSRobotics/TeamWiki/wiki)
+
 ### Vision
 * [Limelight documentation](https://docs.limelightvision.io/en/latest/)
 * [Limelight documentation (PDF)](https://readthedocs.org/projects/limelight/downloads/pdf/latest/)
