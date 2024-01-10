@@ -12,7 +12,7 @@ As of: Jan 7, 2023
 | GitKraken | v9.1.1 | 2/14/23 | Help -> About GitKraken | https://www.gitkraken.com/download |
 | FRC Game Tools from NI | 2023 | 1/4/23 | Driver Station / Diagnostics | https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html |
 | RoboRio Image | FRC_roboRio_2022_v3.0.zip | 1/4/23 | RoboRio Imaging Tool, each RoboRio | Comes with FRC Game Tools from NI |
-| WPILib | 2023.4.2 | 2/24/23 | C:\Users\Public\wpilib\ | https://github.com/wpilibsuite/allwpilib/releases (Includes WPILib VS Code) |
+| WPILib | 2024.1.1 | 1/6/2024 | C:\Users\Public\wpilib\ | https://github.com/wpilibsuite/allwpilib/releases (Includes WPILib VS Code) |
 | CTRE Phoenix Framework | v5.30.4 | 2/14/23 | Phoenix Tuner -> About | https://store.ctr-electronics.com/software/ (Includes Pheonix Tuner and CTRE Device Firmware) |
 | Phoenix Tuner | v1.9.3.3 | 2/14/23 | Phoenix Tuner -> Title Bar | https://store.ctr-electronics.com/software/ |
 | CTRE Device Firmware | 2022 | 1/5/2022 | Phoenix Tuner -> CAN Devices, each CTRE Device (Talon, PDP etc.) | https://store.ctr-electronics.com/software/ |
