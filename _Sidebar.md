@@ -1,10 +1,9 @@
-![MD Logo](http://socalsidelines.com/wp-content/uploads/2015/08/Mater-Dei-logo.jpg)
+## Team Calendar
+[Click here for the team calendar](https://calendar.google.com/calendar/embed?src=c_26fe9dd2be8abec4a13dd0b5dc3a19058d13b8c6895c16b8852ecebab37aa716%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
-[Team Calendar](https://calendar.google.com/calendar/embed?src=mdrobotics4141@gmail.com&ctz=America/Los_Angeles)
+## Meeting Schedule
 
-# Schedule
-
-| **Off Season** |Tuesdays, Thursdays: 3:00 - 6:00| 
+| **Days** |Times| 
 |:---: | :--- |
-| **Season** |**Tuesdays, Thursdays: 3:00 - 7:00**|
-|**Season** |**Saturdays: 9:00 - 1:00**|
+|Tuesdays, Thursdays|3:45 - 6:00|
+|Saturdays|10:00 - 4:00|

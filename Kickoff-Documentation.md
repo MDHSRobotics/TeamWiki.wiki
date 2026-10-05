@@ -1,1 +1,0 @@
-[FRC Resource Library](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)

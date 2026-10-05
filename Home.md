@@ -1,13 +1,23 @@
 # MDHS Robotics Team Wiki
 
-### [Competition Manual](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
-### [References](References)
-### [Tutorials](Tutorials)
-### [Version Management](https://github.com/MDHSRobotics/TeamWiki/wiki/Version-Management)
+## SoCal Showdown
+ - [SoCal Showdown Website](https://www.socal-showdown.com/)
+ - [Schedule](https://www.socal-showdown.com/schedule)
+ - [Maps](https://www.socal-showdown.com/event-details/maps)
+ - [Inspection Checklist](https://docs.google.com/spreadsheets/d/1bSTX6y-tokUt3v35n1u6UuhXz3u70VU5/edit?usp=sharing&ouid=103712035866480953452&rtpof=true&sd=true)
+ - [Rule Changes](https://www.socal-showdown.com/rules)
+ - [Mater Dei Team Waiver](https://forms.gle/e3ryxanHAQpsCNiW9)
 
-### [GitHub Repositories](https://github.com/MDHSRobotics)
-### [Trello](https://trello.com/monarchrobotics/home)
-### [Tools](Tools)
+## Systemcore Resources
+ - [Systemcore Testing](https://github.com/wpilibsuite/SystemcoreTesting/)
+ - [WPILib Documentation](https://docs.wpilib.org/en/latest/)
+ - [Systemcore Crash Course (See bottom of page)](https://www.socal-showdown.com/home)
+ - [Version Management](https://github.com/MDHSRobotics/TeamWiki/wiki/Version-Management)
+
+## Other
+ - [Competition Manual](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
+ - [GitHub Repositories](https://github.com/MDHSRobotics)
+
 
 
 
