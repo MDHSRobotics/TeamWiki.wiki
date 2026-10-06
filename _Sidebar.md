@@ -8,3 +8,6 @@
 |Tuesday|3:45 - 6:00|
 |Thursday|3:45 - 6:00|
 |Saturday|10:00 - 4:00|
+
+## To Do List
+[Click here for list of tasks](https://docs.google.com/spreadsheets/d/1OJPNWUmzWTsvrnkoZnZrMF9Ecp19Q2Xy0KQdgmDYDKQ/edit?gid=1386834576#gid=1386834576)
