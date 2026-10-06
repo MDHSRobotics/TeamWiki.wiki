@@ -11,12 +11,18 @@
 ## Systemcore Resources
  - [Systemcore Testing](https://github.com/wpilibsuite/SystemcoreTesting/)
  - [WPILib Documentation](https://docs.wpilib.org/en/latest/)
+ - [Limelight Vision](https://github.com/wpilibsuite/SystemcoreTesting/blob/main/LimelightVision.md)
  - [Systemcore Crash Course (See bottom of page)](https://www.socal-showdown.com/home)
  - [Version Management](https://github.com/MDHSRobotics/TeamWiki/wiki/Version-Management)
 
 ## Other
  - [Competition Manual](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
  - [GitHub Repositories](https://github.com/MDHSRobotics)
+ - [MonarchVision](https://mdhsrobotics.github.io/MonarchVision/)
+
+## Javadocs
+ - [LimelightLib](https://limelightvision.github.io/limelightlib-public/docs/alpha7/java/com/limelightvision/package-summary.html)
+ - [WPILIB for Systemcore](https://github.wpilib.org/allwpilib/docs/beta/java/index.html)
 
 
 
