@@ -11,3 +11,6 @@
 
 ## To Do List
 [Click here for list of tasks](https://docs.google.com/spreadsheets/d/1OJPNWUmzWTsvrnkoZnZrMF9Ecp19Q2Xy0KQdgmDYDKQ/edit?gid=1386834576#gid=1386834576)
+
+## Competition Manual
+[Click here for current competition](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)

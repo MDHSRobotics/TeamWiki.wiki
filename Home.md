@@ -16,7 +16,6 @@
  - [Version Management](https://github.com/MDHSRobotics/TeamWiki/wiki/Version-Management)
 
 ## Miscellaneous
- - [Competition Manual](https://www.firstinspires.org/resource-library/frc/competition-manual-qa-system)
  - [GitHub Repositories](https://github.com/MDHSRobotics)
  - [MonarchVision](https://mdhsrobotics.github.io/MonarchVision/)
  - [FRCSoftware.org - Learning Java](https://frcsoftware.org/)
