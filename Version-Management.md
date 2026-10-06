@@ -10,20 +10,21 @@ As of: October 5, 2026
 | Driver Station | v2027.0.0-alpha-8 | 9/14/26 | | https://github.com/wpilibsuite/FirstDriverStation-Public/releases |
 | WPILib | 2027.0.0 Alpha 7 | 9/1/26 | | https://github.com/wpilibsuite/allwpilib/releases |
 | CTR Phoenix 6 | 26.70.0-alpha-2 | | VSCode Vendordep | VSCode Vendordep |
-| CTR Phoenix Tuner X | Tuner X Preview | | | Microsoft Store |
+| CTR Phoenix Tuner X | Tuner X Preview | 9/30/26 | | Microsoft Store: https://apps.microsoft.com/detail/9n17ns6nm06v?hl=en-US&gl=US |
 | CTR Phoenix 6 Firmware | 26.70.0-alpha-2 | | Phoenix Tuner X | Phoenix Tuner X |
 | RevRobotics Library | v2027.0.0-alpha-7 |  | VSCode Vendordep | VSCode Vendordep |
 | REV Hardware Client | 1.4.2 | | | https://rhc2.revrobotics.com/download/download.html |
 | REV Hardware Client for Systemcore | | | | Systemcore "Add Package" |
-| REV Spark Flex Firmware | v26.1.6 | | Rev HW Client | Rev HW Client |
-| REV Spark Max Firmware | v26.1.5 | | Rev HW Client | Rev HW Client |
+| REV Spark Flex Firmware | v26.1.6* | | Rev HW Client | Rev HW Client |
+| REV Spark Max Firmware | v26.1.5* | | Rev HW Client | Rev HW Client |
 | Limelight API | LimelightLib-alpha7 | | VSCode Vendordep | VSCode Vendordep |
 | Limelight Hardware Manager | 2.0.12 | | Banner of HW Mgr | https://downloads.limelightvision.io/software/LimelightHardwareManagerSetup2_0_12.exe |
-| Limelight 4 firmware | 2026.1 (2027.0 soon) | | Limelight Hardware Manager | https://docs.limelightvision.io/docs/resources/downloads |
+| Limelight 4 firmware | 2027.0* | | LL Hw Manager |https://drive.google.com/drive/folders/1E9tGvxE5sCzSodSIzuR3TBdmXLAHmtSV |
 | PathPlannerLib | v2027.0.0-alpha-4.1 | | VSCode Vendordep | VSCode Vendordep |
 | AdvantageScope | v27.0.0-alpha6 | 8/23/26 | | https://github.com/wpilibsuite/SystemcoreTesting/blob/main/AdvantageScope.md |
 | Elastic | 2027.0.0-alpha9 | 8/30/26  | | https://github.com/Gold872/elastic_dashboard/releases |
 
-Notes:
+** Notes:
 - For REV Robotics, there are currently no new device versions for 2027. Use the latest 2026 releases of firmware for your devices.
+- For the Limelight 4 smart camera, the previous version was 2026.1, which can be downloaded at [Limelight Hardware Manager](https://docs.limelightvision.io/docs/resources/downloads)
 
