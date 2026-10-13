@@ -1,12 +1,9 @@
 # MDHS Robotics Team Wiki
 
-## SoCal Showdown
- - [SoCal Showdown Website](https://www.socal-showdown.com/)
- - [Schedule](https://www.socal-showdown.com/schedule)
- - [Maps](https://www.socal-showdown.com/event-details/maps)
- - [Inspection Checklist](https://docs.google.com/spreadsheets/d/1bSTX6y-tokUt3v35n1u6UuhXz3u70VU5/edit?usp=sharing&ouid=103712035866480953452&rtpof=true&sd=true)
- - [Rule Changes](https://www.socal-showdown.com/rules)
- - [Mater Dei Team Waiver](https://forms.gle/e3ryxanHAQpsCNiW9)
+## Competitions
+ - [SoCal Showdown Videos](https://drive.google.com/drive/folders/1XBEldiJU3mkv1Wo8C8M-mKJxZj0l3_0O?usp=drive_link)
+ - [SoCal Showdown, Oct 9-11](https://www.socal-showdown.com/)
+ - [Beach Blitz, Oct 30 - Nov 1](https://beachblitz.org/)
 
 ## Systemcore Resources
  - [Systemcore Testing](https://github.com/wpilibsuite/SystemcoreTesting/)
@@ -23,8 +20,3 @@
 ## Javadocs
  - [WPILIB for Systemcore](https://github.wpilib.org/allwpilib/docs/beta/java/index.html)
  - [LimelightLib](https://limelightvision.github.io/limelightlib-public/docs/alpha7/java/com/limelightvision/package-summary.html)
-
-
-
-
-
