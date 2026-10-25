@@ -22,6 +22,8 @@ As of: October 5, 2026
 | Limelight 4 firmware | 2027.0* | | LL Hw Manager |https://drive.google.com/drive/folders/1E9tGvxE5sCzSodSIzuR3TBdmXLAHmtSV |
 | PathPlannerLib | v2027.0.0-alpha-4.1 | | VSCode Vendordep | VSCode Vendordep |
 | AdvantageScope | v27.0.0-alpha6 | 8/23/26 | | https://github.com/wpilibsuite/SystemcoreTesting/blob/main/AdvantageScope.md |
+| AdvantageKit | v27.0.0-alpha6 | 9/27/26 | VSCode Vendordep | VSCode Vendordep |
+| PhotonLib | v2027.0.0-alpha-2 | 10/14/26 | VSCod Vendordep | https://github.com/PhotonVision/PhotonVision/releases/tag/Dev |
 | Elastic | 2027.0.0-alpha9 | 8/30/26  | | https://github.com/Gold872/elastic_dashboard/releases |
 
 ** Notes:
